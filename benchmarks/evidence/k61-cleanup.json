@@ -1,0 +1,26 @@
+{
+  "windows_before_bytes": 126975307776,
+  "windows_after_bytes": 148150796288,
+  "cargo": [
+    "     Removed 26430 files, 19.1GiB total",
+    "     Removed 1111 files, 259.0MiB total"
+  ],
+  "retired_generated_files": 84,
+  "retired_generated_bytes": 862608622,
+  "retired_image_tags": 26,
+  "retired_jobs": 6,
+  "old_named_volumes_removed": 3,
+  "new_named_volumes": 2,
+  "unchanged_running_container_ids": 7,
+  "docker_apparent_bytes": {
+    "/old": 9812313805,
+    "/registry": 667616780,
+    "/new": 27032878,
+    "/newreg": 120101762
+  },
+  "archived_summary_files": 144,
+  "windows_delta_bytes": 21175488512,
+  "additional_temp_package_files": 27,
+  "additional_temp_package_bytes": 256178324,
+  "temporary_export_files": 821
+}

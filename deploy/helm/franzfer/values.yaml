@@ -1,0 +1,11 @@
+# A stopped Deployment by default. Initialization always requires a separate action.
+workload: stopped
+image: franzfer:0.1.0
+claim: franzfer-data
+configMap: franzfer-config
+certSecret: franzfer-certs
+storageSecret: ""
+# Match the loopback monitor in franzfer.toml. Never override an existing route.
+monitorPort: 9090
+terminationGracePeriodSeconds: 300
+resources: {}

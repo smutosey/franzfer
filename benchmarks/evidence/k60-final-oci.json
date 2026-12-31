@@ -1,0 +1,28 @@
+{
+  "image": "sha256:a2e8b8d183fdd8008db64ae0f5e02c2dee7b4e70b1374cb8be9693fed5cc43f0",
+  "user": "10001:10001",
+  "arch": "amd64",
+  "version": "franzfer 0.1.0 (KFTP/1, s3=off)",
+  "args": [
+    "--rm",
+    "--read-only",
+    "--network",
+    "none",
+    "--cap-drop=ALL",
+    "--security-opt=no-new-privileges"
+  ],
+  "manifest": [
+    "b1366153ef1f97d51a460956925f5bb54413196ca59ab1cb727016e8cef3d291  /usr/bin/franzfer",
+    "libgcc-s1:amd64\t12.2.0-14+deb12u1",
+    "libsasl2-2:amd64\t2.1.28+dfsg-10+deb12u1",
+    "libssl3:amd64\t3.0.22-1~deb12u2",
+    "zlib1g:amd64\t1:1.2.13.dfsg-1+deb12u1"
+  ],
+  "helm_config": "configuration OK",
+  "layers": [
+    "sha256:ec942b7e34ffedd8bc90eaa194d0b91defc1448e9ba4e797e025c7fcb0bbc7c2",
+    "sha256:46f677a84675d80f2c3d72e0bff2329bca6cff440c1541cbac7afd36df1ec169",
+    "sha256:6b43c98981a1ccc04e900c1325d78942bcfd18f8366b8ce75b8faf3e67837f95",
+    "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+  ]
+}

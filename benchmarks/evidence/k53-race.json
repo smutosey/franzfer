@@ -1,0 +1,124 @@
+{
+  "route": "ipc2210e639349a3365",
+  "binary_sha256": "d1606bcec8a99f352ad106bffa85d2366f1bcaee08c3488d533f0a88040542a1",
+  "settings": {
+    "profile": "standard",
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "chunk_bytes": 524288
+  },
+  "receiver": {
+    "move_on_delivery": true,
+    "receive_batch_records": 1,
+    "kafka_fetch_partition_kib": 544,
+    "kafka_prefetch_kib": 2048,
+    "kafka_fetch_backoff_ms": 20
+  },
+  "bytes": 8388608,
+  "sha256": "e620967d98ad3ef32695afea073a318da423138a746e0f6aa4580e87a03755fa",
+  "picked_sha256": {
+    "crypto": "e620967d98ad3ef32695afea073a318da423138a746e0f6aa4580e87a03755fa",
+    "archive": "e620967d98ad3ef32695afea073a318da423138a746e0f6aa4580e87a03755fa"
+  },
+  "before": {
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "d51ab4fc9c054175bf56eecfb74c45ba"
+    }
+  },
+  "transfer": "d51ab4fc9c054175bf56eecfb74c45ba",
+  "request": "207aa6d200e2e2399e080c69687fb770",
+  "overlap": {
+    "partial_sizes": [
+      1048576,
+      1048576
+    ],
+    "first_chunk_sha256": "1bb102867b38cd4629d7f38523336290158491929272552a8620c95562c53289",
+    "output_present": false
+  },
+  "after": {
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "d51ab4fc9c054175bf56eecfb74c45ba"
+    },
+    "archive": {
+      "recipient": "archive",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "d51ab4fc9c054175bf56eecfb74c45ba"
+    }
+  },
+  "original": "a1e5cf69abca49d3bdfb8df2eda9e37c",
+  "replay": "616673a57c3841a286f56e06f3c46316",
+  "recipients": {
+    "archive": {
+      "deliveries": [
+        "d51ab4fc9c054175bf56eecfb74c45ba"
+      ],
+      "events": [
+        [
+          "616673a57c3841a286f56e06f3c46316",
+          "READY",
+          "0000000000000001",
+          1
+        ],
+        [
+          "616673a57c3841a286f56e06f3c46316",
+          "DELIVERED",
+          "0000000000000002",
+          1
+        ]
+      ],
+      "outputs_after_reopen": [],
+      "positions": {
+        "franzfer.v1.data.ipc2210e639349a3365": {
+          "committed": 18,
+          "low": 0,
+          "high": 18
+        },
+        "franzfer.v1.replay.ipc2210e639349a3365.archive": {
+          "committed": 18,
+          "low": 0,
+          "high": 18
+        }
+      }
+    },
+    "crypto": {
+      "deliveries": [
+        "d51ab4fc9c054175bf56eecfb74c45ba"
+      ],
+      "events": [
+        [
+          "a1e5cf69abca49d3bdfb8df2eda9e37c",
+          "READY",
+          "0000000000000001",
+          1
+        ],
+        [
+          "a1e5cf69abca49d3bdfb8df2eda9e37c",
+          "DELIVERED",
+          "0000000000000002",
+          1
+        ]
+      ],
+      "outputs_after_reopen": [],
+      "positions": {
+        "franzfer.v1.data.ipc2210e639349a3365": {
+          "committed": 18,
+          "low": 0,
+          "high": 18
+        },
+        "franzfer.v1.replay.ipc2210e639349a3365.crypto": {
+          "committed": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    }
+  },
+  "winner": "replay"
+}

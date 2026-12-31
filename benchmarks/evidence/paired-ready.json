@@ -1,0 +1,4394 @@
+[
+  {
+    "archive_local": false,
+    "binary_sha256": "ed8a2a5e2d1c19b3b41b01402eb39ed9c5eb673e7857088a716dbfaa7e0c75cf",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 2856083500,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 2856083500,
+      "synthetic-000001.enc": 1588048590,
+      "synthetic-000002.enc": 2539521836,
+      "synthetic-000003.enc": 2069603824,
+      "synthetic-000004.enc": 241771889,
+      "synthetic-000005.enc": 360620048,
+      "synthetic-000006.enc": 500034413,
+      "synthetic-000007.enc": 639729436,
+      "synthetic-000008.enc": 1036298300,
+      "synthetic-000009.enc": 2751718330
+    },
+    "max_scan_ns": 2548208,
+    "missing": [],
+    "observed_confirmation_ns": 3608169572,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 71191610,
+    "reference": "smokeb-B-smoke-1798592157139395353",
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 9,
+        "peak_rss_kib": 28084,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21827584
+      },
+      "gateway": {
+        "cpu_ticks": 6,
+        "peak_rss_kib": 21840,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 315392
+      }
+    },
+    "route": "bench81bf8fa580c84e97",
+    "run": "smokeb-B-smoke-1798593160633476921",
+    "scans": 651,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          2,
+          88073861
+        ],
+        "assembly_hash": [
+          10,
+          6487866
+        ],
+        "assembly_sync": [
+          10,
+          371515850
+        ],
+        "assembly_write": [
+          20,
+          5914847
+        ],
+        "delivered": [
+          10,
+          242659540
+        ],
+        "directory_sync": [
+          52,
+          850523152
+        ],
+        "install": [
+          21,
+          690936737
+        ],
+        "intent": [
+          10,
+          319674964
+        ],
+        "journal": [
+          62,
+          1229882130
+        ],
+        "journal_changed": [
+          36,
+          1224286748
+        ],
+        "journal_unchanged": [
+          26,
+          1410955
+        ],
+        "kafka_commit": [
+          2,
+          10994835
+        ],
+        "kafka_poll": [
+          50,
+          1013006192
+        ],
+        "kafka_produce": [
+          20,
+          42389831
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          10,
+          2591988
+        ],
+        "output_hash": [
+          10,
+          5954107
+        ],
+        "output_names": [
+          10,
+          173017
+        ],
+        "output_prepare": [
+          10,
+          427102596
+        ],
+        "output_sync": [
+          10,
+          417848658
+        ],
+        "position": [
+          4,
+          286089771
+        ],
+        "ready": [
+          10,
+          290379136
+        ],
+        "receiver_space": [
+          10,
+          555945
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          40,
+          8181299
+        ],
+        "wire_encode": [
+          20,
+          37509
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          6,
+          142466986
+        ],
+        "install": [
+          1,
+          5021885
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          26,
+          584226589
+        ],
+        "journal_changed": [
+          22,
+          582193242
+        ],
+        "journal_unchanged": [
+          4,
+          290450
+        ],
+        "kafka_commit": [
+          2,
+          12113556
+        ],
+        "kafka_poll": [
+          61,
+          2756815488
+        ],
+        "kafka_produce": [
+          60,
+          36066392
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          4,
+          186639602
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          4,
+          210387617
+        ],
+        "sender_capture": [
+          2,
+          112066499
+        ],
+        "sender_hash": [
+          10,
+          5321774
+        ],
+        "sender_kafka": [
+          50,
+          41643221
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          20,
+          2001645
+        ],
+        "sender_scan": [
+          30,
+          407903
+        ],
+        "sender_space": [
+          2,
+          94669
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          20,
+          5167651
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          45046
+        ],
+        "wire_encode": [
+          40,
+          5478936
+        ],
+        "wire_value_bytes": [
+          10490200,
+          0
+        ]
+      }
+    },
+    "variant": "B",
+    "verified_bytes": 10485760
+  },
+  {
+    "archive_local": false,
+    "binary_sha256": "aee174fcdbc11bdb977e5cea5479d8312f0af1607fe7ac08607919e6779e9af8",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 2290427258,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 2290427258,
+      "synthetic-000001.enc": 1549192839,
+      "synthetic-000002.enc": 1952812165,
+      "synthetic-000003.enc": 1719999492,
+      "synthetic-000004.enc": 573722048,
+      "synthetic-000005.enc": 805126946,
+      "synthetic-000006.enc": 1052342516,
+      "synthetic-000007.enc": 1228197951,
+      "synthetic-000008.enc": 1383432984,
+      "synthetic-000009.enc": 2103358670
+    },
+    "max_scan_ns": 1224873,
+    "missing": [],
+    "observed_confirmation_ns": 2942447695,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 17007827,
+    "reference": null,
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 8,
+        "peak_rss_kib": 27604,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21704704
+      },
+      "gateway": {
+        "cpu_ticks": 6,
+        "peak_rss_kib": 21632,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 331776
+      }
+    },
+    "route": "bench81b03c42afe5a506",
+    "run": "smokeb-B-smoke-1798593169491428358",
+    "scans": 542,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          2,
+          27103367
+        ],
+        "assembly_hash": [
+          10,
+          11902531
+        ],
+        "assembly_sync": [
+          10,
+          543390062
+        ],
+        "assembly_write": [
+          20,
+          5320570
+        ],
+        "delivered": [
+          10,
+          165039096
+        ],
+        "directory_sync": [
+          42,
+          472766481
+        ],
+        "install": [
+          21,
+          465009200
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          42,
+          574258284
+        ],
+        "journal_changed": [
+          26,
+          570699955
+        ],
+        "journal_unchanged": [
+          16,
+          693386
+        ],
+        "kafka_commit": [
+          2,
+          26230406
+        ],
+        "kafka_poll": [
+          52,
+          1245759164
+        ],
+        "kafka_produce": [
+          20,
+          12880479
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          10,
+          6638335
+        ],
+        "output_hash": [
+          10,
+          5663392
+        ],
+        "output_names": [
+          10,
+          132902
+        ],
+        "output_prepare": [
+          10,
+          405598464
+        ],
+        "output_sync": [
+          10,
+          392728448
+        ],
+        "position": [
+          4,
+          101208266
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          10,
+          279224469
+        ],
+        "receiver_space": [
+          10,
+          611877
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          40,
+          7847402
+        ],
+        "wire_encode": [
+          20,
+          34063
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          6,
+          87713618
+        ],
+        "install": [
+          1,
+          5043587
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          27,
+          686703464
+        ],
+        "journal_changed": [
+          23,
+          684752794
+        ],
+        "journal_unchanged": [
+          4,
+          208585
+        ],
+        "kafka_commit": [
+          2,
+          11695739
+        ],
+        "kafka_poll": [
+          53,
+          1865860881
+        ],
+        "kafka_produce": [
+          60,
+          43244411
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          4,
+          54962288
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          5,
+          100082083
+        ],
+        "sender_capture": [
+          2,
+          289129563
+        ],
+        "sender_hash": [
+          10,
+          5635956
+        ],
+        "sender_kafka": [
+          50,
+          48378838
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          20,
+          2021436
+        ],
+        "sender_scan": [
+          20,
+          340292
+        ],
+        "sender_space": [
+          2,
+          92676
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          20,
+          4791837
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          41041
+        ],
+        "wire_encode": [
+          40,
+          5037423
+        ],
+        "wire_value_bytes": [
+          10490200,
+          0
+        ]
+      }
+    },
+    "variant": "B",
+    "verified_bytes": 10485760
+  },
+  {
+    "archive_local": false,
+    "binary_sha256": "aee174fcdbc11bdb977e5cea5479d8312f0af1607fe7ac08607919e6779e9af8",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 2541076682,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 2541076682,
+      "synthetic-000001.enc": 1432695298,
+      "synthetic-000002.enc": 1795605469,
+      "synthetic-000003.enc": 1614254788,
+      "synthetic-000004.enc": 668097903,
+      "synthetic-000005.enc": 996885770,
+      "synthetic-000006.enc": 1090189666,
+      "synthetic-000007.enc": 1188597810,
+      "synthetic-000008.enc": 1313042084,
+      "synthetic-000009.enc": 2121671791
+    },
+    "max_scan_ns": 2961899,
+    "missing": [],
+    "observed_confirmation_ns": 3157814745,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 16320309,
+    "reference": null,
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 7,
+        "peak_rss_kib": 26452,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21733376
+      },
+      "gateway": {
+        "cpu_ticks": 8,
+        "peak_rss_kib": 26988,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 536576
+      }
+    },
+    "route": "bench29d7936e5b9fc309",
+    "run": "smokec-C-smoke-1798593178086806167",
+    "scans": 590,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          3,
+          45253182
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          10,
+          181102246
+        ],
+        "directory_sync": [
+          42,
+          682811876
+        ],
+        "install": [
+          21,
+          679616061
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          56,
+          559517495
+        ],
+        "journal_changed": [
+          29,
+          554419657
+        ],
+        "journal_unchanged": [
+          27,
+          1303642
+        ],
+        "kafka_commit": [
+          3,
+          18059075
+        ],
+        "kafka_poll": [
+          23,
+          1394736769
+        ],
+        "kafka_produce": [
+          20,
+          13592476
+        ],
+        "object": [
+          10,
+          501075572
+        ],
+        "output_copy": [
+          10,
+          7422810
+        ],
+        "output_hash": [
+          10,
+          6771296
+        ],
+        "output_names": [
+          10,
+          146867
+        ],
+        "output_prepare": [
+          10,
+          219972786
+        ],
+        "output_sync": [
+          10,
+          205143508
+        ],
+        "position": [
+          6,
+          138609222
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          10,
+          191452257
+        ],
+        "receiver_space": [
+          10,
+          732458
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          10,
+          76967
+        ],
+        "wire_encode": [
+          20,
+          37190
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          16,
+          258012857
+        ],
+        "install": [
+          11,
+          192824235
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          48,
+          680202056
+        ],
+        "journal_changed": [
+          34,
+          676472257
+        ],
+        "journal_unchanged": [
+          14,
+          606142
+        ],
+        "kafka_commit": [
+          3,
+          17706291
+        ],
+        "kafka_poll": [
+          37,
+          563865035
+        ],
+        "kafka_produce": [
+          10,
+          5900313
+        ],
+        "object": [
+          10,
+          1157311072
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          6,
+          100504179
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          4,
+          52038712
+        ],
+        "sender_capture": [
+          2,
+          289296247
+        ],
+        "sender_hash": [
+          10,
+          5367342
+        ],
+        "sender_kafka": [
+          10,
+          5964326
+        ],
+        "sender_marker": [
+          10,
+          351090512
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          7,
+          244062
+        ],
+        "sender_space": [
+          2,
+          101773
+        ],
+        "sender_upload": [
+          10,
+          1157190626
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          42337
+        ],
+        "wire_encode": [
+          10,
+          46136
+        ],
+        "wire_value_bytes": [
+          2570,
+          0
+        ]
+      }
+    },
+    "variant": "C",
+    "verified_bytes": 10485760
+  },
+  {
+    "archive_local": false,
+    "binary_sha256": "ed8a2a5e2d1c19b3b41b01402eb39ed9c5eb673e7857088a716dbfaa7e0c75cf",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 1298112357,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 1298112357,
+      "synthetic-000001.enc": 850868403,
+      "synthetic-000002.enc": 1048220367,
+      "synthetic-000003.enc": 939189434,
+      "synthetic-000004.enc": 389524229,
+      "synthetic-000005.enc": 497832897,
+      "synthetic-000006.enc": 565313565,
+      "synthetic-000007.enc": 674234088,
+      "synthetic-000008.enc": 762405061,
+      "synthetic-000009.enc": 1162617599
+    },
+    "max_scan_ns": 1313953,
+    "missing": [],
+    "observed_confirmation_ns": 1926334929,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 12708645,
+    "reference": "smokec-C-smoke-1798592166215660287",
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 8,
+        "peak_rss_kib": 27344,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21811200
+      },
+      "gateway": {
+        "cpu_ticks": 6,
+        "peak_rss_kib": 27188,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 503808
+      }
+    },
+    "route": "bench6d1886d5500c2762",
+    "run": "smokec-C-smoke-1798593186458612825",
+    "scans": 349,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          2,
+          20677486
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          10,
+          67073457
+        ],
+        "directory_sync": [
+          42,
+          449026204
+        ],
+        "install": [
+          21,
+          443916923
+        ],
+        "intent": [
+          10,
+          75865719
+        ],
+        "journal": [
+          70,
+          342356505
+        ],
+        "journal_changed": [
+          34,
+          336521771
+        ],
+        "journal_unchanged": [
+          36,
+          1503875
+        ],
+        "kafka_commit": [
+          1,
+          5891556
+        ],
+        "kafka_poll": [
+          19,
+          1052969452
+        ],
+        "kafka_produce": [
+          20,
+          12370751
+        ],
+        "object": [
+          10,
+          193727400
+        ],
+        "output_copy": [
+          10,
+          4706134
+        ],
+        "output_hash": [
+          10,
+          6786919
+        ],
+        "output_names": [
+          10,
+          143503
+        ],
+        "output_prepare": [
+          10,
+          153666708
+        ],
+        "output_sync": [
+          10,
+          141637935
+        ],
+        "position": [
+          2,
+          77019168
+        ],
+        "ready": [
+          10,
+          98012937
+        ],
+        "receiver_space": [
+          10,
+          641796
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          10,
+          58971
+        ],
+        "wire_encode": [
+          20,
+          32362
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          16,
+          112210266
+        ],
+        "install": [
+          11,
+          88646569
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          45,
+          289468341
+        ],
+        "journal_changed": [
+          31,
+          286209999
+        ],
+        "journal_unchanged": [
+          14,
+          566123
+        ],
+        "kafka_commit": [
+          2,
+          11741455
+        ],
+        "kafka_poll": [
+          38,
+          694186268
+        ],
+        "kafka_produce": [
+          10,
+          4881329
+        ],
+        "object": [
+          10,
+          615630983
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          4,
+          30545225
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          3,
+          26472526
+        ],
+        "sender_capture": [
+          2,
+          123843413
+        ],
+        "sender_hash": [
+          10,
+          5990661
+        ],
+        "sender_kafka": [
+          10,
+          4931555
+        ],
+        "sender_marker": [
+          10,
+          194641299
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          9,
+          265404
+        ],
+        "sender_space": [
+          2,
+          104228
+        ],
+        "sender_upload": [
+          10,
+          615548185
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          27773
+        ],
+        "wire_encode": [
+          10,
+          34748
+        ],
+        "wire_value_bytes": [
+          2570,
+          0
+        ]
+      }
+    },
+    "variant": "C",
+    "verified_bytes": 10485760
+  },
+  {
+    "archive_local": false,
+    "binary_sha256": "ed8a2a5e2d1c19b3b41b01402eb39ed9c5eb673e7857088a716dbfaa7e0c75cf",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 3990123171,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 3990123171,
+      "synthetic-000001.enc": 2099960101,
+      "synthetic-000002.enc": 3286454422,
+      "synthetic-000003.enc": 2791109435,
+      "synthetic-000004.enc": 804390161,
+      "synthetic-000005.enc": 1000430518,
+      "synthetic-000006.enc": 1165515770,
+      "synthetic-000007.enc": 1330781289,
+      "synthetic-000008.enc": 1578579793,
+      "synthetic-000009.enc": 3617208894
+    },
+    "max_scan_ns": 1132848,
+    "missing": [],
+    "observed_confirmation_ns": 4615477603,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 16282612,
+    "reference": "smokec-C-smoke-1798592166215660287",
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 9,
+        "peak_rss_kib": 26124,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21848064
+      },
+      "gateway": {
+        "cpu_ticks": 6,
+        "peak_rss_kib": 26020,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 528384
+      }
+    },
+    "route": "benchc1aa00b47526d13d",
+    "run": "smokec-C-smoke-1798593194051693313",
+    "scans": 872,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          2,
+          48556136
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          10,
+          372664686
+        ],
+        "directory_sync": [
+          42,
+          927855428
+        ],
+        "install": [
+          21,
+          893940984
+        ],
+        "intent": [
+          10,
+          352532443
+        ],
+        "journal": [
+          72,
+          1250717296
+        ],
+        "journal_changed": [
+          36,
+          1243929763
+        ],
+        "journal_unchanged": [
+          36,
+          1833443
+        ],
+        "kafka_commit": [
+          2,
+          11968507
+        ],
+        "kafka_poll": [
+          26,
+          1758596965
+        ],
+        "kafka_produce": [
+          20,
+          12713803
+        ],
+        "object": [
+          10,
+          649265738
+        ],
+        "output_copy": [
+          10,
+          4154887
+        ],
+        "output_hash": [
+          10,
+          7947659
+        ],
+        "output_names": [
+          10,
+          173048
+        ],
+        "output_prepare": [
+          10,
+          426426780
+        ],
+        "output_sync": [
+          10,
+          413659071
+        ],
+        "position": [
+          4,
+          92712168
+        ],
+        "ready": [
+          10,
+          380030497
+        ],
+        "receiver_space": [
+          10,
+          1172169
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          10,
+          75652
+        ],
+        "wire_encode": [
+          20,
+          38825
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          16,
+          548413720
+        ],
+        "install": [
+          11,
+          410250138
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          45,
+          885483686
+        ],
+        "journal_changed": [
+          31,
+          881868396
+        ],
+        "journal_unchanged": [
+          14,
+          641857
+        ],
+        "kafka_commit": [
+          2,
+          11919282
+        ],
+        "kafka_poll": [
+          38,
+          660326706
+        ],
+        "kafka_produce": [
+          10,
+          6223221
+        ],
+        "object": [
+          10,
+          2055726176
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          4,
+          133868566
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          3,
+          121433104
+        ],
+        "sender_capture": [
+          2,
+          340166880
+        ],
+        "sender_hash": [
+          10,
+          6013440
+        ],
+        "sender_kafka": [
+          10,
+          6284569
+        ],
+        "sender_marker": [
+          10,
+          626361067
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          9,
+          265875
+        ],
+        "sender_space": [
+          2,
+          120468
+        ],
+        "sender_upload": [
+          10,
+          2055620345
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          36992
+        ],
+        "wire_encode": [
+          10,
+          45055
+        ],
+        "wire_value_bytes": [
+          2570,
+          0
+        ]
+      }
+    },
+    "variant": "C",
+    "verified_bytes": 10485760
+  },
+  {
+    "archive_local": false,
+    "binary_sha256": "aee174fcdbc11bdb977e5cea5479d8312f0af1607fe7ac08607919e6779e9af8",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 4098805475,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 4098805475,
+      "synthetic-000001.enc": 2119381811,
+      "synthetic-000002.enc": 2924968428,
+      "synthetic-000003.enc": 2743729992,
+      "synthetic-000004.enc": 742183322,
+      "synthetic-000005.enc": 876299964,
+      "synthetic-000006.enc": 1057145110,
+      "synthetic-000007.enc": 1304456202,
+      "synthetic-000008.enc": 1654883379,
+      "synthetic-000009.enc": 3375043644
+    },
+    "max_scan_ns": 1237096,
+    "missing": [],
+    "observed_confirmation_ns": 5278277176,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 16435615,
+    "reference": null,
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 9,
+        "peak_rss_kib": 26520,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21716992
+      },
+      "gateway": {
+        "cpu_ticks": 7,
+        "peak_rss_kib": 27348,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 520192
+      }
+    },
+    "route": "bencheacc543bda66639d",
+    "run": "smokec-C-smoke-1798593205344169889",
+    "scans": 893,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          2,
+          525610524
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          10,
+          368970729
+        ],
+        "directory_sync": [
+          42,
+          946692351
+        ],
+        "install": [
+          21,
+          926152710
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          52,
+          1576940103
+        ],
+        "journal_changed": [
+          26,
+          1572278415
+        ],
+        "journal_unchanged": [
+          26,
+          1188024
+        ],
+        "kafka_commit": [
+          2,
+          10830962
+        ],
+        "kafka_poll": [
+          22,
+          1379436894
+        ],
+        "kafka_produce": [
+          20,
+          12372757
+        ],
+        "object": [
+          10,
+          845495141
+        ],
+        "output_copy": [
+          10,
+          7347942
+        ],
+        "output_hash": [
+          10,
+          6643922
+        ],
+        "output_names": [
+          10,
+          154052
+        ],
+        "output_prepare": [
+          10,
+          759766607
+        ],
+        "output_sync": [
+          10,
+          745126264
+        ],
+        "position": [
+          4,
+          303672430
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          10,
+          375870935
+        ],
+        "receiver_space": [
+          10,
+          661316
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          10,
+          69292
+        ],
+        "wire_encode": [
+          20,
+          42321
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          16,
+          475438775
+        ],
+        "install": [
+          11,
+          316820549
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          45,
+          1969090545
+        ],
+        "journal_changed": [
+          31,
+          1965485801
+        ],
+        "journal_unchanged": [
+          14,
+          574659
+        ],
+        "kafka_commit": [
+          2,
+          11909187
+        ],
+        "kafka_poll": [
+          36,
+          455623600
+        ],
+        "kafka_produce": [
+          10,
+          6059764
+        ],
+        "object": [
+          10,
+          1760557859
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          4,
+          352480048
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          3,
+          668870759
+        ],
+        "sender_capture": [
+          2,
+          195228257
+        ],
+        "sender_hash": [
+          10,
+          5286457
+        ],
+        "sender_kafka": [
+          10,
+          6120511
+        ],
+        "sender_marker": [
+          10,
+          659360057
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          8,
+          305952
+        ],
+        "sender_space": [
+          2,
+          137912
+        ],
+        "sender_upload": [
+          10,
+          1760458808
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          38349
+        ],
+        "wire_encode": [
+          10,
+          44384
+        ],
+        "wire_value_bytes": [
+          2570,
+          0
+        ]
+      }
+    },
+    "variant": "C",
+    "verified_bytes": 10485760
+  },
+  {
+    "archive_local": false,
+    "binary_sha256": "aee174fcdbc11bdb977e5cea5479d8312f0af1607fe7ac08607919e6779e9af8",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 1352146589,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 1352146589,
+      "synthetic-000001.enc": 672256711,
+      "synthetic-000002.enc": 911278987,
+      "synthetic-000003.enc": 766118441,
+      "synthetic-000004.enc": 272188694,
+      "synthetic-000005.enc": 385894940,
+      "synthetic-000006.enc": 489428825,
+      "synthetic-000007.enc": 547156298,
+      "synthetic-000008.enc": 604447194,
+      "synthetic-000009.enc": 1165242097
+    },
+    "max_scan_ns": 1328269,
+    "missing": [],
+    "observed_confirmation_ns": 1969919498,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 12777672,
+    "reference": null,
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 8,
+        "peak_rss_kib": 26916,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21684224
+      },
+      "gateway": {
+        "cpu_ticks": 9,
+        "peak_rss_kib": 21200,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 315392
+      }
+    },
+    "route": "bench45f855eba26ef911",
+    "run": "smokeb-B-smoke-1798593215961102049",
+    "scans": 359,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          2,
+          99855072
+        ],
+        "assembly_hash": [
+          10,
+          6077630
+        ],
+        "assembly_sync": [
+          10,
+          242839086
+        ],
+        "assembly_write": [
+          20,
+          4235146
+        ],
+        "delivered": [
+          10,
+          131150280
+        ],
+        "directory_sync": [
+          42,
+          380309304
+        ],
+        "install": [
+          21,
+          364493073
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          40,
+          410967855
+        ],
+        "journal_changed": [
+          24,
+          407834127
+        ],
+        "journal_unchanged": [
+          16,
+          655483
+        ],
+        "kafka_commit": [
+          1,
+          5983479
+        ],
+        "kafka_poll": [
+          48,
+          877596991
+        ],
+        "kafka_produce": [
+          20,
+          14944551
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          10,
+          2967739
+        ],
+        "output_hash": [
+          10,
+          6293920
+        ],
+        "output_names": [
+          10,
+          143922
+        ],
+        "output_prepare": [
+          10,
+          275364068
+        ],
+        "output_sync": [
+          10,
+          265422559
+        ],
+        "position": [
+          2,
+          48988838
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          10,
+          129452522
+        ],
+        "receiver_space": [
+          10,
+          507795
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          40,
+          7878626
+        ],
+        "wire_encode": [
+          20,
+          33374
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          6,
+          40876877
+        ],
+        "install": [
+          1,
+          4680788
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          26,
+          538465818
+        ],
+        "journal_changed": [
+          22,
+          536577525
+        ],
+        "journal_unchanged": [
+          4,
+          264524
+        ],
+        "kafka_commit": [
+          2,
+          12000895
+        ],
+        "kafka_poll": [
+          44,
+          1116317877
+        ],
+        "kafka_produce": [
+          60,
+          67365493
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          4,
+          197363151
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          4,
+          179792205
+        ],
+        "sender_capture": [
+          2,
+          175604063
+        ],
+        "sender_hash": [
+          10,
+          5484001
+        ],
+        "sender_kafka": [
+          50,
+          72636407
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          20,
+          1876552
+        ],
+        "sender_scan": [
+          14,
+          245506
+        ],
+        "sender_space": [
+          2,
+          79551
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          20,
+          4679545
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          43741
+        ],
+        "wire_encode": [
+          40,
+          5176171
+        ],
+        "wire_value_bytes": [
+          10490200,
+          0
+        ]
+      }
+    },
+    "variant": "B",
+    "verified_bytes": 10485760
+  },
+  {
+    "archive_local": false,
+    "binary_sha256": "ed8a2a5e2d1c19b3b41b01402eb39ed9c5eb673e7857088a716dbfaa7e0c75cf",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 908032422,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 908032422,
+      "synthetic-000001.enc": 625623797,
+      "synthetic-000002.enc": 751202843,
+      "synthetic-000003.enc": 688279027,
+      "synthetic-000004.enc": 241327520,
+      "synthetic-000005.enc": 365260907,
+      "synthetic-000006.enc": 427836606,
+      "synthetic-000007.enc": 505659416,
+      "synthetic-000008.enc": 568146207,
+      "synthetic-000009.enc": 834643681
+    },
+    "max_scan_ns": 1036366,
+    "missing": [],
+    "observed_confirmation_ns": 1546680531,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 13052122,
+    "reference": "smokeb-B-smoke-1798592157139395353",
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 7,
+        "peak_rss_kib": 28548,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21811200
+      },
+      "gateway": {
+        "cpu_ticks": 6,
+        "peak_rss_kib": 21424,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 331776
+      }
+    },
+    "route": "bench6dcde33352d9f518",
+    "run": "smokeb-B-smoke-1798593223884323299",
+    "scans": 273,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          2,
+          14623259
+        ],
+        "assembly_hash": [
+          10,
+          6153149
+        ],
+        "assembly_sync": [
+          10,
+          125965239
+        ],
+        "assembly_write": [
+          20,
+          4861066
+        ],
+        "delivered": [
+          10,
+          74721127
+        ],
+        "directory_sync": [
+          52,
+          300063715
+        ],
+        "install": [
+          21,
+          209259297
+        ],
+        "intent": [
+          10,
+          73002347
+        ],
+        "journal": [
+          60,
+          233058427
+        ],
+        "journal_changed": [
+          34,
+          227937436
+        ],
+        "journal_unchanged": [
+          26,
+          1184125
+        ],
+        "kafka_commit": [
+          1,
+          4786337
+        ],
+        "kafka_poll": [
+          51,
+          1130487390
+        ],
+        "kafka_produce": [
+          20,
+          11322268
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          10,
+          2880211
+        ],
+        "output_hash": [
+          10,
+          5304493
+        ],
+        "output_names": [
+          10,
+          172717
+        ],
+        "output_prepare": [
+          10,
+          117410357
+        ],
+        "output_sync": [
+          10,
+          108630241
+        ],
+        "position": [
+          2,
+          15126282
+        ],
+        "ready": [
+          10,
+          52812096
+        ],
+        "receiver_space": [
+          10,
+          475793
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          40,
+          8010685
+        ],
+        "wire_encode": [
+          20,
+          30350
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          6,
+          44492889
+        ],
+        "install": [
+          1,
+          4252065
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          27,
+          216522560
+        ],
+        "journal_changed": [
+          23,
+          214508373
+        ],
+        "journal_unchanged": [
+          4,
+          321530
+        ],
+        "kafka_commit": [
+          2,
+          11930499
+        ],
+        "kafka_poll": [
+          45,
+          1102777399
+        ],
+        "kafka_produce": [
+          60,
+          39107926
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          4,
+          31450719
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          5,
+          40373421
+        ],
+        "sender_capture": [
+          2,
+          155101750
+        ],
+        "sender_hash": [
+          10,
+          5997022
+        ],
+        "sender_kafka": [
+          50,
+          44561728
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          20,
+          2103389
+        ],
+        "sender_scan": [
+          13,
+          322342
+        ],
+        "sender_space": [
+          2,
+          116772
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          20,
+          4801417
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          38644
+        ],
+        "wire_encode": [
+          40,
+          5359224
+        ],
+        "wire_value_bytes": [
+          10490200,
+          0
+        ]
+      }
+    },
+    "variant": "B",
+    "verified_bytes": 10485760
+  },
+  {
+    "archive_local": false,
+    "binary_sha256": "ed8a2a5e2d1c19b3b41b01402eb39ed9c5eb673e7857088a716dbfaa7e0c75cf",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 1313594878,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 1313594878,
+      "synthetic-000001.enc": 974578784,
+      "synthetic-000002.enc": 1136278776,
+      "synthetic-000003.enc": 1052981062,
+      "synthetic-000004.enc": 440923060,
+      "synthetic-000005.enc": 656946681,
+      "synthetic-000006.enc": 750250146,
+      "synthetic-000007.enc": 843638604,
+      "synthetic-000008.enc": 916612859,
+      "synthetic-000009.enc": 1250548669
+    },
+    "max_scan_ns": 1249600,
+    "missing": [],
+    "observed_confirmation_ns": 1935785022,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 13169499,
+    "reference": "smokeb-B-smoke-1798592157139395353",
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 7,
+        "peak_rss_kib": 27760,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21811200
+      },
+      "gateway": {
+        "cpu_ticks": 7,
+        "peak_rss_kib": 21120,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 331776
+      }
+    },
+    "route": "bench35640b243e8ad7e5",
+    "run": "smokeb-B-smoke-1798593231399170055",
+    "scans": 352,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          2,
+          12856501
+        ],
+        "assembly_hash": [
+          10,
+          7702635
+        ],
+        "assembly_sync": [
+          10,
+          182876484
+        ],
+        "assembly_write": [
+          20,
+          10766532
+        ],
+        "delivered": [
+          10,
+          57853691
+        ],
+        "directory_sync": [
+          52,
+          401951861
+        ],
+        "install": [
+          21,
+          290198397
+        ],
+        "intent": [
+          10,
+          174686047
+        ],
+        "journal": [
+          60,
+          392414583
+        ],
+        "journal_changed": [
+          34,
+          387691440
+        ],
+        "journal_unchanged": [
+          26,
+          1156325
+        ],
+        "kafka_commit": [
+          1,
+          6053327
+        ],
+        "kafka_poll": [
+          50,
+          1011006568
+        ],
+        "kafka_produce": [
+          20,
+          11740758
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          10,
+          2532965
+        ],
+        "output_hash": [
+          10,
+          6407527
+        ],
+        "output_names": [
+          10,
+          158389
+        ],
+        "output_prepare": [
+          10,
+          183944406
+        ],
+        "output_sync": [
+          10,
+          174361506
+        ],
+        "position": [
+          2,
+          44968202
+        ],
+        "ready": [
+          10,
+          99464456
+        ],
+        "receiver_space": [
+          10,
+          555105
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          40,
+          8087500
+        ],
+        "wire_encode": [
+          20,
+          33702
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          6,
+          54389413
+        ],
+        "install": [
+          1,
+          4652108
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          27,
+          491860462
+        ],
+        "journal_changed": [
+          23,
+          489839709
+        ],
+        "journal_unchanged": [
+          4,
+          250565
+        ],
+        "kafka_commit": [
+          2,
+          11952481
+        ],
+        "kafka_poll": [
+          46,
+          1199208569
+        ],
+        "kafka_produce": [
+          60,
+          35866947
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          4,
+          32635621
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          5,
+          81773608
+        ],
+        "sender_capture": [
+          2,
+          164860703
+        ],
+        "sender_hash": [
+          10,
+          6666712
+        ],
+        "sender_kafka": [
+          50,
+          41005554
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          20,
+          2072432
+        ],
+        "sender_scan": [
+          14,
+          296993
+        ],
+        "sender_space": [
+          2,
+          86274
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          20,
+          4777697
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          40966
+        ],
+        "wire_encode": [
+          40,
+          5058110
+        ],
+        "wire_value_bytes": [
+          10490200,
+          0
+        ]
+      }
+    },
+    "variant": "B",
+    "verified_bytes": 10485760
+  },
+  {
+    "archive_local": false,
+    "binary_sha256": "aee174fcdbc11bdb977e5cea5479d8312f0af1607fe7ac08607919e6779e9af8",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 1089555787,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 1089555787,
+      "synthetic-000001.enc": 543976473,
+      "synthetic-000002.enc": 612543837,
+      "synthetic-000003.enc": 580839633,
+      "synthetic-000004.enc": 195425850,
+      "synthetic-000005.enc": 334573897,
+      "synthetic-000006.enc": 427959515,
+      "synthetic-000007.enc": 464817454,
+      "synthetic-000008.enc": 506857244,
+      "synthetic-000009.enc": 747576909
+    },
+    "max_scan_ns": 1043213,
+    "missing": [],
+    "observed_confirmation_ns": 1851559523,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 13598266,
+    "reference": null,
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 8,
+        "peak_rss_kib": 26860,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21684224
+      },
+      "gateway": {
+        "cpu_ticks": 8,
+        "peak_rss_kib": 21420,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 331776
+      }
+    },
+    "route": "benchb247fe52c3efa3d5",
+    "run": "smokeb-B-smoke-1798593237965748306",
+    "scans": 308,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          2,
+          16324183
+        ],
+        "assembly_hash": [
+          10,
+          5260320
+        ],
+        "assembly_sync": [
+          10,
+          183454904
+        ],
+        "assembly_write": [
+          20,
+          4193247
+        ],
+        "delivered": [
+          10,
+          144837726
+        ],
+        "directory_sync": [
+          42,
+          311230276
+        ],
+        "install": [
+          21,
+          294358794
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          40,
+          429690523
+        ],
+        "journal_changed": [
+          24,
+          426571634
+        ],
+        "journal_unchanged": [
+          16,
+          667067
+        ],
+        "kafka_commit": [
+          1,
+          5910070
+        ],
+        "kafka_poll": [
+          50,
+          1029193599
+        ],
+        "kafka_produce": [
+          20,
+          11088842
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          10,
+          2572911
+        ],
+        "output_hash": [
+          10,
+          5896870
+        ],
+        "output_names": [
+          10,
+          135116
+        ],
+        "output_prepare": [
+          10,
+          113395600
+        ],
+        "output_sync": [
+          10,
+          104186510
+        ],
+        "position": [
+          2,
+          15695836
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          10,
+          251269683
+        ],
+        "receiver_space": [
+          10,
+          573073
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          40,
+          7936937
+        ],
+        "wire_encode": [
+          20,
+          32150
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          6,
+          58343651
+        ],
+        "install": [
+          1,
+          4116773
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          27,
+          292867157
+        ],
+        "journal_changed": [
+          23,
+          290956742
+        ],
+        "journal_unchanged": [
+          4,
+          252660
+        ],
+        "kafka_commit": [
+          2,
+          11704738
+        ],
+        "kafka_poll": [
+          47,
+          1269497319
+        ],
+        "kafka_produce": [
+          60,
+          50249588
+        ],
+        "object": [
+          0,
+          0
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          4,
+          57786782
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          5,
+          48865061
+        ],
+        "sender_capture": [
+          2,
+          135967450
+        ],
+        "sender_hash": [
+          10,
+          5661685
+        ],
+        "sender_kafka": [
+          50,
+          55479565
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          20,
+          2173762
+        ],
+        "sender_scan": [
+          14,
+          366065
+        ],
+        "sender_space": [
+          2,
+          75944
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          20,
+          4914655
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          41320
+        ],
+        "wire_encode": [
+          40,
+          5134578
+        ],
+        "wire_value_bytes": [
+          10490200,
+          0
+        ]
+      }
+    },
+    "variant": "B",
+    "verified_bytes": 10485760
+  },
+  {
+    "archive_local": false,
+    "binary_sha256": "aee174fcdbc11bdb977e5cea5479d8312f0af1607fe7ac08607919e6779e9af8",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 1841230545,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 1841230545,
+      "synthetic-000001.enc": 863169497,
+      "synthetic-000002.enc": 1462643327,
+      "synthetic-000003.enc": 1239986571,
+      "synthetic-000004.enc": 190321504,
+      "synthetic-000005.enc": 268226725,
+      "synthetic-000006.enc": 479476756,
+      "synthetic-000007.enc": 573062326,
+      "synthetic-000008.enc": 671643387,
+      "synthetic-000009.enc": 1711094116
+    },
+    "max_scan_ns": 1096059,
+    "missing": [],
+    "observed_confirmation_ns": 2536409722,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 12697924,
+    "reference": null,
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 7,
+        "peak_rss_kib": 26184,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21704704
+      },
+      "gateway": {
+        "cpu_ticks": 7,
+        "peak_rss_kib": 26888,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 503808
+      }
+    },
+    "route": "benchcda968adc8808146",
+    "run": "smokec-C-smoke-1798593244969603605",
+    "scans": 454,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          2,
+          16181616
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          10,
+          197011259
+        ],
+        "directory_sync": [
+          42,
+          622362440
+        ],
+        "install": [
+          21,
+          572798966
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          52,
+          488213711
+        ],
+        "journal_changed": [
+          26,
+          483619855
+        ],
+        "journal_unchanged": [
+          26,
+          1218292
+        ],
+        "kafka_commit": [
+          2,
+          11714715
+        ],
+        "kafka_poll": [
+          20,
+          1141284666
+        ],
+        "kafka_produce": [
+          20,
+          12157097
+        ],
+        "object": [
+          10,
+          299072084
+        ],
+        "output_copy": [
+          10,
+          2914700
+        ],
+        "output_hash": [
+          10,
+          5973860
+        ],
+        "output_names": [
+          10,
+          153424
+        ],
+        "output_prepare": [
+          10,
+          271979884
+        ],
+        "output_sync": [
+          10,
+          262445761
+        ],
+        "position": [
+          4,
+          53155973
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          10,
+          219007131
+        ],
+        "receiver_space": [
+          10,
+          647880
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          10,
+          57139
+        ],
+        "wire_encode": [
+          20,
+          35398
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          16,
+          177820852
+        ],
+        "install": [
+          11,
+          129102364
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          45,
+          521025321
+        ],
+        "journal_changed": [
+          31,
+          517594316
+        ],
+        "journal_unchanged": [
+          14,
+          569182
+        ],
+        "kafka_commit": [
+          2,
+          11830210
+        ],
+        "kafka_poll": [
+          38,
+          650360220
+        ],
+        "kafka_produce": [
+          10,
+          5766638
+        ],
+        "object": [
+          10,
+          952250709
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          4,
+          40788022
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "ready_intent": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          3,
+          29026789
+        ],
+        "sender_capture": [
+          2,
+          76676610
+        ],
+        "sender_hash": [
+          10,
+          7219073
+        ],
+        "sender_kafka": [
+          10,
+          5815192
+        ],
+        "sender_marker": [
+          10,
+          266411162
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          8,
+          282065
+        ],
+        "sender_space": [
+          2,
+          118806
+        ],
+        "sender_upload": [
+          10,
+          952158444
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          36020
+        ],
+        "wire_encode": [
+          10,
+          35598
+        ],
+        "wire_value_bytes": [
+          2570,
+          0
+        ]
+      }
+    },
+    "variant": "C",
+    "verified_bytes": 10485760
+  },
+  {
+    "archive_local": false,
+    "binary_sha256": "ed8a2a5e2d1c19b3b41b01402eb39ed9c5eb673e7857088a716dbfaa7e0c75cf",
+    "build": "release",
+    "clock": "monotonic_ns",
+    "complete": true,
+    "confirmed_including_warmup": 11,
+    "count": 10,
+    "deliveries": 10,
+    "elapsed_ns": 4324992656,
+    "failures": [],
+    "files": 10,
+    "groups": 1,
+    "latency_ns": {
+      "synthetic-000000.enc": 4324992656,
+      "synthetic-000001.enc": 2689795436,
+      "synthetic-000002.enc": 3238224571,
+      "synthetic-000003.enc": 2948507757,
+      "synthetic-000004.enc": 666070276,
+      "synthetic-000005.enc": 856612587,
+      "synthetic-000006.enc": 1170393086,
+      "synthetic-000007.enc": 1530975966,
+      "synthetic-000008.enc": 2292837863,
+      "synthetic-000009.enc": 3858118680
+    },
+    "max_scan_ns": 1965598,
+    "missing": [],
+    "observed_confirmation_ns": 4962887241,
+    "ok": true,
+    "partitions": 1,
+    "phase": "smoke",
+    "poll_ms": 5.0,
+    "prepare_ns": 13049675,
+    "reference": "smokec-C-smoke-1798592166215660287",
+    "resolution_s": 1e-09,
+    "resources": {
+      "archive": {
+        "cpu_ticks": 8,
+        "peak_rss_kib": 26852,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 21856256
+      },
+      "gateway": {
+        "cpu_ticks": 6,
+        "peak_rss_kib": 26660,
+        "read_bytes": 0,
+        "ticks_per_second": 100,
+        "write_bytes": 536576
+      }
+    },
+    "route": "bench174336f1005b48ac",
+    "run": "smokec-C-smoke-1798593252610744476",
+    "scans": 937,
+    "scenario": "smoke",
+    "seed": 41,
+    "size": 1048576,
+    "timings": {
+      "archive": {
+        "ack_receipts": [
+          3,
+          161591039
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          10,
+          470307999
+        ],
+        "directory_sync": [
+          42,
+          1158175890
+        ],
+        "install": [
+          21,
+          1064676802
+        ],
+        "intent": [
+          10,
+          369335097
+        ],
+        "journal": [
+          76,
+          1664419530
+        ],
+        "journal_changed": [
+          39,
+          1657550243
+        ],
+        "journal_unchanged": [
+          37,
+          1869477
+        ],
+        "kafka_commit": [
+          3,
+          17937267
+        ],
+        "kafka_poll": [
+          23,
+          1345332846
+        ],
+        "kafka_produce": [
+          20,
+          11756663
+        ],
+        "object": [
+          10,
+          778817663
+        ],
+        "output_copy": [
+          10,
+          3861314
+        ],
+        "output_hash": [
+          10,
+          6269917
+        ],
+        "output_names": [
+          10,
+          212221
+        ],
+        "output_prepare": [
+          10,
+          588577416
+        ],
+        "output_sync": [
+          10,
+          573643455
+        ],
+        "position": [
+          6,
+          244530071
+        ],
+        "ready": [
+          10,
+          414482997
+        ],
+        "receiver_space": [
+          10,
+          696171
+        ],
+        "record_receipts": [
+          0,
+          0
+        ],
+        "sender_capture": [
+          0,
+          0
+        ],
+        "sender_hash": [
+          0,
+          0
+        ],
+        "sender_kafka": [
+          0,
+          0
+        ],
+        "sender_marker": [
+          0,
+          0
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          0,
+          0
+        ],
+        "sender_space": [
+          0,
+          0
+        ],
+        "sender_upload": [
+          0,
+          0
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          10,
+          69081
+        ],
+        "wire_encode": [
+          20,
+          38672
+        ],
+        "wire_value_bytes": [
+          3100,
+          0
+        ]
+      },
+      "gateway": {
+        "ack_receipts": [
+          0,
+          0
+        ],
+        "assembly_hash": [
+          0,
+          0
+        ],
+        "assembly_sync": [
+          0,
+          0
+        ],
+        "assembly_write": [
+          0,
+          0
+        ],
+        "delivered": [
+          0,
+          0
+        ],
+        "directory_sync": [
+          16,
+          324293595
+        ],
+        "install": [
+          11,
+          235725050
+        ],
+        "intent": [
+          0,
+          0
+        ],
+        "journal": [
+          48,
+          1308113796
+        ],
+        "journal_changed": [
+          34,
+          1304435739
+        ],
+        "journal_unchanged": [
+          14,
+          622009
+        ],
+        "kafka_commit": [
+          3,
+          16703721
+        ],
+        "kafka_poll": [
+          38,
+          605618050
+        ],
+        "kafka_produce": [
+          10,
+          5582034
+        ],
+        "object": [
+          10,
+          2242428869
+        ],
+        "output_copy": [
+          0,
+          0
+        ],
+        "output_hash": [
+          0,
+          0
+        ],
+        "output_names": [
+          0,
+          0
+        ],
+        "output_prepare": [
+          0,
+          0
+        ],
+        "output_sync": [
+          0,
+          0
+        ],
+        "position": [
+          6,
+          387876308
+        ],
+        "ready": [
+          0,
+          0
+        ],
+        "receiver_space": [
+          0,
+          0
+        ],
+        "record_receipts": [
+          4,
+          136196293
+        ],
+        "sender_capture": [
+          2,
+          142735792
+        ],
+        "sender_hash": [
+          10,
+          5604974
+        ],
+        "sender_kafka": [
+          10,
+          5636998
+        ],
+        "sender_marker": [
+          10,
+          539694987
+        ],
+        "sender_read": [
+          0,
+          0
+        ],
+        "sender_scan": [
+          8,
+          246107
+        ],
+        "sender_space": [
+          2,
+          108797
+        ],
+        "sender_upload": [
+          10,
+          2242323288
+        ],
+        "sender_verify": [
+          0,
+          0
+        ],
+        "session_retries": [
+          0,
+          0
+        ],
+        "wire_decode": [
+          20,
+          48482
+        ],
+        "wire_encode": [
+          10,
+          39316
+        ],
+        "wire_value_bytes": [
+          2570,
+          0
+        ]
+      }
+    },
+    "variant": "C",
+    "verified_bytes": 10485760
+  }
+]

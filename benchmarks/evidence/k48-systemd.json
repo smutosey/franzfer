@@ -1,0 +1,159 @@
+{
+  "route": "systemdb19ea64445b56c4c",
+  "transfer": "01bdfcbe5f1344f890bd82662184c0fd",
+  "uid": 1000,
+  "positions": {
+    "init": {
+      "data": 0,
+      "replay": 0,
+      "high": 0,
+      "low": 0
+    },
+    "partial": {
+      "data": 0,
+      "replay": 0,
+      "high": 2,
+      "low": 0
+    },
+    "stopped": {
+      "data": 0,
+      "replay": 0,
+      "high": 2,
+      "low": 0
+    },
+    "tail": {
+      "data": 0,
+      "replay": 0,
+      "high": 4,
+      "low": 0
+    },
+    "denied": {
+      "data": 0,
+      "replay": 0,
+      "high": 4,
+      "low": 0
+    },
+    "recovery": {
+      "data": 4,
+      "replay": 0,
+      "high": 4,
+      "low": 0
+    },
+    "pickup": {
+      "data": 4,
+      "replay": 0,
+      "high": 4,
+      "low": 0
+    }
+  },
+  "runs": [
+    {
+      "step": "partial",
+      "unit": "franzfer-systemdb19ea64445b56c4c-partial.service",
+      "staged": {
+        "size": 524288,
+        "sha256": "c98514052ecdb251ec294da7393912a750c34da76b5347deea42982b2b0fe628"
+      },
+      "active": {
+        "ActiveState": "active",
+        "SubState": "running",
+        "MainPID": "685",
+        "Result": "success",
+        "NRestarts": "0",
+        "ExecMainStatus": "0",
+        "KillSignal": "15"
+      },
+      "exit": 0,
+      "stop_seconds": 0.299,
+      "delivered_events": 0,
+      "journal_inode": 430356,
+      "collected": true
+    },
+    {
+      "step": "recovery",
+      "unit": "franzfer-systemdb19ea64445b56c4c-recovery.service",
+      "denied": {
+        "ActiveState": "activating",
+        "SubState": "auto-restart",
+        "MainPID": "0",
+        "Result": "exit-code",
+        "NRestarts": "0",
+        "ExecMainStatus": "1",
+        "KillSignal": "15"
+      },
+      "delivered": {
+        "size": 1048576,
+        "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+      },
+      "active": {
+        "ActiveState": "active",
+        "SubState": "running",
+        "MainPID": "732",
+        "Result": "success",
+        "NRestarts": "1",
+        "ExecMainStatus": "0",
+        "KillSignal": "15"
+      },
+      "exit": 0,
+      "stop_seconds": 0.268,
+      "delivered_events": 1,
+      "journal_inode": 430356,
+      "collected": true
+    },
+    {
+      "step": "pickup",
+      "unit": "franzfer-systemdb19ea64445b56c4c-pickup.service",
+      "active": {
+        "ActiveState": "active",
+        "SubState": "running",
+        "MainPID": "761",
+        "Result": "success",
+        "NRestarts": "0",
+        "ExecMainStatus": "0",
+        "KillSignal": "15"
+      },
+      "exit": 0,
+      "stop_seconds": 0.357,
+      "delivered_events": 0,
+      "journal_inode": 430356,
+      "collected": true
+    }
+  ],
+  "os": "Ubuntu 26.04.1 LTS",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "systemd": "259.5-0ubuntu3.4",
+  "filesystem": "ext4",
+  "package": "franzfer_0.1.0_amd64.deb",
+  "package_sha256": "92ac3128f5f287e0a0e9a411862696f3123210da07263bfec4456c45ff84b062",
+  "binary_sha256": "887f0a152619ceebbc640d2251e4f00efcbc604be3552105b3e6f8c52e46fb5c",
+  "unit_sha256": "3b5cb9f9e77897069d10dce08f438b1f9e70a12e10519a5eb81868d2b57934fd",
+  "verify_exit": 0,
+  "version": "franzfer 0.1.0",
+  "settings": {
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "receive_workers": 1
+  },
+  "properties": [
+    "Type=simple",
+    "UMask=0077",
+    "Restart=on-failure",
+    "RestartSec=10s",
+    "KillSignal=SIGTERM",
+    "TimeoutStopSec=90s",
+    "NoNewPrivileges=yes",
+    "ProtectSystem=strict",
+    "ProtectHome=yes",
+    "PrivateTmp=yes",
+    "PrivateDevices=yes",
+    "CapabilityBoundingSet=",
+    "RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6",
+    "LockPersonality=yes",
+    "ProtectKernelTunables=yes",
+    "ProtectKernelModules=yes",
+    "ProtectControlGroups=yes",
+    "BindPaths=<trial>",
+    "ReadWritePaths=<trial>/archive",
+    "ReadOnlyPaths=<trial>/archive/franzfer.toml <trial>/archive.key"
+  ]
+}

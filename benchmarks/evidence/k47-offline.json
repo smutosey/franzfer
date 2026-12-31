@@ -1,0 +1,121 @@
+{
+  "route": "recoveryf56e67d347f89ff5",
+  "binary": "/build/release/franzfer",
+  "settings": {
+    "receive_workers": 1,
+    "kafka_fetch_backoff_ms": 10,
+    "journal_backend": "sqlite",
+    "process_durability": false
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "disconnected": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "stopped": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 12
+    },
+    "backlog": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 12
+    },
+    "recovered": {
+      "data": 12,
+      "replay": 0,
+      "low": 0,
+      "high": 12
+    }
+  },
+  "transfers": [
+    "47ae8a39bd254c0390a09f2082b8eefa",
+    "03d4d0ec41a044b68b328db5c82c2981",
+    "ca2af89d009d49f981123c3b709cb5fa"
+  ],
+  "stop_offline": true,
+  "ready": {
+    "binary_sha256": "4f40b4e278a0b8e34fa0576aed2f3bcb3cd5c881aa0dbdb2f9877b2ee8e0e47f"
+  },
+  "offline": {
+    "pid": 21,
+    "interrupted": 3,
+    "first": {
+      "size": 1048576,
+      "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+    },
+    "second": {
+      "size": 1048576,
+      "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+    }
+  },
+  "stopped": {
+    "pid": 21,
+    "signal": "SIGTERM",
+    "forced": false,
+    "deadline_s": 30,
+    "elapsed_s": 10.587309353999444,
+    "returncode": 0,
+    "rejected": 208
+  },
+  "online": {
+    "rejected": 208,
+    "outage_s": 12.025018782000188
+  },
+  "last_offsets": {
+    "franzfer.v1.data.recoveryf56e67d347f89ff5": 12,
+    "franzfer.v1.replay.recoveryf56e67d347f89ff5.archive": 0
+  },
+  "observed_commit_s": 2.8280000000086147,
+  "done": {
+    "pid": 459,
+    "new_connections": 5,
+    "exchange_files": [
+      "progress.enc"
+    ],
+    "recovery_to_file_s": 2.441176436001115,
+    "verified": {
+      "restart.enc": {
+        "size": 1048576,
+        "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+      },
+      "interleaved.enc": {
+        "size": 1048576,
+        "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+      },
+      "progress.enc": {
+        "size": 1048576,
+        "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+      }
+    },
+    "timings": {
+      "kafka_commit": [
+        1,
+        6113221
+      ],
+      "kafka_poll": [
+        16,
+        400411270
+      ],
+      "kafka_produce": [
+        6,
+        1275739954
+      ],
+      "session_retries": [
+        0,
+        0
+      ]
+    }
+  }
+}

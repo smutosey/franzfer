@@ -1,0 +1,70 @@
+{
+  "route": "recoveryf058520fe1140856",
+  "binary": "/build/release/franzfer",
+  "settings": {
+    "receive_workers": 1,
+    "kafka_fetch_backoff_ms": 10,
+    "journal_backend": "sqlite",
+    "process_durability": false
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "disconnected": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "stopped": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 12
+    },
+    "backlog": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 12
+    }
+  },
+  "transfers": [
+    "5768ce16761445848708d40509e68c26",
+    "8a6c6d9370d64eab9e9dc3b54ccfc496",
+    "a993bc2fbcf14a44bfb9613383b7d19a"
+  ],
+  "stop_offline": true,
+  "ready": {
+    "binary_sha256": "97ec630ebd3c428378d44cdeec80171ff11411eb54226faedbe378ce2833cc3f"
+  },
+  "offline": {
+    "pid": 21,
+    "interrupted": 3,
+    "first": {
+      "size": 1048576,
+      "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+    },
+    "second": {
+      "size": 1048576,
+      "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+    }
+  },
+  "stopped": {
+    "pid": 21,
+    "signal": "SIGTERM",
+    "forced": true,
+    "deadline_s": 30,
+    "elapsed_s": 30.003514473000905,
+    "returncode": -9,
+    "rejected": 612
+  },
+  "error": "{\"worker_error\": \"receiver did not exit within 30 s of SIGTERM\"}",
+  "failure": {
+    "worker_error": "receiver did not exit within 30 s of SIGTERM"
+  }
+}

@@ -1,0 +1,16 @@
+test backend::compatibility::failed_native_expiry_stops_owner_without_tombstones ... ok
+test backend::compatibility::legacy_projection_roundtrip ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 13 filtered out; finished in 0.01s
+test backend::valkey::tests::ram ... ok
+test backend::valkey::tests::aof ... ok
+test backend::valkey::tests::history_expiry_ram ... ok
+test backend::valkey::tests::history_expiry_aof ... ok
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 11 filtered out; finished in 3.06s
+test valkey_ram_restores_while_the_server_is_alive ... ok
+test valkey_aof_restores_the_journal ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 5 filtered out; finished in 0.13s
+Valkey aof=false, SQLite peak allocation 0 bytes
+test valkey_ram_history ... ok
+test valkey_aof_history ... ok
+Valkey aof=true, SQLite peak allocation 0 bytes
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.58s

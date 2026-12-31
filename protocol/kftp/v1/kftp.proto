@@ -1,0 +1,93 @@
+syntax = "proto3";
+
+package kftp.v1;
+
+// Kafka value, without a length prefix. The key must match transfer_id.
+// Optional scalars with valid zero values require presence in KFTP/1,
+// except minor (defaults to 0), target and business_id (context dependent).
+message Envelope {
+  uint32 major = 1;
+  uint32 minor = 2;
+  string route = 3;
+  uint64 revision = 4;
+  string sender = 5;
+  bytes transfer_id = 6;
+  bytes publication_id = 7;
+  optional string target = 8;
+  optional uint64 created_ms = 9;
+  oneof body {
+    Inline inline = 10;
+    Begin begin = 11;
+    Chunk chunk = 12;
+    End end = 13;
+    Claim claim = 14;
+    Receipt receipt = 15;
+  }
+  // Unknown body tags must fail closed even if another body is present.
+  // Backward-compatible optional fields start at tag 32.
+  reserved 16 to 31;
+}
+
+message Manifest {
+  string name = 1;
+  optional uint64 size = 2;
+  bytes sha256 = 3;
+  optional string business_id = 4;
+}
+
+message Inline {
+  Manifest manifest = 1;
+  optional bytes data = 2;
+}
+
+message Begin {
+  Manifest manifest = 1;
+  uint32 chunk_bytes = 2;
+  uint32 part_count = 3;
+}
+
+message Chunk {
+  optional uint32 index = 1;
+  bytes data = 2;
+}
+
+message End {
+  uint32 part_count = 1;
+  bytes sha256 = 2;
+}
+
+message Claim {
+  Manifest manifest = 1;
+  string profile = 2;
+  string object_key = 3;
+  string version_id = 4;
+}
+
+message Receipt {
+  bytes event_id = 1;
+  uint64 seq = 2;
+  Stage stage = 3;
+  bytes sha256 = 4;
+  optional Reason reason = 5;
+  optional uint64 observed_ms = 6;
+}
+
+enum Stage {
+  UNSPECIFIED = 0;
+  READY = 1;
+  DELIVERED = 2;
+  ARCHIVED = 3;
+  REJECTED = 4;
+  UNCERTAIN = 5;
+}
+
+enum Reason {
+  NONE = 0;
+  INTEGRITY = 1;
+  POLICY = 2;
+  NAME_CONFLICT = 3;
+  EXPIRED = 4;
+  PUBLISH_UNKNOWN = 5;
+  ID_CONFLICT = 6;
+  INCOMPLETE = 7;
+}

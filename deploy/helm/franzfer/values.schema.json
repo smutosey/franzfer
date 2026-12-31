@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "workload",
+    "image",
+    "claim",
+    "configMap",
+    "certSecret",
+    "storageSecret",
+    "monitorPort",
+    "terminationGracePeriodSeconds",
+    "resources"
+  ],
+  "properties": {
+    "workload": {
+      "enum": [
+        "stopped",
+        "init",
+        "run"
+      ]
+    },
+    "image": {
+      "type": "string",
+      "pattern": "^[^\\s]+$"
+    },
+    "claim": {
+      "type": "string",
+      "pattern": "^[a-z0-9]([-a-z0-9.]*[a-z0-9])?$",
+      "maxLength": 253
+    },
+    "configMap": {
+      "type": "string",
+      "pattern": "^[a-z0-9]([-a-z0-9.]*[a-z0-9])?$",
+      "maxLength": 253
+    },
+    "certSecret": {
+      "type": "string",
+      "pattern": "^[a-z0-9]([-a-z0-9.]*[a-z0-9])?$",
+      "maxLength": 253
+    },
+    "storageSecret": {
+      "type": "string",
+      "pattern": "^([a-z0-9]([-a-z0-9.]*[a-z0-9])?)?$",
+      "maxLength": 253
+    },
+    "monitorPort": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 65535
+    },
+    "terminationGracePeriodSeconds": {
+      "type": "integer",
+      "minimum": 91
+    },
+    "resources": {
+      "type": "object"
+    }
+  }
+}

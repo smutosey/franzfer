@@ -1,0 +1,101 @@
+rule_files: [franzfer.rules.yml]
+evaluation_interval: 1m
+tests:
+  - name: "One missing recipient, a live peer, alert hold and recovery"
+    interval: 1m
+    input_series:
+      - series: 'franzfer_expected_subscription_info{job="franzfer",instance="send",cluster="lab",route="p",sender="gateway",recipient="archive",topic="files",group="a"}'
+        values: '1x8'
+      - series: 'franzfer_expected_subscription_info{job="franzfer",instance="send",cluster="lab",route="p",sender="gateway",recipient="crypto",topic="files",group="b"}'
+        values: '1x8'
+      - series: 'franzfer_route_info{job="franzfer",instance="one",cluster="lab",route="p",sender="gateway",recipient="archive",topic="files",group="a",role="consumer",node="recv"}'
+        values: '1x8'
+      - series: 'franzfer_route_info{job="franzfer",instance="two",cluster="lab",route="p",sender="gateway",recipient="crypto",topic="files",group="b",role="consumer",node="crypto"}'
+        values: '1x8'
+      - series: 'franzfer_ready{job="franzfer",instance="one"}'
+        values: '0x6 1x1'
+      - series: 'franzfer_ready{job="franzfer",instance="two"}'
+        values: '1x8'
+      - series: 'franzfer_consumer_lag_records{job="franzfer",instance="one"}'
+        values: '3x6 0x1'
+      - series: 'franzfer_last_progress_timestamp_seconds{job="franzfer",instance="one"}'
+        values: '-600x6 420x1'
+    alert_rule_test:
+      - eval_time: 2m
+        alertname: FranzferNotReady
+        exp_alerts:
+          - exp_labels: {job: franzfer, instance: one, severity: critical, cluster: lab, route: p, node: recv}
+            exp_annotations:
+              summary: "Route p on recv is not ready. Check free space and the journal."
+      - eval_time: 4m
+        alertname: FranzferMissingRecipient
+        exp_alerts: []
+      - eval_time: 5m
+        alertname: FranzferMissingRecipient
+        exp_alerts:
+          - exp_labels: {job: franzfer, instance: send, severity: warning, cluster: lab, route: p, sender: gateway, recipient: archive, topic: files, group: a}
+            exp_annotations:
+              summary: "Subscriber archive is not ready for p."
+      - eval_time: 6m
+        alertname: FranzferStalled
+        exp_alerts:
+          - exp_labels: {job: franzfer, instance: one, severity: warning, cluster: lab, route: p, node: recv}
+            exp_annotations:
+              summary: "The queue on recv has stalled. Check lag and the age of the statistics."
+      - eval_time: 8m
+        alertname: FranzferStalled
+        exp_alerts: []
+      - eval_time: 8m
+        alertname: FranzferNotReady
+        exp_alerts: []
+      - eval_time: 8m
+        alertname: FranzferMissingRecipient
+        exp_alerts: []
+  - name: "Broker delay, target loss and telemetry drop"
+    interval: 1m
+    input_series:
+      - series: 'up{job="franzfer",instance="send"}'
+        values: '0x3 1x6'
+      - series: 'franzfer_coordinator_waiting{job="franzfer",instance="recv"}'
+        values: '1x3 0x6'
+      - series: 'franzfer_spans_dropped_total{job="franzfer",instance="recv"}'
+        values: '0 1 4x8'
+      - series: 'franzfer_subscriptions_omitted{job="franzfer",instance="send"}'
+        values: '2x3 0x6'
+    alert_rule_test:
+      - eval_time: 2m
+        alertname: FranzferTargetDown
+        exp_alerts:
+          - exp_labels: {job: franzfer, instance: send, severity: critical}
+            exp_annotations:
+              summary: "send is unresponsive. Check the process and local collector."
+      - eval_time: 2m
+        alertname: FranzferWaitingForCoordinator
+        exp_alerts:
+          - exp_labels: {job: franzfer, instance: recv, severity: warning}
+            exp_annotations:
+              summary: "Client recv is waiting for the coordinator. Check the broker and disk latency."
+      - eval_time: 2m
+        alertname: FranzferTelemetryDropped
+        exp_alerts:
+          - exp_labels: {job: franzfer, instance: recv, severity: warning}
+            exp_annotations:
+              summary: "OTLP events were dropped on recv. Check the local collector and its load."
+      - eval_time: 2m
+        alertname: FranzferTopologyTruncated
+        exp_alerts:
+          - exp_labels: {job: franzfer, instance: send, severity: warning}
+            exp_annotations:
+              summary: "The list of expected subscribers for send is limited to 128 entries."
+      - eval_time: 9m
+        alertname: FranzferTargetDown
+        exp_alerts: []
+      - eval_time: 9m
+        alertname: FranzferWaitingForCoordinator
+        exp_alerts: []
+      - eval_time: 9m
+        alertname: FranzferTelemetryDropped
+        exp_alerts: []
+      - eval_time: 9m
+        alertname: FranzferTopologyTruncated
+        exp_alerts: []

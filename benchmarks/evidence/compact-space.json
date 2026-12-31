@@ -1,0 +1,39 @@
+{
+  "started": "2026-12-30T22:29:05.9005678+07:00",
+  "before_free": 45622509568,
+  "before_size": 180026867712,
+  "desktop_already_stopped": true,
+  "diskpart_exit": 0,
+  "after_size": 50235179008,
+  "after_free": 175120343040,
+  "completed": "2026-12-30T22:39:30.2179642+07:00",
+  "ready": {
+    "smokec": {
+      "brokers": 1,
+      "bucket_versioning": "Enabled"
+    },
+    "smokeb": {
+      "brokers": 1,
+      "bucket_versioning": "Enabled"
+    },
+    "legacya": {
+      "brokers": 1
+    }
+  },
+  "valkey_ping_ok_and_key_counts": {
+    "aof": 12,
+    "ram": 0
+  },
+  "after_restart_size": 50268733440,
+  "running": [
+    "franzfer-bench-valkey-56011137-ram",
+    "franzfer-bench-valkey-56011137-aof",
+    "franzfer-lab-legacya-kafka",
+    "franzfer-lab-smokec-s3",
+    "franzfer-lab-smokec-kafka",
+    "franzfer-lab-smokeb-s3",
+    "franzfer-lab-smokeb-kafka"
+  ],
+  "checked": "2026-12-30T22:41:07.4569438+07:00",
+  "after_restart_free": 175119323136
+}

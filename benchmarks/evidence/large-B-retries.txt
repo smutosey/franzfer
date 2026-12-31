@@ -1,0 +1,2 @@
+route benchdbcf1111d00eeda9 paused for 1s: Message consumption error: AllBrokersDown (Local: All broker connections are down)
+route benchdbcf1111d00eeda9 paused for 2s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)

@@ -1,0 +1,23 @@
+# Local copy of the original JVM client
+/kafka-client-master/
+*.zip
+/target/
+/.local/
+/run/
+/benchmarks/results/
+*.sqlite*
+*.db
+.env
+.env.*
+!.env.example
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.crt
+*.local.toml
+
+__pycache__/
+*.pyc
+

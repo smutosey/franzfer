@@ -1,0 +1,196 @@
+==1== Memcheck, a memory error detector
+==1== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==1== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==1== Command: /usr/bin/franzfer --config /config.toml run
+==1== 
+==9== Memcheck, a memory error detector
+==9== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==9== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==9== Command: /usr/bin/franzfer worker
+==9== 
+==10== Memcheck, a memory error detector
+==10== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==10== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==10== Command: /usr/bin/franzfer worker
+==10== 
+==11== Memcheck, a memory error detector
+==11== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==11== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==11== Command: /usr/bin/franzfer worker
+==11== 
+==12== Memcheck, a memory error detector
+==12== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==12== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==12== Command: /usr/bin/franzfer worker
+==12== 
+==13== Memcheck, a memory error detector
+==13== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==13== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==13== Command: /usr/bin/franzfer worker
+==13== 
+==11== 
+==11== HEAP SUMMARY:
+==11==     in use at exit: 37,782 bytes in 89 blocks
+==11==   total heap usage: 53,184 allocs, 53,095 frees, 33,264,649 bytes allocated
+==11== 
+==11== 64 bytes in 1 blocks are possibly lost in loss record 15 of 26
+==11==    at 0x48417B4: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==11==    by 0xA68F7E: <std::thread::thread::Thread>::new (in /usr/bin/franzfer)
+==11==    by 0xA68E4C: <std::thread::thread::Thread>::new_current (in /usr/bin/franzfer)
+==11==    by 0xA7942C: std::thread::current::init_current (in /usr/bin/franzfer)
+==11==    by 0xA5BC42: <std::sync::mpmc::context::Context>::new (in /usr/bin/franzfer)
+==11==    by 0x79A02F: <std::sys::thread_local::native::lazy::Storage<core::cell::Cell<core::option::Option<std::sync::mpmc::context::Context>>, ()>>::get_or_init_slow::<<std::sync::mpmc::context::Context>::with::CONTEXT::{K#0}::{closure#0}::{closure#0}> (in /usr/bin/franzfer)
+==11==    by 0x770A5B: <std::sync::mpmc::array::Channel<(core::result::Result<bool, franzfer_state::Error>, core::time::Duration, bool)>>::recv (in /usr/bin/franzfer)
+==11==    by 0x764D59: <franzfer_state::writer::Journal>::bind_route (in /usr/bin/franzfer)
+==11==    by 0x407772: franzfer::execute_one::{closure#0} (in /usr/bin/franzfer)
+==11==    by 0x3FBCCC: <tokio::runtime::park::CachedParkThread>::block_on::<franzfer::main::{closure#0}> (in /usr/bin/franzfer)
+==11==    by 0x498A1D: franzfer::main (in /usr/bin/franzfer)
+==11==    by 0x4944EA: std::sys::backtrace::__rust_begin_short_backtrace::<fn() -> core::result::Result<(), anyhow::Error>, core::result::Result<(), anyhow::Error>> (in /usr/bin/franzfer)
+==11== 
+==11== LEAK SUMMARY:
+==11==    definitely lost: 0 bytes in 0 blocks
+==11==    indirectly lost: 0 bytes in 0 blocks
+==11==      possibly lost: 64 bytes in 1 blocks
+==11==    still reachable: 37,718 bytes in 88 blocks
+==11==         suppressed: 0 bytes in 0 blocks
+==11== Reachable blocks (those to which a pointer was found) are not shown.
+==11== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==11== 
+==11== For lists of detected and suppressed errors, rerun with: -s
+==11== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==13== 
+==13== HEAP SUMMARY:
+==13==     in use at exit: 37,810 bytes in 88 blocks
+==13==   total heap usage: 55,294 allocs, 55,206 frees, 45,947,838 bytes allocated
+==13== 
+==10== 
+==10== HEAP SUMMARY:
+==10==     in use at exit: 37,809 bytes in 90 blocks
+==10==   total heap usage: 55,777 allocs, 55,687 frees, 33,242,899 bytes allocated
+==10== 
+==10== 64 bytes in 1 blocks are possibly lost in loss record 15 of 26
+==10==    at 0x48417B4: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==10==    by 0xA68F7E: <std::thread::thread::Thread>::new (in /usr/bin/franzfer)
+==10==    by 0xA68E4C: <std::thread::thread::Thread>::new_current (in /usr/bin/franzfer)
+==10==    by 0xA7942C: std::thread::current::init_current (in /usr/bin/franzfer)
+==10==    by 0xA5BC42: <std::sync::mpmc::context::Context>::new (in /usr/bin/franzfer)
+==10==    by 0x79A02F: <std::sys::thread_local::native::lazy::Storage<core::cell::Cell<core::option::Option<std::sync::mpmc::context::Context>>, ()>>::get_or_init_slow::<<std::sync::mpmc::context::Context>::with::CONTEXT::{K#0}::{closure#0}::{closure#0}> (in /usr/bin/franzfer)
+==10==    by 0x770A5B: <std::sync::mpmc::array::Channel<(core::result::Result<bool, franzfer_state::Error>, core::time::Duration, bool)>>::recv (in /usr/bin/franzfer)
+==10==    by 0x764D59: <franzfer_state::writer::Journal>::bind_route (in /usr/bin/franzfer)
+==10==    by 0x407772: franzfer::execute_one::{closure#0} (in /usr/bin/franzfer)
+==10==    by 0x3FBCCC: <tokio::runtime::park::CachedParkThread>::block_on::<franzfer::main::{closure#0}> (in /usr/bin/franzfer)
+==10==    by 0x498A1D: franzfer::main (in /usr/bin/franzfer)
+==10==    by 0x4944EA: std::sys::backtrace::__rust_begin_short_backtrace::<fn() -> core::result::Result<(), anyhow::Error>, core::result::Result<(), anyhow::Error>> (in /usr/bin/franzfer)
+==10== 
+==10== LEAK SUMMARY:
+==10==    definitely lost: 0 bytes in 0 blocks
+==10==    indirectly lost: 0 bytes in 0 blocks
+==10==      possibly lost: 64 bytes in 1 blocks
+==10==    still reachable: 37,745 bytes in 89 blocks
+==10==         suppressed: 0 bytes in 0 blocks
+==10== Reachable blocks (those to which a pointer was found) are not shown.
+==10== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==10== 
+==10== For lists of detected and suppressed errors, rerun with: -s
+==10== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==13== 64 bytes in 1 blocks are possibly lost in loss record 13 of 25
+==13==    at 0x48417B4: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==13==    by 0xA68F7E: <std::thread::thread::Thread>::new (in /usr/bin/franzfer)
+==13==    by 0xA68E4C: <std::thread::thread::Thread>::new_current (in /usr/bin/franzfer)
+==13==    by 0xA7942C: std::thread::current::init_current (in /usr/bin/franzfer)
+==13==    by 0xA5BC42: <std::sync::mpmc::context::Context>::new (in /usr/bin/franzfer)
+==13==    by 0x79A02F: <std::sys::thread_local::native::lazy::Storage<core::cell::Cell<core::option::Option<std::sync::mpmc::context::Context>>, ()>>::get_or_init_slow::<<std::sync::mpmc::context::Context>::with::CONTEXT::{K#0}::{closure#0}::{closure#0}> (in /usr/bin/franzfer)
+==13==    by 0x770A5B: <std::sync::mpmc::array::Channel<(core::result::Result<bool, franzfer_state::Error>, core::time::Duration, bool)>>::recv (in /usr/bin/franzfer)
+==13==    by 0x764D59: <franzfer_state::writer::Journal>::bind_route (in /usr/bin/franzfer)
+==13==    by 0x407772: franzfer::execute_one::{closure#0} (in /usr/bin/franzfer)
+==13==    by 0x3FBCCC: <tokio::runtime::park::CachedParkThread>::block_on::<franzfer::main::{closure#0}> (in /usr/bin/franzfer)
+==13==    by 0x498A1D: franzfer::main (in /usr/bin/franzfer)
+==13==    by 0x4944EA: std::sys::backtrace::__rust_begin_short_backtrace::<fn() -> core::result::Result<(), anyhow::Error>, core::result::Result<(), anyhow::Error>> (in /usr/bin/franzfer)
+==13== 
+==13== LEAK SUMMARY:
+==13==    definitely lost: 0 bytes in 0 blocks
+==13==    indirectly lost: 0 bytes in 0 blocks
+==13==      possibly lost: 64 bytes in 1 blocks
+==13==    still reachable: 37,746 bytes in 87 blocks
+==13==         suppressed: 0 bytes in 0 blocks
+==13== Reachable blocks (those to which a pointer was found) are not shown.
+==13== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==13== 
+==13== For lists of detected and suppressed errors, rerun with: -s
+==13== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==12== 
+==12== HEAP SUMMARY:
+==12==     in use at exit: 40,430 bytes in 90 blocks
+==12==   total heap usage: 62,989 allocs, 62,899 frees, 47,320,896 bytes allocated
+==12== 
+==12== 64 bytes in 1 blocks are possibly lost in loss record 13 of 26
+==12==    at 0x48417B4: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==12==    by 0xA68F7E: <std::thread::thread::Thread>::new (in /usr/bin/franzfer)
+==12==    by 0xA68E4C: <std::thread::thread::Thread>::new_current (in /usr/bin/franzfer)
+==12==    by 0xA7942C: std::thread::current::init_current (in /usr/bin/franzfer)
+==12==    by 0xA5BC42: <std::sync::mpmc::context::Context>::new (in /usr/bin/franzfer)
+==12==    by 0x79A02F: <std::sys::thread_local::native::lazy::Storage<core::cell::Cell<core::option::Option<std::sync::mpmc::context::Context>>, ()>>::get_or_init_slow::<<std::sync::mpmc::context::Context>::with::CONTEXT::{K#0}::{closure#0}::{closure#0}> (in /usr/bin/franzfer)
+==12==    by 0x770A5B: <std::sync::mpmc::array::Channel<(core::result::Result<bool, franzfer_state::Error>, core::time::Duration, bool)>>::recv (in /usr/bin/franzfer)
+==12==    by 0x764D59: <franzfer_state::writer::Journal>::bind_route (in /usr/bin/franzfer)
+==12==    by 0x407772: franzfer::execute_one::{closure#0} (in /usr/bin/franzfer)
+==12==    by 0x3FBCCC: <tokio::runtime::park::CachedParkThread>::block_on::<franzfer::main::{closure#0}> (in /usr/bin/franzfer)
+==12==    by 0x498A1D: franzfer::main (in /usr/bin/franzfer)
+==12==    by 0x4944EA: std::sys::backtrace::__rust_begin_short_backtrace::<fn() -> core::result::Result<(), anyhow::Error>, core::result::Result<(), anyhow::Error>> (in /usr/bin/franzfer)
+==12== 
+==12== LEAK SUMMARY:
+==12==    definitely lost: 0 bytes in 0 blocks
+==12==    indirectly lost: 0 bytes in 0 blocks
+==12==      possibly lost: 64 bytes in 1 blocks
+==12==    still reachable: 40,366 bytes in 89 blocks
+==12==         suppressed: 0 bytes in 0 blocks
+==12== Reachable blocks (those to which a pointer was found) are not shown.
+==12== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==12== 
+==12== For lists of detected and suppressed errors, rerun with: -s
+==12== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==9== 
+==9== HEAP SUMMARY:
+==9==     in use at exit: 37,810 bytes in 90 blocks
+==9==   total heap usage: 53,846 allocs, 53,756 frees, 33,766,153 bytes allocated
+==9== 
+==9== 64 bytes in 1 blocks are possibly lost in loss record 15 of 26
+==9==    at 0x48417B4: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==9==    by 0xA68F7E: <std::thread::thread::Thread>::new (in /usr/bin/franzfer)
+==9==    by 0xA68E4C: <std::thread::thread::Thread>::new_current (in /usr/bin/franzfer)
+==9==    by 0xA7942C: std::thread::current::init_current (in /usr/bin/franzfer)
+==9==    by 0xA5BC42: <std::sync::mpmc::context::Context>::new (in /usr/bin/franzfer)
+==9==    by 0x79A02F: <std::sys::thread_local::native::lazy::Storage<core::cell::Cell<core::option::Option<std::sync::mpmc::context::Context>>, ()>>::get_or_init_slow::<<std::sync::mpmc::context::Context>::with::CONTEXT::{K#0}::{closure#0}::{closure#0}> (in /usr/bin/franzfer)
+==9==    by 0x770A5B: <std::sync::mpmc::array::Channel<(core::result::Result<bool, franzfer_state::Error>, core::time::Duration, bool)>>::recv (in /usr/bin/franzfer)
+==9==    by 0x764D59: <franzfer_state::writer::Journal>::bind_route (in /usr/bin/franzfer)
+==9==    by 0x407772: franzfer::execute_one::{closure#0} (in /usr/bin/franzfer)
+==9==    by 0x3FBCCC: <tokio::runtime::park::CachedParkThread>::block_on::<franzfer::main::{closure#0}> (in /usr/bin/franzfer)
+==9==    by 0x498A1D: franzfer::main (in /usr/bin/franzfer)
+==9==    by 0x4944EA: std::sys::backtrace::__rust_begin_short_backtrace::<fn() -> core::result::Result<(), anyhow::Error>, core::result::Result<(), anyhow::Error>> (in /usr/bin/franzfer)
+==9== 
+==9== LEAK SUMMARY:
+==9==    definitely lost: 0 bytes in 0 blocks
+==9==    indirectly lost: 0 bytes in 0 blocks
+==9==      possibly lost: 64 bytes in 1 blocks
+==9==    still reachable: 37,746 bytes in 89 blocks
+==9==         suppressed: 0 bytes in 0 blocks
+==9== Reachable blocks (those to which a pointer was found) are not shown.
+==9== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==9== 
+==9== For lists of detected and suppressed errors, rerun with: -s
+==9== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==1== 
+==1== HEAP SUMMARY:
+==1==     in use at exit: 26,308 bytes in 78 blocks
+==1==   total heap usage: 1,807 allocs, 1,729 frees, 417,642 bytes allocated
+==1== 
+==1== LEAK SUMMARY:
+==1==    definitely lost: 0 bytes in 0 blocks
+==1==    indirectly lost: 0 bytes in 0 blocks
+==1==      possibly lost: 0 bytes in 0 blocks
+==1==    still reachable: 26,308 bytes in 78 blocks
+==1==         suppressed: 0 bytes in 0 blocks
+==1== Reachable blocks (those to which a pointer was found) are not shown.
+==1== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==1== 
+==1== For lists of detected and suppressed errors, rerun with: -s
+==1== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

@@ -1,0 +1,9 @@
+{"utc": "2026-12-30T16:19:57Z", "topic": "legacy.synthetic.benchb3c4f30ef41013ac.files", "low": 0, "high": 4834, "commit_error": "KafkaError{code=NOT_COORDINATOR,val=16,str=\"Failed to get committed offsets: Broker: Not coordinator\"}"}
+{"utc": "2026-12-30T16:20:09Z", "topic": "legacy.synthetic.benchb3c4f30ef41013ac.files", "low": 0, "high": 4834, "commit_error": "KafkaError{code=NOT_COORDINATOR,val=16,str=\"Failed to get committed offsets: Broker: Not coordinator\"}"}
+{"utc": "2026-12-30T16:20:49Z", "topic": "legacy.synthetic.benchb3c4f30ef41013ac.files", "low": 0, "high": 4834, "commit_error": "KafkaError{code=NOT_COORDINATOR,val=16,str=\"Failed to get committed offsets: Broker: Not coordinator\"}"}
+{"utc": "2026-12-30T16:20:56Z", "topic": "legacy.synthetic.benchb3c4f30ef41013ac.files", "low": 0, "high": 4834, "position": 1105}
+{"utc": "2026-12-30T16:21:01Z", "topic": "legacy.synthetic.benchb3c4f30ef41013ac.files", "low": 0, "high": 4834, "position": 1105}
+{"utc": "2026-12-30T16:21:29Z", "topic": "legacy.synthetic.benchb3c4f30ef41013ac.files", "low": 0, "high": 4834, "position": 1105}
+{"utc": "2026-12-30T16:21:52Z", "topic": "legacy.synthetic.benchb3c4f30ef41013ac.files", "low": 0, "high": 4834, "position": 1105}
+{"utc": "2026-12-30T16:22:46Z", "topic": "legacy.synthetic.benchb3c4f30ef41013ac.files", "low": 0, "high": 4834, "position": 1105}
+{"utc": "2026-12-30T16:24:29Z", "topic": "legacy.synthetic.benchb3c4f30ef41013ac.files", "low": 0, "high": 4834, "position": 1105}

@@ -1,0 +1,14 @@
+[workspace]
+
+[package]
+name = "franzfer-storage-probe"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+redb = "5.0.1"
+rusqlite = { version = "=0.44.0", features = ["bundled"] }
+tempfile = "3"
+heed = { version = "=0.23.1", default-features = false }
+fjall = { version = "=3.1.13", default-features = false }

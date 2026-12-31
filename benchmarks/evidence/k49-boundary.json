@@ -1,0 +1,88 @@
+{
+  "route": "ipc08ce8a93e341be4b",
+  "size": 4294967297,
+  "settings": {
+    "profile": "standard",
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "chunk_bytes": 524288,
+    "kafka_fetch_backoff_ms": 10
+  },
+  "free_before": 975396945920,
+  "recipients": {
+    "crypto": {
+      "first_size": 4294967297,
+      "first_seconds": 131.16049019800266,
+      "sha256": "3af373763a73dded1d01a1fee1b41cdceaed6f3d5ece9b4936bfb397e09fbc9a",
+      "deliveries": 1,
+      "positions": {
+        "franzfer.v1.data.ipc08ce8a93e341be4b": {
+          "committed": 8195,
+          "low": 0,
+          "high": 8195
+        },
+        "franzfer.v1.replay.ipc08ce8a93e341be4b.crypto": {
+          "committed": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "archive": {
+      "first_size": 4294967297,
+      "first_seconds": 131.31799787800264,
+      "sha256": "3af373763a73dded1d01a1fee1b41cdceaed6f3d5ece9b4936bfb397e09fbc9a",
+      "deliveries": 1,
+      "positions": {
+        "franzfer.v1.data.ipc08ce8a93e341be4b": {
+          "committed": 8195,
+          "low": 0,
+          "high": 8195
+        },
+        "franzfer.v1.replay.ipc08ce8a93e341be4b.archive": {
+          "committed": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    }
+  },
+  "binary_sha256": "df98764bdbf50a932e8ec00e9be3ca5635d2d847eb0b762e18da5a6d3c290c94",
+  "sha256": "3af373763a73dded1d01a1fee1b41cdceaed6f3d5ece9b4936bfb397e09fbc9a",
+  "receipts": [
+    {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "8544741b0b1045288e33f2c3211bd591"
+    },
+    {
+      "recipient": "archive",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "8544741b0b1045288e33f2c3211bd591"
+    }
+  ],
+  "usage": {
+    "archive": {
+      "cpu_ticks": 1380,
+      "read_bytes": 8589958542,
+      "write_bytes": 4295151616,
+      "peak_rss_kib": 58872
+    },
+    "crypto": {
+      "cpu_ticks": 1387,
+      "read_bytes": 8589958550,
+      "write_bytes": 4295151616,
+      "peak_rss_kib": 56076
+    },
+    "gateway": {
+      "cpu_ticks": 1107,
+      "read_bytes": 8589962638,
+      "write_bytes": 270336,
+      "peak_rss_kib": 30340
+    }
+  },
+  "host_free_before": 139157147648,
+  "removed_verified_topic": "franzfer.v1.data.ipc08ce8a93e341be4b"
+}

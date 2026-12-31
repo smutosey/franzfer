@@ -1,0 +1,245 @@
+{
+  "--no-default-features": {
+    "passed": 94,
+    "failed": 0,
+    "ignored": 7,
+    "binaries": [
+      [
+        51,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "related_tests": [
+      "test config::tests::move_is_bound_to_receiver_storage ... ok",
+      "test kafka::coordinator::tests::not_coordinator_on_commit_and_fetch ... ignored, uses a local mock Kafka broker; run under timeout",
+      "test kafka::coordinator::tests::coordinator_recovery_reuses_only_remaining_read_budget ... ok",
+      "test kafka::coordinator::tests::monitor_warns_once_and_observes_no_completed_commits ... ok",
+      "test kafka::coordinator::tests::outage_does_not_restart_the_budget_or_retry_commits ... ok",
+      "test kafka::coordinator::tests::permanent_errors_and_incomplete_assignments_fail_closed ... ok",
+      "test send::prefetch::tests::bounded_large_files_only ... ok",
+      "test send::prefetch::tests::buffers_are_reused_in_order_including_a_short_tail ... ok",
+      "test send::prefetch::tests::early_send_failure_releases_blocked_reader ... ok",
+      "test send::prefetch::tests::truncation_growth_and_digest_mismatch_block_end ... ok",
+      "test receive::tests::move_recovery_rechecks_content_and_does_not_replace ... ok",
+      "test receive::tests::move_wave_retires_only_delivered_sources_and_suppresses_replay ... ok"
+    ]
+  },
+  "--all-features": {
+    "passed": 111,
+    "failed": 0,
+    "ignored": 15,
+    "binaries": [
+      [
+        59,
+        0,
+        1
+      ],
+      [
+        8,
+        0,
+        6
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "related_tests": [
+      "test config::tests::move_is_bound_to_receiver_storage ... ok",
+      "test kafka::coordinator::tests::not_coordinator_on_commit_and_fetch ... ignored, uses a local mock Kafka broker; run under timeout",
+      "test kafka::coordinator::tests::coordinator_recovery_reuses_only_remaining_read_budget ... ok",
+      "test kafka::coordinator::tests::monitor_warns_once_and_observes_no_completed_commits ... ok",
+      "test kafka::coordinator::tests::outage_does_not_restart_the_budget_or_retry_commits ... ok",
+      "test kafka::coordinator::tests::permanent_errors_and_incomplete_assignments_fail_closed ... ok",
+      "test send::prefetch::tests::bounded_large_files_only ... ok",
+      "test send::prefetch::tests::buffers_are_reused_in_order_including_a_short_tail ... ok",
+      "test send::prefetch::tests::early_send_failure_releases_blocked_reader ... ok",
+      "test send::prefetch::tests::truncation_growth_and_digest_mismatch_block_end ... ok",
+      "test receive::tests::move_recovery_rechecks_content_and_does_not_replace ... ok",
+      "test receive::tests::move_wave_retires_only_delivered_sources_and_suppresses_replay ... ok"
+    ]
+  },
+  "release_sha256": "9628b198dad8b6969275a644cdd9f4406afc13c6f31fd92f7bbf0dd1803f023e"
+}

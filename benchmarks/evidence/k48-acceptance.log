@@ -1,0 +1,11 @@
+test_both_required (test_observer.ObserverTests.test_both_required) ... ok
+test_duplicate_after_consumption (test_observer.ObserverTests.test_duplicate_after_consumption) ... ok
+test_generator_reproducibility (test_observer.ObserverTests.test_generator_reproducibility) ... ok
+test_partial_and_fix (test_observer.ObserverTests.test_partial_and_fix) ... ok
+test_reject_ambiguous_names (test_observer.ObserverTests.test_reject_ambiguous_names) ... ok
+test_wrong_bytes_same_size (test_observer.ObserverTests.test_wrong_bytes_same_size) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.047s
+
+OK

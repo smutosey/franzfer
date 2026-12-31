@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "corrupt",
+    "events": 1,
+    "names": 1
+  },
+  {
+    "kind": "late_fix",
+    "events": 1,
+    "names": 1
+  },
+  {
+    "kind": "publish",
+    "events": 1000,
+    "names": 1000
+  },
+  {
+    "kind": "valid",
+    "events": 999,
+    "names": 999
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "route": "flow784452e43e57284e",
+  "settings": {
+    "receive_workers": 1,
+    "kafka_fetch_backoff_ms": 10,
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "move_on_delivery": true,
+    "receive_batch_records": 1,
+    "max_file_bytes": 1048576,
+    "spool_quota": 2097152,
+    "reserve_free_bytes": 67108864
+  },
+  "transfers": [
+    "6875da0b855c4b3cafa069e151aec9e3",
+    "8e664b4f09f24d3c84d1e506568cb553"
+  ],
+  "positions": {
+    "initial": {
+      "archive": {
+        "data": 0,
+        "replay": 0
+      },
+      "crypto": {
+        "data": 0,
+        "replay": 0
+      },
+      "low": 0,
+      "high": 0
+    },
+    "open": {
+      "archive": {
+        "data": 0,
+        "replay": 0
+      },
+      "crypto": {
+        "data": 0,
+        "replay": 0
+      },
+      "low": 0,
+      "high": 2
+    },
+    "independent": {
+      "archive": {
+        "data": 0,
+        "replay": 0
+      },
+      "crypto": {
+        "data": 8,
+        "replay": 0
+      },
+      "low": 0,
+      "high": 8
+    },
+    "before_release": {
+      "archive": {
+        "data": 0,
+        "replay": 0
+      },
+      "crypto": {
+        "data": 8,
+        "replay": 0
+      },
+      "low": 0,
+      "high": 8
+    },
+    "recovered": {
+      "archive": {
+        "data": 8,
+        "replay": 0
+      },
+      "crypto": {
+        "data": 8,
+        "replay": 0
+      },
+      "low": 0,
+      "high": 8
+    },
+    "reopened": {
+      "archive": {
+        "data": 8,
+        "replay": 0
+      },
+      "crypto": {
+        "data": 8,
+        "replay": 0
+      },
+      "low": 0,
+      "high": 8
+    }
+  },
+  "groups": {
+    "archive": "franzfer.v1.flow784452e43e57284e.archive",
+    "crypto": "franzfer.v1.flow784452e43e57284e.crypto"
+  },
+  "first_begin_sha256": "7a3da780f4c99f8f346822c33350bf27a5634b6e4cdb784535a40051940be011",
+  "started": {
+    "binary_sha256": "1984723d60fc5bd3af8cbcafba6790f207ab9d459b6546d1791a7958830d85ea",
+    "pids": {
+      "archive": 27,
+      "crypto": 28
+    }
+  },
+  "partial": {
+    "size": 524288,
+    "sha256": "c98514052ecdb251ec294da7393912a750c34da76b5347deea42982b2b0fe628"
+  },
+  "blocked": {
+    "held_bytes": 1572864,
+    "disk_free": 975491641344,
+    "pause_events": 2,
+    "archive_outputs": 0,
+    "quarantine": {},
+    "crypto": {
+      "restart.enc": {
+        "size": 1048576,
+        "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+      },
+      "interleaved.enc": {
+        "size": 1048576,
+        "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+      }
+    }
+  },
+  "released": {},
+  "done": {
+    "archive": {
+      "pid": 27,
+      "files": {
+        "restart.enc": {
+          "size": 1048576,
+          "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+        },
+        "interleaved.enc": {
+          "size": 1048576,
+          "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+        }
+      },
+      "delivered": [
+        "6875da0b855c4b3cafa069e151aec9e3",
+        "8e664b4f09f24d3c84d1e506568cb553"
+      ],
+      "outputs_after_reopen": []
+    },
+    "crypto": {
+      "pid": 28,
+      "files": {
+        "restart.enc": {
+          "size": 1048576,
+          "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+        },
+        "interleaved.enc": {
+          "size": 1048576,
+          "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+        }
+      },
+      "delivered": [
+        "6875da0b855c4b3cafa069e151aec9e3",
+        "8e664b4f09f24d3c84d1e506568cb553"
+      ],
+      "outputs_after_reopen": []
+    }
+  }
+}

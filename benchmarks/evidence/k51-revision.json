@@ -1,0 +1,67 @@
+{
+  "result": "PASS",
+  "image": "franzfer:k51-current",
+  "index": "sha256:7d5de2fa40b01f8d99e294cf2280841eb6210d19797ecf8885bb4a64e30e820f",
+  "lab": "smokec",
+  "route": "oci112d2546bfaf7727",
+  "transfer": "9128347c485840db94bb03779239fda6",
+  "backend": "SQLite FULL",
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "high": 0
+    },
+    "refusal_1": {
+      "data": 0,
+      "replay": 0,
+      "high": 4
+    },
+    "refusal_2": {
+      "data": 0,
+      "replay": 0,
+      "high": 4
+    }
+  },
+  "fault": "revision",
+  "quarantine": "68047dcec09ea561577f65ff3ef34e20ae7e476c6abe1a327fb7b3a76010e427",
+  "attempts": [
+    {
+      "events": [
+        "starting",
+        "connected",
+        "stopped"
+      ],
+      "state": {
+        "incidents": [
+          [
+            "franzfer.v1.data.oci112d2546bfaf7727/0/0/68047dcec09ea561577f65ff3ef34e20ae7e476c6abe1a327fb7b3a76010e427",
+            "wire"
+          ]
+        ],
+        "inbox": 0,
+        "outbox": 0
+      },
+      "delivered": 0
+    },
+    {
+      "events": [
+        "starting",
+        "connected",
+        "stopped"
+      ],
+      "state": {
+        "incidents": [
+          [
+            "franzfer.v1.data.oci112d2546bfaf7727/0/0/68047dcec09ea561577f65ff3ef34e20ae7e476c6abe1a327fb7b3a76010e427",
+            "wire"
+          ]
+        ],
+        "inbox": 0,
+        "outbox": 0
+      },
+      "delivered": 0
+    }
+  ],
+  "move_on_delivery": true
+}

@@ -1,0 +1,100 @@
+{
+  "route": "recovery7225d4f018ed6d79",
+  "binary": "/build/release/franzfer-before-sync",
+  "settings": {
+    "receive_workers": 1,
+    "kafka_fetch_backoff_ms": 10
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "disconnected": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "backlog": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 12
+    },
+    "recovered": {
+      "data": 12,
+      "replay": 0,
+      "low": 0,
+      "high": 12
+    }
+  },
+  "transfers": [
+    "fd7fcaf46fd94c3bab8d0f396aae7d9a",
+    "1af5bfdd18b44bf7a8b55da8826ab8c3",
+    "4b76e146d24846439e5bf91c40905556"
+  ],
+  "ready": {
+    "binary_sha256": "fba589b56ab299b1678b3d1d734798cc8cbdd8c1542bc609d1bf082d27a89845"
+  },
+  "offline": {
+    "pid": 20,
+    "interrupted": 3,
+    "first": {
+      "size": 1048576,
+      "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+    },
+    "second": {
+      "size": 1048576,
+      "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+    }
+  },
+  "online": {
+    "rejected": 246,
+    "outage_s": 12.039794403000997
+  },
+  "last_offsets": {
+    "franzfer.v1.data.recovery7225d4f018ed6d79": 12,
+    "franzfer.v1.replay.recovery7225d4f018ed6d79.archive": 0
+  },
+  "observed_commit_s": 2.625,
+  "done": {
+    "pid": 20,
+    "new_connections": 10,
+    "recovery_to_file_s": 2.3153149520003353,
+    "verified": {
+      "restart.enc": {
+        "size": 1048576,
+        "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+      },
+      "interleaved.enc": {
+        "size": 1048576,
+        "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+      },
+      "progress.enc": {
+        "size": 1048576,
+        "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+      }
+    },
+    "timings": {
+      "kafka_commit": [
+        2,
+        12119744216
+      ],
+      "kafka_poll": [
+        16,
+        377876459
+      ],
+      "kafka_produce": [
+        6,
+        238378948
+      ],
+      "session_retries": [
+        1,
+        0
+      ]
+    }
+  }
+}

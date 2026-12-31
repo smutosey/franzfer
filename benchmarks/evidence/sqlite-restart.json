@@ -1,0 +1,57 @@
+{
+  "route": "restart93e89a0f43dbf6a0",
+  "transfer": "5dcfb8a77e0a45fca741ec4b43c276fa",
+  "settings": {
+    "capture_batch_files": 64,
+    "capture_batch_bytes": 67108864,
+    "receive_workers": 32,
+    "receive_batch_records": 128,
+    "receive_batch_bytes": 41943040
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "after_kill": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 2
+    },
+    "before_restart": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    },
+    "after_delivery": {
+      "data": 4,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    },
+    "after_refetch": {
+      "data": 4,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    }
+  },
+  "binary_sha256": "fba589b56ab299b1678b3d1d734798cc8cbdd8c1542bc609d1bf082d27a89845",
+  "signal": "SIGKILL",
+  "stage": {
+    "size": 524288,
+    "sha256": "c98514052ecdb251ec294da7393912a750c34da76b5347deea42982b2b0fe628"
+  },
+  "delivered": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  },
+  "refetched": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  }
+}

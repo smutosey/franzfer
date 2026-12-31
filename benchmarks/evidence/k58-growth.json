@@ -1,0 +1,65 @@
+{
+  "route": "growth78179571cc02b88e",
+  "transfer": "a18608e716af436fadcf52b5aa6ed58f",
+  "settings": {
+    "profile": "standard",
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "receipts": false,
+    "move_on_delivery": true
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "before_growth": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    },
+    "before_restart": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4,
+      "partition_1": {
+        "committed": null,
+        "low": 0,
+        "high": 0
+      }
+    },
+    "after_refusal": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4,
+      "partition_1": {
+        "committed": null,
+        "low": 0,
+        "high": 0
+      }
+    }
+  },
+  "binary_sha256": "40bf7edb16ebe49f23b626220e70f45492c3659e69a70c62c5cc2a5f89cf483f",
+  "topic_id": "AAAAACRWTlD/////xuYDxg",
+  "partitions": {
+    "configured": 1,
+    "observed": 2
+  },
+  "partition_growth": {
+    "exit": 1,
+    "reason": "topic franzfer.v1.data.growth78179571cc02b88e: invalid partition count or ACL",
+    "journal": {
+      "generation": 1,
+      "safe": 0,
+      "ack": 0,
+      "inbox": [],
+      "outbox": []
+    },
+    "exchange": []
+  }
+}

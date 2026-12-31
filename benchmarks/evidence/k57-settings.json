@@ -1,0 +1,33 @@
+{
+  "linux": [
+    "test settings::tests::environment_only_route ... ok",
+    "test settings::tests::r3_02_recipient_overrides_reject_ambiguous_json_without_echo ... ok",
+    "test settings::tests::preserve_flat_legacy_and_enable_standard ... ok",
+    "test settings::tests::archive_layout_override_is_scoped_to_one_receiver ... ok",
+    "test settings::tests::disk_projection_is_opt_in_and_does_not_change_storage_identity ... ok",
+    "test settings::tests::receipts_override_reaches_every_worker_snapshot ... ok",
+    "test settings::tests::standard_profile_and_typed_precedence ... ok",
+    "test settings::tests::tls_overrides_cannot_use_another_instances_data ... ok",
+    "test settings::tests::memory_limits_and_external_history_are_typed_and_isolated ... ok",
+    "test settings::tests::projected_secret_must_resolve_outside_every_instance ... ok",
+    "test settings::tests::sender_archive_override_is_scoped_and_exclusive ... ok",
+    "test settings::tests::r3_02_manifest_checks_effective_kafka_contract ... ok",
+    "test settings::tests::reject_unsafe_combinations_and_typos ... ok",
+    "test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 127 filtered out; finished in 0.02s"
+  ],
+  "win": [
+    "test settings::tests::r3_02_recipient_overrides_reject_ambiguous_json_without_echo ... ok",
+    "test settings::tests::environment_only_route ... ok",
+    "test settings::tests::disk_projection_is_opt_in_and_does_not_change_storage_identity ... ok",
+    "test settings::tests::preserve_flat_legacy_and_enable_standard ... ok",
+    "test settings::tests::archive_layout_override_is_scoped_to_one_receiver ... ok",
+    "test settings::tests::receipts_override_reaches_every_worker_snapshot ... ok",
+    "test settings::tests::standard_profile_and_typed_precedence ... ok",
+    "test settings::tests::tls_overrides_cannot_use_another_instances_data ... ok",
+    "test settings::tests::sender_archive_override_is_scoped_and_exclusive ... ok",
+    "test settings::tests::memory_limits_and_external_history_are_typed_and_isolated ... ok",
+    "test settings::tests::r3_02_manifest_checks_effective_kafka_contract ... ok",
+    "test settings::tests::reject_unsafe_combinations_and_typos ... ok",
+    "test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 125 filtered out; finished in 0.02s"
+  ]
+}

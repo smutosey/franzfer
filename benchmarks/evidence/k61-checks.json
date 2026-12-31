@@ -1,0 +1,148 @@
+{
+  "linux": {
+    "kafka": {
+      "passed_failed_ignored": [242, 0, 11],
+      "per_suite": [
+        [173, 0, 1],
+        [0, 0, 0],
+        [4, 0, 0],
+        [2, 0, 0],
+        [0, 0, 1],
+        [0, 0, 1],
+        [0, 0, 0],
+        [3, 0, 0],
+        [1, 0, 0],
+        [14, 0, 4],
+        [5, 0, 2],
+        [5, 0, 0],
+        [1, 0, 0],
+        [14, 0, 0],
+        [1, 0, 0],
+        [0, 0, 2],
+        [12, 0, 0],
+        [1, 0, 0],
+        [0, 0, 0],
+        [1, 0, 0],
+        [3, 0, 0],
+        [1, 0, 0],
+        [1, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0]
+      ]
+    },
+    "all": {
+      "passed_failed_ignored": [261, 0, 19],
+      "per_suite": [
+        [182, 0, 1],
+        [9, 0, 6],
+        [4, 0, 0],
+        [2, 0, 0],
+        [0, 0, 1],
+        [0, 0, 1],
+        [0, 0, 1],
+        [3, 0, 0],
+        [1, 0, 0],
+        [15, 0, 5],
+        [5, 0, 2],
+        [5, 0, 0],
+        [1, 0, 0],
+        [14, 0, 0],
+        [1, 0, 0],
+        [0, 0, 2],
+        [12, 0, 0],
+        [1, 0, 0],
+        [0, 0, 0],
+        [1, 0, 0],
+        [3, 0, 0],
+        [1, 0, 0],
+        [1, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0]
+      ]
+    },
+    "regressions": [
+      "sqlite_rejects_journal_without_kafka_namespace",
+      "single_file_capture_limits_recovery_to_one_unfinished_plan",
+      "init_checks_tls_before_mutating_managed_directories"
+    ]
+  },
+  "windows": {
+    "kafka": {
+      "passed_failed_ignored": [239, 0, 11],
+      "per_suite": [
+        [171, 0, 1],
+        [0, 0, 0],
+        [4, 0, 0],
+        [2, 0, 0],
+        [0, 0, 1],
+        [0, 0, 1],
+        [0, 0, 0],
+        [3, 0, 0],
+        [1, 0, 0],
+        [13, 0, 4],
+        [5, 0, 2],
+        [5, 0, 0],
+        [1, 0, 0],
+        [14, 0, 0],
+        [1, 0, 0],
+        [0, 0, 2],
+        [12, 0, 0],
+        [1, 0, 0],
+        [0, 0, 0],
+        [1, 0, 0],
+        [3, 0, 0],
+        [1, 0, 0],
+        [1, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0]
+      ]
+    },
+    "all": {
+      "passed_failed_ignored": [258, 0, 19],
+      "per_suite": [
+        [180, 0, 1],
+        [9, 0, 6],
+        [4, 0, 0],
+        [2, 0, 0],
+        [0, 0, 1],
+        [0, 0, 1],
+        [0, 0, 1],
+        [3, 0, 0],
+        [1, 0, 0],
+        [14, 0, 5],
+        [5, 0, 2],
+        [5, 0, 0],
+        [1, 0, 0],
+        [14, 0, 0],
+        [1, 0, 0],
+        [0, 0, 2],
+        [12, 0, 0],
+        [1, 0, 0],
+        [0, 0, 0],
+        [1, 0, 0],
+        [3, 0, 0],
+        [1, 0, 0],
+        [1, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0],
+        [0, 0, 0]
+      ]
+    },
+    "regressions": [
+      "sqlite_rejects_journal_without_kafka_namespace",
+      "single_file_capture_limits_recovery_to_one_unfinished_plan",
+      "init_checks_tls_before_mutating_managed_directories"
+    ]
+  },
+  "wire": "65 vectors (20 accepted, 45 rejected), 6 assembly sequences: PASS",
+  "deb": "3122d5d350530283802378b974709454cef7c781dba1713557aad5ca59e757b8  ./franzfer_0.1.0_amd64.deb",
+  "windows_manifest": [
+    "6EC0F55F8A159387778E061D9CCA33832F56630D71F3BAF719EECD3F32F0B451  dependencies.txt",
+    "85FE62AA309144104A33A9BA1B56C6CD4006D42D0C424992E632F69921CBA83A  franzfer.exe",
+    "C727E957D69DDC62F65BF881CA4DE67AC33082497762908F5DC1747C56D439CA  install.ps1",
+    "88605BE263B8B74F050B81436A1769B7DB5F03069D4567E6A386B262253B70D5  README.md"
+  ]
+}

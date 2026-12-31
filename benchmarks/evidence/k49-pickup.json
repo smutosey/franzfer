@@ -1,0 +1,50 @@
+{
+  "route": "ipc1e5651ee9ee677c4",
+  "binary_sha256": "df98764bdbf50a932e8ec00e9be3ca5635d2d847eb0b762e18da5a6d3c290c94",
+  "uncertain": {
+    "publication": "b6fbda657247484e99ba97783e5d5e9a",
+    "recipient": "archive",
+    "revision": 1,
+    "route": "ipc1e5651ee9ee677c4",
+    "sender": "gateway",
+    "seq": 2,
+    "sha256": "a54ff69ba1bdd0ffbe712dd7c0d3e7a97f277ea16b4b1459bf56c3c17a90e129",
+    "size": 22,
+    "stage": "UNCERTAIN",
+    "transfer": "b90fb1c71b754b43bfe4048660032489"
+  },
+  "live_exit": 1,
+  "wrong_digest_exit": 1,
+  "confirmed": {
+    "changed": true,
+    "state": "EXTERNAL_PICKUP",
+    "transfer": "b90fb1c71b754b43bfe4048660032489"
+  },
+  "repeated": {
+    "changed": false,
+    "state": "EXTERNAL_PICKUP",
+    "transfer": "b90fb1c71b754b43bfe4048660032489"
+  },
+  "sender": [
+    {
+      "recipient": "archive",
+      "seq": 2,
+      "stage": "Uncertain",
+      "transfer": "b90fb1c71b754b43bfe4048660032489"
+    },
+    {
+      "recipient": "archive",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "be0e34f7def949278922e888c8094d87"
+    }
+  ],
+  "audit": [
+    [
+      "pickup/43B0377EE381A06AF173514920C271D6F84523EFE6E2433C95025A9F9691DC31/case_1",
+      "OK"
+    ]
+  ],
+  "lost_audit_exit": 1,
+  "second_verified": true
+}

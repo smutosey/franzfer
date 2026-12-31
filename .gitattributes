@@ -1,0 +1,16 @@
+*.sh text eol=lf
+*.rs text eol=lf
+*.proto text eol=lf
+*.toml text eol=lf
+Cargo.lock text eol=lf
+*.patch text eol=lf
+
+# Exclude development workloads and fixtures from language statistics.
+# Keep deployment scripts and the Windows installer visible.
+benchmarks/** linguist-detectable=false
+tests/** linguist-detectable=false
+tools/** linguist-detectable=false
+.github/ci/** linguist-detectable=false
+deploy/container/smoke.py linguist-detectable=false
+deploy/windows/test-offline.ps1 linguist-detectable=false
+crates/vendor/** linguist-vendored

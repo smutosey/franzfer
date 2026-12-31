@@ -1,0 +1,130 @@
+--- a/crates/franzfer-agent/src/send.rs
++++ b/crates/franzfer-agent/src/send.rs
+@@ -411,7 +411,7 @@
+     let size = job.manifest.size;
+     let original = target.is_none();
+     // Recovery confirms each job immediately. Targeted replays use a separate topic.
+-    publish_ready(c, p, job, target)
++    publish_ready(c, p, job, target, |_| Ok(()))
+         .await
+         .inspect_err(|err| telemetry::files::PUBLISH.report(id, err))?;
+     if original {
+@@ -426,6 +426,7 @@
+     p: &FutureProducer,
+     prepared: Prepared,
+     target: Option<String>,
++    before_begin: impl FnOnce(i32) -> Result<()>,
+ ) -> Result<()> {
+     let _publish = telemetry::SENDER_PUBLISH.start();
+     let Prepared {
+@@ -491,6 +492,7 @@
+             chunk_bytes: plan.chunk,
+             part_count: n,
+         };
++        before_begin(part)?;
+         // Measure wall time inside the send calls only. In-flight records
+         // overlap local reads and hashing, so do not sum delivery latencies.
+         let begin = telemetry::SENDER_KAFKA.start();
+@@ -742,6 +744,7 @@
+     transfer: Id,
+     publication: Id,
+     size: u64,
++    partition: i32,
+ }
+ 
+ impl From<&Prepared> for Acknowledged {
+@@ -750,6 +753,7 @@
+             transfer: job.transfer.id,
+             publication: job.publication,
+             size: job.manifest.size,
++            partition: job.plan.partition,
+         }
+     }
+ }
+@@ -843,7 +847,8 @@
+         }
+         let job = self.prepared.next().context("missing planned job")?;
+         let ack = Acknowledged::from(&job);
+-        if let Err(error) = publish_ready(c, p, job, None).await {
++        if let Err(error) = publish_ready(c, p, job, None, |part| self.before_begin(j, part)).await
++        {
+             telemetry::files::PUBLISH.report(ack.transfer, &error);
+             self.flush(j)?;
+             return Err(error);
+@@ -855,8 +860,22 @@
+         Ok(true)
+     }
+ 
+-    /// Only completed sends enter this bounded buffer. Until commit, recovery
+-    /// sees the whole batch, even if a later multipart send has started (Q5).
++    // After a crash unfinished jobs replay in capture order. Once Begin(B) can
++    // reach Kafka, replaying an earlier A in that partition would interleave
++    // A with the open B. Other partitions and inline records can still batch.
++    fn before_begin(&mut self, j: &Journal, partition: i32) -> Result<()> {
++        if self
++            .acknowledged
++            .iter()
++            .any(|ack| ack.partition == partition)
++        {
++            self.flush(j)?;
++        }
++        Ok(())
++    }
++
++    /// Only completed sends enter this bounded buffer. A crash before commit
++    /// leaves the original plans and IDs available for idempotent redelivery.
+     pub fn flush(&mut self, j: &Journal) -> Result<()> {
+         if !self.acknowledged.is_empty() {
+             {
+--- a/crates/franzfer-agent/src/send/scan_tests.rs
++++ b/crates/franzfer-agent/src/send/scan_tests.rs
+@@ -125,6 +125,49 @@
+     );
+     assert_eq!(j.plan_for(t.id)?, plan);
+     assert_eq!(j.stage(t.id)?.as_deref(), Some("PUBLISHED"));
++    Ok(())
++}
++
++#[tokio::test]
++async fn recovery_starts_at_open_multipart_after_batched_inline_ack() -> Result<()> {
++    let root = tempfile::tempdir()?;
++    let mut c = setup(root.path())?;
++    c.partitions = 1;
++    c.chunk_bytes = 4096;
++    c.max_record_bytes = 8192;
++    let db = root.path().join("journal");
++    let j = Journal::create(&db, "sender")?;
++    write(c.exchange.join("doc1.enc"), b"inline")?;
++    write(c.exchange.join("doc2.enc"), vec![1; c.max_record_bytes])?;
++    let mut batch = Inputs::default().next_batch(&c)?;
++    batch.sort_by(|a, b| a.source.cmp(&b.source));
++    let mut jobs = Scan::prepare_batch(&c, &j, batch)?.into_iter();
++    let first = jobs.next().unwrap();
++    let second = jobs.next().unwrap();
++    let mut scan = Scan::start(&j, false)?;
++    scan.acknowledged.push(Acknowledged::from(&first));
++    scan.before_begin(&j, 1)?;
++    assert_eq!(j.unfinished()?.len(), 2, "independent partition can batch");
++
++    // Interrupt at the last local boundary before Begin. No broker is used.
++    let producer: FutureProducer = rdkafka::ClientConfig::new()
++        .set("message.timeout.ms", "100")
++        .create()?;
++    let transfer = second.transfer.clone();
++    let publication = second.publication;
++    let error = publish_ready(&c, &producer, second, None, |part| {
++        scan.before_begin(&j, part)?;
++        anyhow::bail!("stop before Begin")
++    })
++    .await
++    .unwrap_err();
++    assert_eq!(error.to_string(), "stop before Begin");
++    drop(scan);
++    drop(j);
++    let j = Journal::open(&db, "sender")?;
++    assert_eq!(j.unfinished()?.as_slice(), std::slice::from_ref(&transfer));
++    let resumed = prepare_pending(&c, &j, transfer, None).await?;
++    assert_eq!(resumed.publication, publication);
+     Ok(())
+ }
+ 

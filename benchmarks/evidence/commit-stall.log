@@ -1,0 +1,7 @@
+   Compiling franzfer-agent v0.1.0 (/work/crates/franzfer-agent)
+    Finished `test` profile [unoptimized] target(s) in 2.45s
+     Running unittests src/main.rs (/build/debug/build/franzfer-agent/8c347e188651c77f/out/franzfer-8c347e188651c77f)
+
+running 1 test
+Kafka fault injection waiting 10.000104281s for OffsetCommit response for 1 partition(s), no new session until completion
+test kafka::coordinator::tests::not_coordinator_on_commit_and_fetch has been running for over 60 seconds

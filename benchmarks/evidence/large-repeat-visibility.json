@@ -1,0 +1,10 @@
+{
+  "monotonic_ns": 1824424839620,
+  "bytes": {
+    "archive/tmp/synthetic-000002.enc.legacy.synthetic.bench576870e09adeadd5.files.tmp": 1073741824,
+    "archive/tmp/synthetic-000001.enc.legacy.synthetic.bench576870e09adeadd5.files.tmp": 1073741824,
+    "archive/tmp/synthetic-000000.enc.legacy.synthetic.bench576870e09adeadd5.files.tmp": 3332655,
+    "archive/exchange/synthetic-000001.enc": 848723968,
+    "archive/exchange/synthetic-000002.enc": 885153792
+  }
+}

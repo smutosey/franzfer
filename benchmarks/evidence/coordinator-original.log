@@ -1,0 +1,3 @@
+[2026-12-30 07:01:53,547] INFO [BrokerLifecycleManager id=1] Unable to send a heartbeat because the RPC got timed out before it could be sent. (kafka.server.BrokerLifecycleManager)
+[2026-12-30 07:01:55,263] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-0 with epoch OptionalInt[19] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)
+[2026-12-30 07:02:45,313] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-0 with epoch 20 in 32ms where 0ms was spent in the scheduler. Loaded 13695 records which total to 2577635 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)

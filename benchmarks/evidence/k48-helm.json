@@ -1,0 +1,78 @@
+{
+  "helm": "v3.19.0+g3d8990f",
+  "image": "alpine/helm@sha256:aef9b56f64e866207d9591d0abd8f6d767b36aadd12edf68f8a719716d9d29c9",
+  "lint": "1 chart(s) linted, 0 chart(s) failed",
+  "cluster_tested": false,
+  "stopped": {
+    "checks": [
+      "automountServiceAccountToken: false",
+      "fsGroupChangePolicy: OnRootMismatch",
+      "runAsUser: 10001",
+      "allowPrivilegeEscalation: false",
+      "readOnlyRootFilesystem: true",
+      "claimName: \"franzfer-data\"",
+      "secretName: \"franzfer-certs\"",
+      "name: \"franzfer-config\"",
+      "kind: Deployment",
+      "replicas: 0",
+      "type: Recreate",
+      "\"run\"]",
+      "readinessProbe:",
+      "GET /ready HTTP/1.1",
+      "/dev/tcp/127.0.0.1/9090"
+    ],
+    "render_sha256": "b91e4bd73de7440c8e4dde19707c0e5713987c2f2fe2ea7a4bdfc98140cb16f7"
+  },
+  "init": {
+    "checks": [
+      "automountServiceAccountToken: false",
+      "fsGroupChangePolicy: OnRootMismatch",
+      "runAsUser: 10001",
+      "allowPrivilegeEscalation: false",
+      "readOnlyRootFilesystem: true",
+      "claimName: \"franzfer-data\"",
+      "secretName: \"franzfer-certs\"",
+      "name: \"franzfer-config\"",
+      "kind: Job",
+      "parallelism: 1",
+      "completions: 1",
+      "backoffLimit: 0",
+      "restartPolicy: Never",
+      "app.kubernetes.io/name: franzfer-init",
+      "\"init\"]"
+    ],
+    "render_sha256": "cf645974f74b64287e312f75bfb44b148a75ad303117ddb1c30140e85e6bf211"
+  },
+  "run": {
+    "checks": [
+      "automountServiceAccountToken: false",
+      "fsGroupChangePolicy: OnRootMismatch",
+      "runAsUser: 10001",
+      "allowPrivilegeEscalation: false",
+      "readOnlyRootFilesystem: true",
+      "claimName: \"franzfer-data\"",
+      "secretName: \"franzfer-certs\"",
+      "name: \"franzfer-config\"",
+      "kind: Deployment",
+      "replicas: 1",
+      "type: Recreate",
+      "\"run\"]",
+      "readinessProbe:",
+      "GET /ready HTTP/1.1",
+      "/dev/tcp/127.0.0.1/9090"
+    ],
+    "render_sha256": "6de21391d80bd330d54b4fd8079acd6554574706009e794bf8cd428508eec7a3"
+  },
+  "probe": {
+    "image": "python@sha256:e7eb637a371cde6969075753238611dfda78dc9eeea4b5790708ebf4f1addee7",
+    "missing_journal": "fail",
+    "503": "fail",
+    "200": "pass"
+  },
+  "rejected": [
+    "replicas=2",
+    "workload=restart",
+    "monitorPort=65536",
+    "terminationGracePeriodSeconds=90"
+  ]
+}

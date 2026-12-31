@@ -1,0 +1,7 @@
+{
+  "image": "sha256:fbaf3e48ece92717197578989ab47042c98a4aecf6b64e38c09031fd60f41c85",
+  "config": "deploy/helm/franzfer.toml",
+  "sha256": "df77e7eec8f7464dd5ba29e718a4148c8da79418d3605697af2fef458f1f4c72",
+  "command": "check-config",
+  "result": "configuration OK"
+}

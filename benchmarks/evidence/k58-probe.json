@@ -1,0 +1,520 @@
+{
+  "sqlite": "3.40.1",
+  "synchronous": 2,
+  "page_size": 4096,
+  "samples_ns": [
+    {
+      "append": 4912385,
+      "commit": 4380818,
+      "dirty_batch": 31863927,
+      "clean_batch": 1931863,
+      "target_dir": 4073742,
+      "source_dir": 1563
+    },
+    {
+      "commit": 4465878,
+      "append": 4864254,
+      "dirty_batch": 63088562,
+      "clean_batch": 4213985,
+      "target_dir": 5205344,
+      "source_dir": 1603
+    },
+    {
+      "append": 5028827,
+      "commit": 4300238,
+      "dirty_batch": 44538814,
+      "clean_batch": 2139782,
+      "target_dir": 4416845,
+      "source_dir": 1493
+    },
+    {
+      "commit": 5259766,
+      "append": 4777501,
+      "dirty_batch": 100118958,
+      "clean_batch": 1684200,
+      "target_dir": 4466081,
+      "source_dir": 4573038
+    },
+    {
+      "append": 6439985,
+      "commit": 5009998,
+      "dirty_batch": 168262311,
+      "clean_batch": 63032264,
+      "target_dir": 30223798,
+      "source_dir": 33438762
+    },
+    {
+      "commit": 60195046,
+      "append": 60406452,
+      "dirty_batch": 58284502,
+      "clean_batch": 14954166,
+      "target_dir": 8753698,
+      "source_dir": 1553
+    },
+    {
+      "append": 4692568,
+      "commit": 4779830,
+      "dirty_batch": 88274446,
+      "clean_batch": 1316203,
+      "target_dir": 4157428,
+      "source_dir": 1913
+    },
+    {
+      "commit": 4422536,
+      "append": 4722598,
+      "dirty_batch": 69178172,
+      "clean_batch": 1632231,
+      "target_dir": 6190963,
+      "source_dir": 1573
+    },
+    {
+      "append": 4646957,
+      "commit": 5535814,
+      "dirty_batch": 50493282,
+      "clean_batch": 1444509,
+      "target_dir": 4328010,
+      "source_dir": 1713
+    },
+    {
+      "commit": 5030555,
+      "append": 5083526,
+      "dirty_batch": 101056635,
+      "clean_batch": 2961466,
+      "target_dir": 4148331,
+      "source_dir": 1543
+    },
+    {
+      "append": 4273126,
+      "commit": 4295328,
+      "dirty_batch": 60174933,
+      "clean_batch": 2095239,
+      "target_dir": 4330974,
+      "source_dir": 1482
+    },
+    {
+      "commit": 5244619,
+      "append": 4767978,
+      "dirty_batch": 79756798,
+      "clean_batch": 15883027,
+      "target_dir": 7433725,
+      "source_dir": 1923
+    },
+    {
+      "append": 7215409,
+      "commit": 5136359,
+      "dirty_batch": 127731462,
+      "clean_batch": 15596636,
+      "target_dir": 15400509,
+      "source_dir": 1473
+    },
+    {
+      "commit": 4363810,
+      "append": 4664189,
+      "dirty_batch": 115284539,
+      "clean_batch": 15206834,
+      "target_dir": 4313420,
+      "source_dir": 1814
+    },
+    {
+      "append": 4510671,
+      "commit": 4453995,
+      "dirty_batch": 102570166,
+      "clean_batch": 24245273,
+      "target_dir": 36569957,
+      "source_dir": 1552
+    },
+    {
+      "commit": 5046602,
+      "append": 8053681,
+      "dirty_batch": 111666288,
+      "clean_batch": 11387329,
+      "target_dir": 5636647,
+      "source_dir": 1794
+    },
+    {
+      "append": 4584736,
+      "commit": 4683610,
+      "dirty_batch": 116928839,
+      "clean_batch": 16379760,
+      "target_dir": 4845089,
+      "source_dir": 1774
+    },
+    {
+      "commit": 23228411,
+      "append": 6223614,
+      "dirty_batch": 112783518,
+      "clean_batch": 14753603,
+      "target_dir": 17040474,
+      "source_dir": 1603
+    },
+    {
+      "append": 6639885,
+      "commit": 28791017,
+      "dirty_batch": 94244123,
+      "clean_batch": 31493419,
+      "target_dir": 11917259,
+      "source_dir": 4467935
+    },
+    {
+      "commit": 10845495,
+      "append": 6895993,
+      "dirty_batch": 88042281,
+      "clean_batch": 15898166,
+      "target_dir": 14447194,
+      "source_dir": 1624
+    },
+    {
+      "append": 6090294,
+      "commit": 5253124,
+      "dirty_batch": 60449037,
+      "clean_batch": 14943591,
+      "target_dir": 5458428,
+      "source_dir": 2244
+    },
+    {
+      "commit": 4561878,
+      "append": 4642984,
+      "dirty_batch": 102799226,
+      "clean_batch": 14754744,
+      "target_dir": 5584216,
+      "source_dir": 1503
+    },
+    {
+      "append": 6340929,
+      "commit": 4543046,
+      "dirty_batch": 47531548,
+      "clean_batch": 25790538,
+      "target_dir": 5472039,
+      "source_dir": 2064
+    },
+    {
+      "commit": 6246902,
+      "append": 4602268,
+      "dirty_batch": 109489105,
+      "clean_batch": 13648373,
+      "target_dir": 7547275,
+      "source_dir": 1803
+    },
+    {
+      "append": 6010283,
+      "commit": 4927112,
+      "dirty_batch": 59934662,
+      "clean_batch": 38805045,
+      "target_dir": 7910228,
+      "source_dir": 4323119
+    },
+    {
+      "commit": 4457851,
+      "append": 4562929,
+      "dirty_batch": 159120350,
+      "clean_batch": 13888547,
+      "target_dir": 5429915,
+      "source_dir": 1533
+    },
+    {
+      "append": 8131222,
+      "commit": 4359291,
+      "dirty_batch": 126293490,
+      "clean_batch": 16216729,
+      "target_dir": 5859440,
+      "source_dir": 2114
+    },
+    {
+      "commit": 6631940,
+      "append": 10211985,
+      "dirty_batch": 107494556,
+      "clean_batch": 15561941,
+      "target_dir": 5181077,
+      "source_dir": 1533
+    },
+    {
+      "append": 5004527,
+      "commit": 14547072,
+      "dirty_batch": 94016326,
+      "clean_batch": 1658556,
+      "target_dir": 4655163,
+      "source_dir": 1553
+    },
+    {
+      "commit": 68343998,
+      "append": 9864838,
+      "dirty_batch": 74595316,
+      "clean_batch": 13456572,
+      "target_dir": 5664390,
+      "source_dir": 1793
+    },
+    {
+      "append": 4913966,
+      "commit": 6380888,
+      "dirty_batch": 74452339,
+      "clean_batch": 15916392,
+      "target_dir": 5941940,
+      "source_dir": 1644
+    },
+    {
+      "commit": 4549863,
+      "append": 6078281,
+      "dirty_batch": 82960788,
+      "clean_batch": 11907146,
+      "target_dir": 7425599,
+      "source_dir": 2044
+    },
+    {
+      "append": 4781388,
+      "commit": 10777616,
+      "dirty_batch": 305771185,
+      "clean_batch": 11498974,
+      "target_dir": 7075221,
+      "source_dir": 1834
+    },
+    {
+      "commit": 4739530,
+      "append": 4507856,
+      "dirty_batch": 333058541,
+      "clean_batch": 48273078,
+      "target_dir": 82389061,
+      "source_dir": 5109
+    },
+    {
+      "append": 14967910,
+      "commit": 4715115,
+      "dirty_batch": 108680928,
+      "clean_batch": 13464551,
+      "target_dir": 5089056,
+      "source_dir": 1833
+    },
+    {
+      "commit": 4730728,
+      "append": 10015297,
+      "dirty_batch": 150825240,
+      "clean_batch": 71664520,
+      "target_dir": 9560278,
+      "source_dir": 1543
+    },
+    {
+      "append": 7670357,
+      "commit": 13845087,
+      "dirty_batch": 298997274,
+      "clean_batch": 46280551,
+      "target_dir": 7745889,
+      "source_dir": 1824
+    },
+    {
+      "commit": 4991126,
+      "append": 4928239,
+      "dirty_batch": 257166400,
+      "clean_batch": 21305275,
+      "target_dir": 5879979,
+      "source_dir": 1603
+    },
+    {
+      "append": 7347470,
+      "commit": 7075122,
+      "dirty_batch": 91335848,
+      "clean_batch": 24104850,
+      "target_dir": 14638090,
+      "source_dir": 1643
+    },
+    {
+      "commit": 4559769,
+      "append": 7957255,
+      "dirty_batch": 118797510,
+      "clean_batch": 16936754,
+      "target_dir": 6348198,
+      "source_dir": 2545
+    },
+    {
+      "append": 5079458,
+      "commit": 5712760,
+      "dirty_batch": 148759893,
+      "clean_batch": 14137752,
+      "target_dir": 4312183,
+      "source_dir": 1583
+    },
+    {
+      "commit": 4900362,
+      "append": 4942086,
+      "dirty_batch": 82382322,
+      "clean_batch": 15959045,
+      "target_dir": 35451598,
+      "source_dir": 6607920
+    },
+    {
+      "append": 8854202,
+      "commit": 8561454,
+      "dirty_batch": 78301994,
+      "clean_batch": 16213848,
+      "target_dir": 6407314,
+      "source_dir": 1603
+    },
+    {
+      "commit": 24755104,
+      "append": 9910319,
+      "dirty_batch": 64890009,
+      "clean_batch": 14469836,
+      "target_dir": 5752515,
+      "source_dir": 1563
+    },
+    {
+      "append": 6502960,
+      "commit": 4896063,
+      "dirty_batch": 78646721,
+      "clean_batch": 30424858,
+      "target_dir": 6025113,
+      "source_dir": 1643
+    },
+    {
+      "commit": 7552004,
+      "append": 4516658,
+      "dirty_batch": 110631712,
+      "clean_batch": 20971614,
+      "target_dir": 9807530,
+      "source_dir": 1774
+    },
+    {
+      "append": 7104557,
+      "commit": 5223023,
+      "dirty_batch": 165911256,
+      "clean_batch": 16401346,
+      "target_dir": 9097994,
+      "source_dir": 1724
+    },
+    {
+      "commit": 6561046,
+      "append": 4613344,
+      "dirty_batch": 114879440,
+      "clean_batch": 18315229,
+      "target_dir": 5698845,
+      "source_dir": 1813
+    },
+    {
+      "append": 68179973,
+      "commit": 44984259,
+      "dirty_batch": 153434620,
+      "clean_batch": 66592827,
+      "target_dir": 15184446,
+      "source_dir": 1583
+    },
+    {
+      "commit": 5208134,
+      "append": 19154850,
+      "dirty_batch": 135883904,
+      "clean_batch": 19033037,
+      "target_dir": 11546542,
+      "source_dir": 1804
+    },
+    {
+      "append": 8533669,
+      "commit": 5921011,
+      "dirty_batch": 113592171,
+      "clean_batch": 10013086,
+      "target_dir": 5977833,
+      "source_dir": 1553
+    },
+    {
+      "commit": 6065939,
+      "append": 5122314,
+      "dirty_batch": 109873920,
+      "clean_batch": 14128962,
+      "target_dir": 6829878,
+      "source_dir": 1563
+    },
+    {
+      "append": 6271638,
+      "commit": 4602257,
+      "dirty_batch": 141988385,
+      "clean_batch": 14517773,
+      "target_dir": 7963747,
+      "source_dir": 1854
+    },
+    {
+      "commit": 4668584,
+      "append": 4587224,
+      "dirty_batch": 136223816,
+      "clean_batch": 17420086,
+      "target_dir": 9254410,
+      "source_dir": 1763
+    },
+    {
+      "append": 9423833,
+      "commit": 5243677,
+      "dirty_batch": 177831781,
+      "clean_batch": 15685911,
+      "target_dir": 16081595,
+      "source_dir": 1553
+    },
+    {
+      "commit": 7082475,
+      "append": 64177418,
+      "dirty_batch": 111895155,
+      "clean_batch": 23059325,
+      "target_dir": 7895606,
+      "source_dir": 1603
+    },
+    {
+      "append": 25091013,
+      "commit": 5968676,
+      "dirty_batch": 166955824,
+      "clean_batch": 14729941,
+      "target_dir": 5467431,
+      "source_dir": 1593
+    },
+    {
+      "commit": 7500265,
+      "append": 4287964,
+      "dirty_batch": 107116345,
+      "clean_batch": 14886361,
+      "target_dir": 7284630,
+      "source_dir": 1593
+    },
+    {
+      "append": 4384840,
+      "commit": 4338999,
+      "dirty_batch": 167039994,
+      "clean_batch": 14763703,
+      "target_dir": 7911421,
+      "source_dir": 2235
+    },
+    {
+      "commit": 6493537,
+      "append": 4570945,
+      "dirty_batch": 115483861,
+      "clean_batch": 15808215,
+      "target_dir": 5649924,
+      "source_dir": 1653
+    },
+    {
+      "append": 7753224,
+      "commit": 4684316,
+      "dirty_batch": 127757133,
+      "clean_batch": 16345516,
+      "target_dir": 5027355,
+      "source_dir": 2084
+    },
+    {
+      "commit": 4199283,
+      "append": 4278520,
+      "dirty_batch": 155763490,
+      "clean_batch": 65758389,
+      "target_dir": 45258351,
+      "source_dir": 32825482
+    },
+    {
+      "append": 10972076,
+      "commit": 4453548,
+      "dirty_batch": 149774600,
+      "clean_batch": 10542707,
+      "target_dir": 4012147,
+      "source_dir": 1603
+    },
+    {
+      "commit": 4694566,
+      "append": 4360330,
+      "dirty_batch": 89420719,
+      "clean_batch": 15319307,
+      "target_dir": 25067242,
+      "source_dir": 1733
+    }
+  ],
+  "filesystem": "ext4"
+}

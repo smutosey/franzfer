@@ -1,0 +1,92 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: packages-archive
+  labels:
+    app.kubernetes.io/name: packages-archive
+spec:
+  restartPolicy: Always
+  terminationGracePeriodSeconds: 300
+  automountServiceAccountToken: false
+  enableServiceLinks: false
+  securityContext:
+    runAsNonRoot: true
+    runAsUser: 10001
+    runAsGroup: 10001
+    fsGroup: 10001
+    # Preserve the private mode on state/control after the first mount.
+    fsGroupChangePolicy: OnRootMismatch
+    seccompProfile:
+      type: RuntimeDefault
+  # Native sidecar. Never initialize storage in this Pod.
+  initContainers:
+    - name: franzfer
+      restartPolicy: Always
+      image: franzfer:kafka
+      imagePullPolicy: Never
+      args: ["--config", "/etc/franzfer/franzfer.toml", "run"]
+      securityContext:
+        readOnlyRootFilesystem: true
+        allowPrivilegeEscalation: false
+        capabilities:
+          drop: ["ALL"]
+      resources:
+        requests: {cpu: 100m, memory: 128Mi}
+        limits: {cpu: "2", memory: 2Gi}
+      startupProbe:
+        exec:
+          command: ["/bin/bash", "/etc/franzfer/probe.sh", "live"]
+        periodSeconds: 5
+        timeoutSeconds: 4
+        failureThreshold: 60
+      readinessProbe:
+        exec:
+          command: ["/bin/bash", "/etc/franzfer/probe.sh", "ready"]
+        periodSeconds: 10
+        timeoutSeconds: 4
+        failureThreshold: 2
+      livenessProbe:
+        exec:
+          command: ["/bin/bash", "/etc/franzfer/probe.sh", "live"]
+        periodSeconds: 20
+        timeoutSeconds: 4
+        failureThreshold: 30
+      volumeMounts:
+        - {name: data, mountPath: /data}
+        - {name: config, mountPath: /etc/franzfer, readOnly: true}
+        - {name: tls, mountPath: /etc/franzfer-tls, readOnly: true}
+  containers:
+    # Replace this read-only demonstration with the business application.
+    - name: application
+      image: franzfer:kafka
+      imagePullPolicy: Never
+      command: ["/bin/bash", "-ec"]
+      args:
+        - |
+          trap 'exit 0' TERM INT
+          while true; do
+            test -r /incoming
+            test -x /incoming
+            sleep 30 & wait $!
+          done
+      securityContext:
+        readOnlyRootFilesystem: true
+        allowPrivilegeEscalation: false
+        capabilities:
+          drop: ["ALL"]
+      resources:
+        requests: {cpu: 10m, memory: 16Mi}
+        limits: {cpu: 100m, memory: 64Mi}
+      volumeMounts:
+        - {name: data, mountPath: /incoming, subPath: exchange, readOnly: true}
+  volumes:
+    - name: data
+      persistentVolumeClaim:
+        claimName: packages-archive
+    - name: config
+      configMap:
+        name: packages-archive-config-v1
+    - name: tls
+      secret:
+        secretName: packages-archive-tls
+        defaultMode: 0440

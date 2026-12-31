@@ -1,0 +1,35 @@
+[Unit]
+Description=Franzfer file transfer agent
+Wants=network-online.target
+After=network-online.target
+RequiresMountsFor=/srv/franzfer/state /srv/franzfer/exchange
+StartLimitIntervalSec=120
+StartLimitBurst=4
+
+[Service]
+Type=simple
+User=franzfer
+Group=franzfer
+UMask=0077
+EnvironmentFile=-/etc/franzfer/storage.env
+ExecStart=/usr/bin/franzfer --config /etc/franzfer/franzfer.toml run
+Restart=on-failure
+RestartSec=10s
+KillSignal=SIGTERM
+TimeoutStopSec=90s
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ReadWritePaths=/srv/franzfer
+ReadOnlyPaths=/etc/franzfer /srv/franzfer/certs
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+LockPersonality=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+
+[Install]
+WantedBy=multi-user.target

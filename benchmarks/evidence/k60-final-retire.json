@@ -1,0 +1,85 @@
+{
+  "route": "ipc56bf7b4208fe2c0a",
+  "binary_sha256": "9f6dd14c18717d181f1c400cfa71b3aea1571619051dade931f846bb1e01defb",
+  "doctor": {
+    "archive": {
+      "positions_unchanged": 2,
+      "output": "{\"command\":\"doctor\",\"failure\":null,\"kafka_write\":\"unverified\",\"kftp\":1,\"ok\":true,\"s3\":false,\"schema\":1}"
+    },
+    "crypto": {
+      "positions_unchanged": 2,
+      "output": "{\"command\":\"doctor\",\"failure\":null,\"kafka_write\":\"unverified\",\"kftp\":1,\"ok\":true,\"s3\":false,\"schema\":1}"
+    },
+    "gateway": {
+      "positions_unchanged": 2,
+      "output": "{\"command\":\"doctor\",\"failure\":null,\"kafka_write\":\"unverified\",\"kftp\":1,\"ok\":true,\"s3\":false,\"schema\":1}"
+    }
+  },
+  "sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+  "before": {
+    "archive": {
+      "recipient": "archive",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "b8d027173e354269aedf86a29bbf3edd"
+    },
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "b8d027173e354269aedf86a29bbf3edd"
+    }
+  },
+  "retention": {
+    "before_ms": 1798704162280,
+    "candidates": [
+      {
+        "publication": "2c9fd80c80f840e4b2a4c8e67974cc14",
+        "sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+        "size": 1048576,
+        "transfer": "b8d027173e354269aedf86a29bbf3edd"
+      }
+    ],
+    "dry_run": true,
+    "limit": 32,
+    "unverified": 0
+  },
+  "retire": [
+    {
+      "retired": true,
+      "transfer": "b8d027173e354269aedf86a29bbf3edd"
+    },
+    {
+      "retired": true,
+      "transfer": "b8d027173e354269aedf86a29bbf3edd"
+    }
+  ],
+  "archive_sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+  "audit": [
+    [
+      "b8d027173e354269aedf86a29bbf3edd",
+      "STARTED"
+    ],
+    [
+      "b8d027173e354269aedf86a29bbf3edd",
+      "OK"
+    ]
+  ],
+  "retry_exit": 1,
+  "review": {
+    "archive": {
+      "other_entries": 0,
+      "sample": [],
+      "unregistered": 0
+    },
+    "crypto": {
+      "other_entries": 0,
+      "sample": [],
+      "unregistered": 0
+    }
+  },
+  "after_restart": {
+    "replays": 0,
+    "spool_present": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "input": "warmup.enc",
+  "segment_bytes": "0",
+  "sender_started": "2026-12-30T08:56:08.916682649Z",
+  "topic": "legacy.synthetic.bench44085c8a61442541.files",
+  "measured_started": false,
+  "broker": [
+    "[2026-12-30 08:55:02,964] WARN [BrokerLifecycleManager id=1] Broker 1 sent a heartbeat request but received error REQUEST_TIMED_OUT. (kafka.server.BrokerLifecycleManager)",
+    "[2026-12-30 08:56:42,994] INFO [ReplicaFetcherManager on broker 1] Removed fetcher for partitions Set(legacy.synthetic.bench44085c8a61442541.files-0) (kafka.server.ReplicaFetcherManager)",
+    "[2026-12-30 08:56:42,996] INFO [LogLoader partition=legacy.synthetic.bench44085c8a61442541.files-0, dir=/tmp/franzfer-data] Loading producer state till offset 0 (org.apache.kafka.storage.internals.log.UnifiedLog)",
+    "[2026-12-30 08:56:42,996] INFO Created log for partition legacy.synthetic.bench44085c8a61442541.files-0 in /tmp/franzfer-data/legacy.synthetic.bench44085c8a61442541.files-0 with properties {} (kafka.log.LogManager)",
+    "[2026-12-30 08:56:42,997] INFO [Partition legacy.synthetic.bench44085c8a61442541.files-0 broker=1] No checkpointed highwatermark is found for partition legacy.synthetic.bench44085c8a61442541.files-0 (kafka.cluster.Partition)",
+    "[2026-12-30 08:56:42,997] INFO [Partition legacy.synthetic.bench44085c8a61442541.files-0 broker=1] Log loaded for partition legacy.synthetic.bench44085c8a61442541.files-0 with initial high watermark 0 (kafka.cluster.Partition)",
+    "[2026-12-30 08:56:44,027] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=0] Dynamic member with unknown member id joins group legacy.synthetic.bench44085c8a61442541.archive in Empty state. Created a new member id consumer-legacy.synthetic.bench44085c8a61442541.archive-1-500bbdcb-f254-44b9-ac1a-e3eefdf78a4b and requesting the member to rejoin with this id. (org.apache.kafka.coordinator.group.GroupMetadataManager)",
+    "[2026-12-30 08:56:44,028] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=0] Pending dynamic member with id consumer-legacy.synthetic.bench44085c8a61442541.archive-1-500bbdcb-f254-44b9-ac1a-e3eefdf78a4b joins group legacy.synthetic.bench44085c8a61442541.archive in Empty state. Adding to the group now. (org.apache.kafka.coordinator.group.GroupMetadataManager)",
+    "[2026-12-30 08:56:44,029] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=0] Preparing to rebalance group legacy.synthetic.bench44085c8a61442541.archive in state PreparingRebalance with old generation 0 (reason: Adding new member consumer-legacy.synthetic.bench44085c8a61442541.archive-1-500bbdcb-f254-44b9-ac1a-e3eefdf78a4b with group instance id null; client reason: not provided). (org.apache.kafka.coordinator.group.GroupMetadataManager)",
+    "[2026-12-30 08:56:44,029] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=0] Stabilized group legacy.synthetic.bench44085c8a61442541.archive generation 1 with 1 members. (org.apache.kafka.coordinator.group.GroupMetadataManager)",
+    "[2026-12-30 08:56:44,032] INFO [GroupCoordinator id=1 topic=__consumer_offsets partition=0] Assignment received from leader consumer-legacy.synthetic.bench44085c8a61442541.archive-1-500bbdcb-f254-44b9-ac1a-e3eefdf78a4b for group legacy.synthetic.bench44085c8a61442541.archive for generation 1. The group has 1 members, 0 of which are static. (org.apache.kafka.coordinator.group.GroupMetadataManager)"
+  ],
+  "sampled": "2026-12-30T08:58:47.209812Z",
+  "sender_restarted": "2026-12-30T08:58:47.868320351Z",
+  "after_sender_restart_segment_bytes": "195",
+  "receiver_restart_requested": "2026-12-30T08:59:19.0401545Z"
+}

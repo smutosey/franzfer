@@ -1,0 +1,73 @@
+{
+  "route": "ipce5ccfac5010c7121",
+  "binary_sha256": "42ee120451db0c0c2df6584e67e7edc6e56b0fbd8a21c97f61c171688949f8ff",
+  "doctor": {
+    "archive": {
+      "positions_unchanged": 2,
+      "output": "{\"command\":\"doctor\",\"failure\":null,\"kafka_write\":\"unverified\",\"kftp\":1,\"ok\":true,\"s3\":false,\"schema\":1}"
+    },
+    "crypto": {
+      "positions_unchanged": 2,
+      "output": "{\"command\":\"doctor\",\"failure\":null,\"kafka_write\":\"unverified\",\"kftp\":1,\"ok\":true,\"s3\":false,\"schema\":1}"
+    },
+    "gateway": {
+      "positions_unchanged": 2,
+      "output": "{\"command\":\"doctor\",\"failure\":null,\"kafka_write\":\"unverified\",\"kftp\":1,\"ok\":true,\"s3\":false,\"schema\":1}"
+    }
+  },
+  "sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+  "before": {
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "d01c6e81a06248ca8297de4c6bceb949"
+    },
+    "archive": {
+      "recipient": "archive",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "d01c6e81a06248ca8297de4c6bceb949"
+    }
+  },
+  "retention": {
+    "before_ms": 1798703334627,
+    "candidates": [
+      {
+        "publication": "e98196c6945b44b3adbffeeef1daf0f6",
+        "sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+        "size": 1048576,
+        "transfer": "d01c6e81a06248ca8297de4c6bceb949"
+      }
+    ],
+    "dry_run": true,
+    "limit": 32,
+    "unverified": 0
+  },
+  "retire": [
+    {
+      "retired": true,
+      "transfer": "d01c6e81a06248ca8297de4c6bceb949"
+    },
+    {
+      "retired": true,
+      "transfer": "d01c6e81a06248ca8297de4c6bceb949"
+    }
+  ],
+  "archive_sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+  "audit": [
+    [
+      "d01c6e81a06248ca8297de4c6bceb949",
+      "STARTED"
+    ],
+    [
+      "d01c6e81a06248ca8297de4c6bceb949",
+      "OK"
+    ]
+  ],
+  "retry_exit": 1,
+  "after_restart": {
+    "replays": 0,
+    "spool_present": false
+  }
+}

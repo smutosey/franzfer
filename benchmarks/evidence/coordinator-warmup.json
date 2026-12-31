@@ -1,0 +1,38 @@
+{
+  "run": "bench1c55728ef4e46730",
+  "sha256": "9628b198dad8b6969275a644cdd9f4406afc13c6f31fd92f7bbf0dd1803f023e",
+  "broker": [
+    "[2026-12-30 07:54:30,715] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-0 with epoch OptionalInt[23] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)",
+    "[2026-12-30 07:55:35,116] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-0 with epoch 24 in 59ms where 0ms was spent in the scheduler. Loaded 14711 records which total to 2764585 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)"
+  ],
+  "archive": [
+    "Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route bench1c55728ef4e46730 paused for 1s: Kafka OffsetFetch failed after 12 attempts in 9.77516744s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route bench1c55728ef4e46730 paused for 2s: Kafka OffsetFetch failed after 12 attempts in 9.759330657s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route bench1c55728ef4e46730 paused for 4s: Kafka OffsetFetch failed after 12 attempts in 9.761388585s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route bench1c55728ef4e46730 paused for 8s: Kafka OffsetFetch failed after 12 attempts in 9.761567752s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "delivered 5ec0101fecd54746812d79feafa3b55e",
+    "delivered 1ef49e886608425da7a648c74e931231",
+    "delivered c520d89556de418390ce2ba6bda81c30",
+    "delivered 018957903e5b4aeab91f367f392e3720"
+  ],
+  "gateway": [
+    "Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route bench1c55728ef4e46730 paused for 1s: Kafka OffsetFetch failed after 12 attempts in 9.759951453s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route bench1c55728ef4e46730 paused for 2s: Kafka OffsetFetch failed after 12 attempts in 9.761377846s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route bench1c55728ef4e46730 paused for 4s: Kafka OffsetFetch failed after 12 attempts in 9.761553232s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route bench1c55728ef4e46730 paused for 8s: Kafka OffsetFetch failed after 12 attempts in 9.758887804s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "published 5ec0101fecd54746812d79feafa3b55e",
+    "published 1ef49e886608425da7a648c74e931231",
+    "published c520d89556de418390ce2ba6bda81c30",
+    "published 018957903e5b4aeab91f367f392e3720"
+  ],
+  "before_utc": "2026-12-30T07:55:42.981695+00:00",
+  "after_utc": "2026-12-30T07:57:16.629078+00:00"
+}

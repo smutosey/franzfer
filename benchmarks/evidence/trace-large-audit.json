@@ -1,0 +1,60 @@
+{
+  "run": "bench44085c8a61442541",
+  "low": 0,
+  "high": 4835,
+  "warmup": 1,
+  "committed_before": 4261,
+  "committed_after": 4261,
+  "files": {
+    "synthetic-000000.enc": {
+      "first": 3136,
+      "last": 4834,
+      "chunks": 1612,
+      "bytes": 1074408355,
+      "duplicates": [
+        [
+          3389,
+          109977615
+        ]
+      ],
+      "discontinuities": [
+        [
+          3389,
+          110644146,
+          109977615
+        ]
+      ],
+      "mismatches": [],
+      "expected": "6335dc7596fd80d4eac2809a8b3d3a8d97879232c8f111017e771111a583f24f",
+      "unique": 1611,
+      "missing": [],
+      "matches": true
+    },
+    "synthetic-000001.enc": {
+      "first": 2,
+      "last": 3313,
+      "chunks": 1611,
+      "bytes": 1073741824,
+      "duplicates": [],
+      "discontinuities": [],
+      "mismatches": [],
+      "expected": "6f76ed4af4d6bc6afdd8f202118096d37b4d7e6862e0277cfc515d04c7d606eb",
+      "unique": 1611,
+      "missing": [],
+      "matches": true
+    },
+    "synthetic-000002.enc": {
+      "first": 1,
+      "last": 3131,
+      "chunks": 1611,
+      "bytes": 1073741824,
+      "duplicates": [],
+      "discontinuities": [],
+      "mismatches": [],
+      "expected": "0cacac62a6559bfb31626cf531a47fbc6a4979f551989d99269eb8fac58fa922",
+      "unique": 1611,
+      "missing": [],
+      "matches": true
+    }
+  }
+}

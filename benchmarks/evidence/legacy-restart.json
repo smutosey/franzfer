@@ -1,0 +1,48 @@
+{
+  "topic": "legacy.synthetic.restartd5faa28278c9e221.files",
+  "group": "legacy.synthetic.restartd5faa28278c9e221.archive",
+  "jar": "e860795bd3a3cb774db6f78c3bfd8e7fadb2261b4e1c8b07c1ae2c01d75e57e1",
+  "commit_before": 4,
+  "exit": 137,
+  "tmp_before": {
+    "saved_prefix": 32768,
+    "exchange": [
+      "before.enc"
+    ]
+  },
+  "commit_while_stopped": 4,
+  "watermarks": [
+    0,
+    7
+  ],
+  "commit_after": 7,
+  "files": {
+    "resume.enc": {
+      "bytes": 49152,
+      "sha256": "f6b4be13faf8a4df95d1e956538dea53786064896d855ca25fc872cedbe59c17"
+    },
+    "hole.enc": {
+      "bytes": 49152,
+      "sha256": "85f8d888d35a607b99ca8eaaba61b09ff69c10eeffa5deb9516883ea70091f50"
+    },
+    "before.enc": {
+      "bytes": 16384,
+      "sha256": "7f89ca9a865c8520c4659454f4b91256dcdfaa085010caebed660e728ed89a25"
+    },
+    "after.enc": {
+      "bytes": 16384,
+      "sha256": "7f89ca9a865c8520c4659454f4b91256dcdfaa085010caebed660e728ed89a25"
+    }
+  },
+  "expected": "f6b4be13faf8a4df95d1e956538dea53786064896d855ca25fc872cedbe59c17",
+  "zero_prefix": "85f8d888d35a607b99ca8eaaba61b09ff69c10eeffa5deb9516883ea70091f50",
+  "produced_offsets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

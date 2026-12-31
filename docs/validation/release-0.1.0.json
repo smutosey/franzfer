@@ -1,0 +1,95 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-31",
+  "toolchain": "1.101.0",
+  "packages_sha256": {
+    "franzfer-0.1.0-windows-x64.zip": "dece8cdf29236f3ca93c25b700bcd9d47743ecbfe8a541544d39483fd51f0d76",
+    "franzfer_0.1.0_amd64.deb": "c5b11e3e9440444699bdf656c7027093f28dcea717a93e10164afda617acaeff"
+  },
+  "executables_sha256": {
+    "Windows": "f69ab8baba3102d4ca8e4321fde3ffc76705741294673a01a6dbd30071946382",
+    "Linux": "67df68326a08fbc34320c1734696e3ea1da7f556804a9c218b8973e7e9fc1b1b"
+  },
+  "workspace": {
+    "Windows": {
+      "--no-default-features": {
+        "rows": 27,
+        "passed": 265,
+        "failed": 0,
+        "ignored": 13
+      },
+      "--all-features": {
+        "rows": 27,
+        "passed": 284,
+        "failed": 0,
+        "ignored": 21
+      }
+    },
+    "Linux": {
+      "--no-default-features": {
+        "rows": 27,
+        "passed": 268,
+        "failed": 0,
+        "ignored": 13
+      },
+      "--all-features": {
+        "rows": 27,
+        "passed": 287,
+        "failed": 0,
+        "ignored": 21
+      }
+    }
+  },
+  "windows_offline": {
+    "powershell": "7.6.11",
+    "elevated": false,
+    "installed": false,
+    "mode": "WhatIf",
+    "checks": [
+      "rejected requires a DLL",
+      "rejected Unexpected Windows image",
+      "rejected Duplicate runtime file",
+      "no partial package on invalid image",
+      "rejected new destination",
+      "all SHA-256 values including Unicode DLL",
+      "distinct direct imports",
+      "packaged EXE version",
+      "offline config validation",
+      "rejected Initialize the storage",
+      "rejected Invalid SQLite header",
+      "rejected Reparse point",
+      "rejected Overlapping directories",
+      "rejected Writable tree contains",
+      "rejected Select packaged DLLs",
+      "rejected unambiguous local path",
+      "quoted SCM command and account",
+      "ACL plan for EXE, DLL, configuration and working folders",
+      "WhatIf preserved journal fixture"
+    ]
+  },
+  "windows_kafka": "Verified 3 files, 6 deliveries, hybrid=false, restart without redelivery",
+  "linux_to_windows": {
+    "partitions": 3,
+    "receipts": false,
+    "files": [
+      {
+        "bytes": 0,
+        "input": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "bytes": 257,
+        "input": "54acfbfedc4d8da40f76f275e1a98f10af8ef1fb9fb39e5a67a00aabcbe6597c",
+        "output": "54acfbfedc4d8da40f76f275e1a98f10af8ef1fb9fb39e5a67a00aabcbe6597c"
+      },
+      {
+        "bytes": 1048593,
+        "input": "198fe22858bf90dd34cba065bf3e3d4680918f930e94ce51807b9b3055f2eb1e",
+        "output": "198fe22858bf90dd34cba065bf3e3d4680918f930e94ce51807b9b3055f2eb1e"
+      }
+    ],
+    "remaining_exchange_files": [
+      ".franzfer.lock"
+    ]
+  }
+}

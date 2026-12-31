@@ -1,0 +1,194 @@
+   Compiling franzfer-agent v0.1.0 (/work/crates/franzfer-agent)
+    Finished `test` profile [unoptimized] target(s) in 2.48s
+     Running unittests src/main.rs (/build/debug/build/franzfer-agent/8c347e188651c77f/out/franzfer-8c347e188651c77f)
+
+running 1 test
+CGRPSTATE [thrd:main]: Group "franzfer-recovery" changed state init -> query-coord (join-state init)
+CGRPQUERY [thrd:main]: Group "franzfer-recovery": no broker available for coordinator query: intervaled in state query-coord
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op ASSIGN in state query-coord (join-state init)
+CGRPQUERY [thrd:main]: Group "franzfer-recovery": no broker available for coordinator query: intervaled in state query-coord
+CGRPQUERY [thrd:main]: Group "franzfer-recovery": no broker available for coordinator query: intervaled in state query-coord
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op PARTITION_JOIN in state query-coord (join-state init) for data [0]
+CGRPQUERY [thrd:main]: Group "franzfer-recovery": no broker available for coordinator query: intervaled in state query-coord
+CGRPQUERY [thrd:main]: Group "franzfer-recovery": no broker available for coordinator query: intervaled in state query-coord
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op OFFSET_COMMIT in state query-coord (join-state init)
+COMMIT [thrd:main]: Deferring "manual" offset commit for 1 partition(s) in state query-coord: no coordinator available
+COMMIT [thrd:main]: Group "franzfer-recovery": unable to OffsetCommit in state query-coord: manual: coordinator (none) is unavailable: retrying later
+CGRPQUERY [thrd:main]: Group "franzfer-recovery": no broker available for coordinator query: intervaled in state query-coord
+SEND [thrd:127.0.0.1:39865/bootstrap]: 127.0.0.1:39865/bootstrap: Sent ApiVersionRequest (v3, 41 bytes @ 0, CorrId 1)
+RECV [thrd:127.0.0.1:39865/bootstrap]: 127.0.0.1:39865/bootstrap: Received ApiVersionResponse (v3, 13 bytes, CorrId 1, rtt 0.07ms)
+SEND [thrd:127.0.0.1:39865/bootstrap]: 127.0.0.1:39865/bootstrap: Sent ApiVersionRequest (v0, 21 bytes @ 0, CorrId 2)
+RECV [thrd:127.0.0.1:39865/bootstrap]: 127.0.0.1:39865/bootstrap: Received ApiVersionResponse (v0, 150 bytes, CorrId 2, rtt 0.06ms)
+CGRPQUERY [thrd:main]: 127.0.0.1:39865/bootstrap: Group "franzfer-recovery": querying for coordinator: intervaled in state query-coord
+CGRPSTATE [thrd:main]: Group "franzfer-recovery" changed state query-coord -> wait-coord (join-state init)
+SEND [thrd:127.0.0.1:39865/bootstrap]: 127.0.0.1:39865/bootstrap: Sent MetadataRequest (v13, 48 bytes @ 0, CorrId 3)
+SEND [thrd:127.0.0.1:39865/bootstrap]: 127.0.0.1:39865/bootstrap: Sent FindCoordinatorRequest (v2, 41 bytes @ 0, CorrId 4)
+RECV [thrd:127.0.0.1:39865/bootstrap]: 127.0.0.1:39865/bootstrap: Received MetadataResponse (v13, 115 bytes, CorrId 3, rtt 0.08ms)
+RECV [thrd:127.0.0.1:39865/bootstrap]: 127.0.0.1:39865/bootstrap: Received FindCoordinatorResponse (v2, 27 bytes, CorrId 4, rtt 0.09ms)
+CGRPCOORD [thrd:main]: 127.0.0.1:39865/bootstrap: Group "franzfer-recovery" coordinator is 127.0.0.1:39865 id 1
+CGRPCOORD [thrd:main]: Group "franzfer-recovery" changing coordinator -1 -> 1
+CGRPSTATE [thrd:main]: Group "franzfer-recovery" changed state wait-coord -> wait-broker-transport (join-state init)
+CGRPQUERY [thrd:main]: Group "franzfer-recovery": no broker available for coordinator query: intervaled in state wait-broker-transport
+CGRPQUERY [thrd:main]: Group "franzfer-recovery": no broker available for coordinator query: intervaled in state wait-broker-transport
+CGRPQUERY [thrd:main]: Group "franzfer-recovery": no broker available for coordinator query: intervaled in state wait-broker-transport
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent ApiVersionRequest (v3, 41 bytes @ 0, CorrId 1)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent ApiVersionRequest (v3, 41 bytes @ 0, CorrId 1)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received ApiVersionResponse (v3, 13 bytes, CorrId 1, rtt 0.04ms)
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent ApiVersionRequest (v0, 21 bytes @ 0, CorrId 2)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received ApiVersionResponse (v3, 13 bytes, CorrId 1, rtt 0.07ms)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent ApiVersionRequest (v0, 21 bytes @ 0, CorrId 2)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received ApiVersionResponse (v0, 150 bytes, CorrId 2, rtt 0.05ms)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received ApiVersionResponse (v0, 150 bytes, CorrId 2, rtt 0.04ms)
+CGRPSTATE [thrd:main]: Group "franzfer-recovery" changed state wait-broker-transport -> up (join-state init)
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FetchRequest (v16, 98 bytes @ 0, CorrId 3)
+CGRPQUERY [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery": querying for coordinator: intervaled in state up
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op OFFSET_COMMIT in state up (join-state init)
+COMMIT [thrd:main]: GroupCoordinator/1: Committing offsets for 1 partition(s) with generation-id -1 in join-state init: manual
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent GetTelemetrySubscriptionsRequest (v0, 39 bytes @ 0, CorrId 4)
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FindCoordinatorRequest (v2, 41 bytes @ 0, CorrId 5)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent OffsetCommitRequest (v9, 73 bytes @ 0, CorrId 3)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received OffsetCommitResponse (v9, 21 bytes, CorrId 3, rtt 0.07ms)
+COMMIT [thrd:main]: GroupCoordinator/1: OffsetCommit for 1 partition(s) in join-state init: manual: returned: Success
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op OFFSET_COMMIT in state up (join-state init)
+COMMIT [thrd:main]: GroupCoordinator/1: Committing offsets for 1 partition(s) with generation-id -1 in join-state init: manual
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent OffsetCommitRequest (v9, 73 bytes @ 0, CorrId 4)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received OffsetCommitResponse (v9, 21 bytes, CorrId 4, rtt 0.08ms)
+REQERR [thrd:main]: GroupCoordinator/1: OffsetCommitRequest failed: Broker: Not coordinator: explicit actions Refresh,Retry,Special
+COORD [thrd:main]: Group "franzfer-recovery": marking the coordinator (1) dead: Broker: Not coordinator: OffsetCommitRequest failed
+CGRPCOORD [thrd:main]: Group "franzfer-recovery" changing coordinator 1 -> -1
+CGRPSTATE [thrd:main]: Group "franzfer-recovery" changed state up -> query-coord (join-state init)
+CGRPQUERY [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery": querying for coordinator: OffsetCommitRequest failed
+CGRPSTATE [thrd:main]: Group "franzfer-recovery" changed state query-coord -> wait-coord (join-state init)
+COMMIT [thrd:main]: GroupCoordinator: OffsetCommit for 1 partition(s) in join-state init: manual: returned: Local: Operation in progress
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FindCoordinatorRequest (v2, 41 bytes @ 0, CorrId 6)
+RETRY [thrd:GroupCoordinator]: GroupCoordinator: Retrying OffsetCommitRequest (v9, 73 bytes, retry 1/2, prev CorrId 4) in 1500ms
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent MetadataRequest (v13, 48 bytes @ 0, CorrId 7)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FetchResponse (v16, 68 bytes, CorrId 3, rtt 500.70ms)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received GetTelemetrySubscriptionsResponse (v0, 43 bytes, CorrId 4, rtt 500.71ms)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FindCoordinatorResponse (v2, 27 bytes, CorrId 5, rtt 500.72ms)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FindCoordinatorResponse (v2, 27 bytes, CorrId 6, rtt 500.00ms)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received MetadataResponse (v13, 115 bytes, CorrId 7, rtt 499.79ms)
+CGRPCOORD [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery" coordinator is 127.0.0.1:39865 id 1
+CGRPCOORD [thrd:main]: Group "franzfer-recovery" changing coordinator -1 -> 1
+CGRPSTATE [thrd:main]: Group "franzfer-recovery" changed state wait-coord -> wait-broker-transport (join-state init)
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FetchRequest (v16, 98 bytes @ 0, CorrId 8)
+CGRPQUERY [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery": querying for coordinator: intervaled in state wait-broker-transport
+CGRPCOORD [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery" coordinator is 127.0.0.1:39865 id 1
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FindCoordinatorRequest (v2, 41 bytes @ 0, CorrId 9)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent ApiVersionRequest (v3, 41 bytes @ 0, CorrId 5)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received ApiVersionResponse (v3, 13 bytes, CorrId 5, rtt 0.03ms)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent ApiVersionRequest (v0, 21 bytes @ 0, CorrId 6)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received ApiVersionResponse (v0, 150 bytes, CorrId 6, rtt 0.07ms)
+CGRPSTATE [thrd:main]: Group "franzfer-recovery" changed state wait-broker-transport -> up (join-state init)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FetchResponse (v16, 68 bytes, CorrId 8, rtt 501.16ms)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FindCoordinatorResponse (v2, 27 bytes, CorrId 9, rtt 501.01ms)
+CGRPCOORD [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery" coordinator is 127.0.0.1:39865 id 1
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FetchRequest (v16, 98 bytes @ 0, CorrId 10)
+RETRY [thrd:GroupCoordinator]: GroupCoordinator/1: Moved 1 retry buffer(s) to output queue
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent OffsetCommitRequest (v9, 73 bytes @ 0, CorrId 7)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received OffsetCommitResponse (v9, 21 bytes, CorrId 7, rtt 0.10ms)
+COMMIT [thrd:main]: GroupCoordinator/1: OffsetCommit for 1 partition(s) in join-state init: manual: returned: Success
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FetchResponse (v16, 68 bytes, CorrId 10, rtt 500.64ms)
+single injected OffsetCommit result Ok(())
+Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)
+position after five injected OffsetFetch errors Offset(4)
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FetchRequest (v16, 98 bytes @ 0, CorrId 11)
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op OFFSET_FETCH in state up (join-state init)
+OFFSET [thrd:main]: GroupCoordinator/1: Group franzfer-recovery OffsetFetchRequest(v6) for 1/1 partition(s)
+OFFSET [thrd:main]: GroupCoordinator/1: Fetch committed offsets for 1/1 partition(s)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent OffsetFetchRequest (v6, 53 bytes @ 0, CorrId 8)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received OffsetFetchResponse (v6, 36 bytes, CorrId 8, rtt 0.09ms)
+OFFSET [thrd:main]: Topic data [0]: setting default offset INVALID (leader epoch -1)
+REQERR [thrd:main]: GroupCoordinator/1: OffsetFetchRequest failed: Broker: Not coordinator: actions Refresh
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op COORD_QUERY in state up (join-state init)
+CGRPQUERY [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery": querying for coordinator: Broker: Not coordinator
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FindCoordinatorRequest (v2, 41 bytes @ 0, CorrId 12)
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op OFFSET_FETCH in state up (join-state init)
+OFFSET [thrd:main]: GroupCoordinator/1: Group franzfer-recovery OffsetFetchRequest(v6) for 1/1 partition(s)
+OFFSET [thrd:main]: GroupCoordinator/1: Fetch committed offsets for 1/1 partition(s)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent OffsetFetchRequest (v6, 53 bytes @ 0, CorrId 9)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received OffsetFetchResponse (v6, 36 bytes, CorrId 9, rtt 0.07ms)
+OFFSET [thrd:main]: Topic data [0]: setting default offset INVALID (leader epoch -1)
+REQERR [thrd:main]: GroupCoordinator/1: OffsetFetchRequest failed: Broker: Not coordinator: actions Refresh
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op COORD_QUERY in state up (join-state init)
+CGRPQUERY [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery": querying for coordinator: Broker: Not coordinator
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FindCoordinatorRequest (v2, 41 bytes @ 0, CorrId 13)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FetchResponse (v16, 68 bytes, CorrId 11, rtt 501.13ms)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FindCoordinatorResponse (v2, 27 bytes, CorrId 12, rtt 500.78ms)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FindCoordinatorResponse (v2, 27 bytes, CorrId 13, rtt 250.41ms)
+CGRPCOORD [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery" coordinator is 127.0.0.1:39865 id 1
+CGRPCOORD [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery" coordinator is 127.0.0.1:39865 id 1
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FetchRequest (v16, 98 bytes @ 0, CorrId 14)
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op OFFSET_FETCH in state up (join-state init)
+OFFSET [thrd:main]: GroupCoordinator/1: Group franzfer-recovery OffsetFetchRequest(v6) for 1/1 partition(s)
+OFFSET [thrd:main]: GroupCoordinator/1: Fetch committed offsets for 1/1 partition(s)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent OffsetFetchRequest (v6, 53 bytes @ 0, CorrId 10)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received OffsetFetchResponse (v6, 36 bytes, CorrId 10, rtt 0.07ms)
+OFFSET [thrd:main]: Topic data [0]: setting default offset INVALID (leader epoch -1)
+REQERR [thrd:main]: GroupCoordinator/1: OffsetFetchRequest failed: Broker: Not coordinator: actions Refresh
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op COORD_QUERY in state up (join-state init)
+CGRPQUERY [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery": querying for coordinator: Broker: Not coordinator
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FindCoordinatorRequest (v2, 41 bytes @ 0, CorrId 15)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FetchResponse (v16, 68 bytes, CorrId 14, rtt 501.27ms)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FindCoordinatorResponse (v2, 27 bytes, CorrId 15, rtt 251.42ms)
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FetchRequest (v16, 98 bytes @ 0, CorrId 16)
+CGRPCOORD [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery" coordinator is 127.0.0.1:39865 id 1
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FetchResponse (v16, 68 bytes, CorrId 16, rtt 500.60ms)
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FetchRequest (v16, 98 bytes @ 0, CorrId 17)
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op OFFSET_FETCH in state up (join-state init)
+OFFSET [thrd:main]: GroupCoordinator/1: Group franzfer-recovery OffsetFetchRequest(v6) for 1/1 partition(s)
+OFFSET [thrd:main]: GroupCoordinator/1: Fetch committed offsets for 1/1 partition(s)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent OffsetFetchRequest (v6, 53 bytes @ 0, CorrId 11)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received OffsetFetchResponse (v6, 36 bytes, CorrId 11, rtt 0.09ms)
+OFFSET [thrd:main]: Topic data [0]: setting default offset INVALID (leader epoch -1)
+REQERR [thrd:main]: GroupCoordinator/1: OffsetFetchRequest failed: Broker: Not coordinator: actions Refresh
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op COORD_QUERY in state up (join-state init)
+CGRPQUERY [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery": querying for coordinator: Broker: Not coordinator
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FindCoordinatorRequest (v2, 41 bytes @ 0, CorrId 18)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FetchResponse (v16, 68 bytes, CorrId 17, rtt 500.66ms)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FindCoordinatorResponse (v2, 27 bytes, CorrId 18, rtt 252.38ms)
+CGRPCOORD [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery" coordinator is 127.0.0.1:39865 id 1
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FetchRequest (v16, 98 bytes @ 0, CorrId 19)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FetchResponse (v16, 68 bytes, CorrId 19, rtt 500.64ms)
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FetchRequest (v16, 98 bytes @ 0, CorrId 20)
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op OFFSET_FETCH in state up (join-state init)
+OFFSET [thrd:main]: GroupCoordinator/1: Group franzfer-recovery OffsetFetchRequest(v6) for 1/1 partition(s)
+OFFSET [thrd:main]: GroupCoordinator/1: Fetch committed offsets for 1/1 partition(s)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent OffsetFetchRequest (v6, 53 bytes @ 0, CorrId 12)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received OffsetFetchResponse (v6, 36 bytes, CorrId 12, rtt 0.16ms)
+OFFSET [thrd:main]: Topic data [0]: setting default offset INVALID (leader epoch -1)
+REQERR [thrd:main]: GroupCoordinator/1: OffsetFetchRequest failed: Broker: Not coordinator: actions Refresh
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op COORD_QUERY in state up (join-state init)
+CGRPQUERY [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery": querying for coordinator: Broker: Not coordinator
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FindCoordinatorRequest (v2, 41 bytes @ 0, CorrId 21)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FetchResponse (v16, 68 bytes, CorrId 20, rtt 500.83ms)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FindCoordinatorResponse (v2, 27 bytes, CorrId 21, rtt 253.42ms)
+CGRPCOORD [thrd:main]: 127.0.0.1:39865/1: Group "franzfer-recovery" coordinator is 127.0.0.1:39865 id 1
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FetchRequest (v16, 98 bytes @ 0, CorrId 22)
+RECV [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Received FetchResponse (v16, 68 bytes, CorrId 22, rtt 500.63ms)
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent FetchRequest (v16, 98 bytes @ 0, CorrId 23)
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op OFFSET_FETCH in state up (join-state init)
+OFFSET [thrd:main]: GroupCoordinator/1: Group franzfer-recovery OffsetFetchRequest(v6) for 1/1 partition(s)
+OFFSET [thrd:main]: GroupCoordinator/1: Fetch committed offsets for 1/1 partition(s)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent OffsetFetchRequest (v6, 53 bytes @ 0, CorrId 13)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received OffsetFetchResponse (v6, 36 bytes, CorrId 13, rtt 0.10ms)
+OFFSET [thrd:main]: Topic data [0]: setting default offset INVALID (leader epoch -1)
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op OFFSET_COMMIT in state up (join-state init)
+COMMIT [thrd:main]: GroupCoordinator/1: Committing offsets for 1 partition(s) with generation-id -1 in join-state init: manual
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent OffsetCommitRequest (v9, 73 bytes @ 0, CorrId 14)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received OffsetCommitResponse (v9, 21 bytes, CorrId 14, rtt 0.10ms)
+COMMIT [thrd:main]: GroupCoordinator/1: OffsetCommit for 1 partition(s) in join-state init: manual: returned: Success
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op OFFSET_FETCH in state up (join-state init)
+OFFSET [thrd:main]: GroupCoordinator/1: Group franzfer-recovery OffsetFetchRequest(v6) for 1/1 partition(s)
+OFFSET [thrd:main]: GroupCoordinator/1: Fetch committed offsets for 1/1 partition(s)
+SEND [thrd:GroupCoordinator]: GroupCoordinator/1: Sent OffsetFetchRequest (v6, 53 bytes @ 0, CorrId 15)
+RECV [thrd:GroupCoordinator]: GroupCoordinator/1: Received OffsetFetchResponse (v6, 36 bytes, CorrId 15, rtt 0.06ms)
+OFFSET [thrd:main]: Topic data [0]: setting default offset INVALID (leader epoch -1)
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op TERMINATE in state up (join-state init)
+CGRPOP [thrd:main]: Group "franzfer-recovery" received op PARTITION_LEAVE in state up (join-state init) for data [0]
+CGRPSTATE [thrd:main]: Group "franzfer-recovery" changed state up -> term (join-state init)
+SEND [thrd:127.0.0.1:39865/1]: 127.0.0.1:39865/1: Sent MetadataRequest (v13, 48 bytes @ 0, CorrId 24)
+test kafka::coordinator::tests::not_coordinator_on_commit_and_fetch ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 51 filtered out; finished in 5.71s
+

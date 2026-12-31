@@ -1,0 +1,62 @@
+{
+  "result": "PASS",
+  "image": "franzfer:k54-current",
+  "index": "sha256:bb2e8126bf550c0e3e689a6732de9980064ac87e19de05fd3c23407f4c49b157",
+  "lab": "smokec",
+  "route": "ocibaa4c75e06a1d7b7",
+  "transfer": "5e9c3431687949d5ba05fece3ebcee00",
+  "backend": "SQLite FULL",
+  "move_on_delivery": true,
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "high": 0
+    },
+    "after_sigterm": {
+      "data": 0,
+      "replay": 0,
+      "high": 2
+    },
+    "after_refusal": {
+      "data": 0,
+      "replay": 0,
+      "high": 4
+    },
+    "after_restart": {
+      "data": 4,
+      "replay": 0,
+      "high": 4
+    }
+  },
+  "interrupted": {
+    "signal": "SIGTERM",
+    "exit_code": 0,
+    "events": [
+      "starting",
+      "connected",
+      "stopped"
+    ],
+    "staged_bytes": 524288,
+    "staged_sha256": "c98514052ecdb251ec294da7393912a750c34da76b5347deea42982b2b0fe628",
+    "published": false
+  },
+  "fresh_volume": {
+    "exit_code": 1,
+    "error": "Error: instance default\n\nCaused by:\n    0: state directory spool unavailable, verify the original volume before restart\n    1: No such file or directory (os error 2)",
+    "journal": false,
+    "published": false
+  },
+  "original_volume": {
+    "exit_code": 0,
+    "events": [
+      "starting",
+      "connected",
+      "delivered",
+      "stopped"
+    ],
+    "staged_files": 0,
+    "delivered_bytes": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  }
+}

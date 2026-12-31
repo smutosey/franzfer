@@ -1,0 +1,52 @@
+{
+  "linux": "bash tools/check/check.sh",
+  "exit_code": 0,
+  "release_sha256": "2bc42461a4dd94e3b612d6b0499b34d9afbab050b1d8840577ae125c28a78f54",
+  "python": {
+    "test_scenarios": {
+      "passed": 4,
+      "skipped": 1
+    },
+    "test_trace": {
+      "passed": 3
+    }
+  },
+  "profiles": {
+    "no-default-features": {
+      "passed": 97,
+      "failed": 0,
+      "ignored": 7,
+      "ignored_tests": [
+        "kafka::coordinator::tests::not_coordinator_on_commit_and_fetch",
+        "two_subscribers_and_restart",
+        "probe_kafka",
+        "backend::valkey::tests::aof",
+        "backend::valkey::tests::ram",
+        "valkey_aof_restores_the_journal",
+        "valkey_ram_restores_while_the_server_is_alive"
+      ]
+    },
+    "all-features": {
+      "passed": 114,
+      "failed": 0,
+      "ignored": 15,
+      "ignored_tests": [
+        "kafka::coordinator::tests::not_coordinator_on_commit_and_fetch",
+        "conditional_put",
+        "interruption::kill_multipart_writer",
+        "multipart_resume",
+        "parallel_parts_round_trip",
+        "retention_race",
+        "versioned_get",
+        "two_subscribers_and_restart",
+        "probe_kafka",
+        "probe_s3",
+        "backend::valkey::tests::aof",
+        "backend::valkey::tests::ram",
+        "backend::valkey::tests::tls_aof",
+        "valkey_aof_restores_the_journal",
+        "valkey_ram_restores_while_the_server_is_alive"
+      ]
+    }
+  }
+}

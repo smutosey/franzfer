@@ -1,0 +1,199 @@
+{
+  "route": "ipcdc7973145f502428",
+  "binary_sha256": "336d10f88b604e33cebb2a6b96e0256087706b253ab941fc5986c8a4a1e58bc2",
+  "recipients": {
+    "archive": {
+      "first_size": 0,
+      "deliveries": 1,
+      "after_restart": 0,
+      "positions": {
+        "franzfer.v1.data.ipcdc7973145f502428": {
+          "committed": 1,
+          "low": 0,
+          "high": 1
+        },
+        "franzfer.v1.replay.ipcdc7973145f502428.archive": {
+          "committed": 1,
+          "low": 0,
+          "high": 1
+        }
+      }
+    },
+    "crypto": {
+      "first_size": 0,
+      "deliveries": 1,
+      "after_restart": 0,
+      "positions": {
+        "franzfer.v1.data.ipcdc7973145f502428": {
+          "committed": 1,
+          "low": 0,
+          "high": 1
+        },
+        "franzfer.v1.replay.ipcdc7973145f502428.crypto": {
+          "committed": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    }
+  },
+  "skip_empty_files": {
+    "source_preserved": true,
+    "transfers": 0,
+    "archives": 0
+  },
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "before": {
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "f27b51e8b2064bd9a5d2ad80560363be"
+    },
+    "archive": {
+      "recipient": "archive",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "f27b51e8b2064bd9a5d2ad80560363be"
+    }
+  },
+  "archive_bytes": 0,
+  "spool_bytes": 0,
+  "retention": {
+    "before_ms": 1798663844295,
+    "candidates": [
+      {
+        "publication": "4ad9bb116cf84cbe9e2235da8d6ecd74",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0,
+        "transfer": "f27b51e8b2064bd9a5d2ad80560363be"
+      }
+    ],
+    "dry_run": true,
+    "limit": 32,
+    "unverified": 0
+  },
+  "changed_scope_exit": 1,
+  "after": {
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "f27b51e8b2064bd9a5d2ad80560363be"
+    },
+    "archive": {
+      "recipient": "archive",
+      "seq": 3,
+      "stage": "Delivered",
+      "transfer": "f27b51e8b2064bd9a5d2ad80560363be"
+    }
+  },
+  "inspect": {
+    "archive": [
+      {
+        "publication": "4ad9bb116cf84cbe9e2235da8d6ecd74",
+        "recipient": "archive",
+        "revision": 1,
+        "route": "ipcdc7973145f502428",
+        "sender": "gateway",
+        "seq": 3,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0,
+        "stage": "DELIVERED",
+        "transfer": "f27b51e8b2064bd9a5d2ad80560363be"
+      }
+    ],
+    "crypto": [
+      {
+        "publication": "4ad9bb116cf84cbe9e2235da8d6ecd74",
+        "recipient": "crypto",
+        "revision": 1,
+        "route": "ipcdc7973145f502428",
+        "sender": "gateway",
+        "seq": 2,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0,
+        "stage": "DELIVERED",
+        "transfer": "f27b51e8b2064bd9a5d2ad80560363be"
+      }
+    ]
+  },
+  "drained": [
+    "archive",
+    "crypto",
+    "gateway"
+  ],
+  "after_retry": {
+    "before_ms": 1798663846188,
+    "candidates": [],
+    "dry_run": true,
+    "limit": 32,
+    "unverified": 0
+  },
+  "temporary_preserved": true,
+  "audit": [
+    [
+      "55555439075a248a6d91169ac6f36ea7",
+      "STARTED"
+    ],
+    [
+      "55555439075a248a6d91169ac6f36ea7",
+      "OK"
+    ]
+  ],
+  "events": {
+    "archive": [
+      [
+        "4ad9bb116cf84cbe9e2235da8d6ecd74",
+        "READY",
+        "0000000000000001",
+        1
+      ],
+      [
+        "4ad9bb116cf84cbe9e2235da8d6ecd74",
+        "DELIVERED",
+        "0000000000000002",
+        1
+      ],
+      [
+        "577fc7e7fb04490b8afb9f2b629c02c4",
+        "DELIVERED",
+        "0000000000000003",
+        1
+      ]
+    ],
+    "crypto": [
+      [
+        "4ad9bb116cf84cbe9e2235da8d6ecd74",
+        "READY",
+        "0000000000000001",
+        1
+      ],
+      [
+        "4ad9bb116cf84cbe9e2235da8d6ecd74",
+        "DELIVERED",
+        "0000000000000002",
+        1
+      ]
+    ]
+  },
+  "replay": [
+    [
+      "577fc7e7fb04490b8afb9f2b629c02c4",
+      "f27b51e8b2064bd9a5d2ad80560363be",
+      "archive"
+    ]
+  ],
+  "cross_recipient_acl": {
+    "archive": {
+      "target": "crypto",
+      "error": "TOPIC_AUTHORIZATION_FAILED",
+      "code": 29
+    },
+    "crypto": {
+      "target": "archive",
+      "error": "TOPIC_AUTHORIZATION_FAILED",
+      "code": 29
+    }
+  }
+}

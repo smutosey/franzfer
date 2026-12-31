@@ -1,0 +1,108 @@
+{
+  "routes": [
+    "sideeb2ae4fcd19f1fa",
+    "sideeb2ae4fcd19f1fb"
+  ],
+  "rounds": 1,
+  "started": 1798653357.9000058,
+  "samples": [
+    {
+      "round": 0,
+      "processes": 6,
+      "rss_kib": 105052,
+      "anon_kib": 25056,
+      "threads": 73,
+      "fds": 150,
+      "cgroup_bytes": 45719552,
+      "metric_lines": [
+        567,
+        572,
+        567,
+        567,
+        571
+      ]
+    },
+    {
+      "round": 1,
+      "processes": 6,
+      "rss_kib": 105512,
+      "anon_kib": 25516,
+      "threads": 73,
+      "fds": 150,
+      "cgroup_bytes": 45408256,
+      "metric_lines": [
+        567,
+        572,
+        567,
+        567,
+        571
+      ]
+    }
+  ],
+  "logs": [
+    {
+      "events": 85,
+      "other_lines": 5
+    },
+    {
+      "events": 55,
+      "other_lines": 5
+    }
+  ],
+  "backend": "valkey-ram",
+  "image": "sha256:c28cf778fb53ca7d63c1725a8b0de2ea69535a78add4438bd31f65032cac91f3",
+  "binary_sha256": "fc1a10b197da9b2ff568b7fa981690a1bd7f54f6355b81f65b822912a488c8c3",
+  "edges": [
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.sideeb2ae4fcd19f1fa->lab/sideeb2ae4fcd19f1fa/consumer/archive/recv\",source=\"lab/franzfer.v1.data.sideeb2ae4fcd19f1fa\",target=\"lab/sideeb2ae4fcd19f1fa/consumer/archive/recv\",route=\"sideeb2ae4fcd19f1fa\",cluster=\"lab\",role=\"consumer\",node=\"recv\",sender=\"gateway\",recipient=\"archive\",topic=\"franzfer.v1.data.sideeb2ae4fcd19f1fa\",group=\"franzfer.v1.sideeb2ae4fcd19f1fa.archive\",backend=\"valkey\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/sideeb2ae4fcd19f1fa/producer/gateway/send->lab/franzfer.v1.data.sideeb2ae4fcd19f1fa\",source=\"lab/sideeb2ae4fcd19f1fa/producer/gateway/send\",target=\"lab/franzfer.v1.data.sideeb2ae4fcd19f1fa\",route=\"sideeb2ae4fcd19f1fa\",cluster=\"lab\",role=\"producer\",node=\"send\",sender=\"gateway\",recipient=\"\",topic=\"franzfer.v1.data.sideeb2ae4fcd19f1fa\",group=\"franzfer.v1.receipts.sideeb2ae4fcd19f1fa.gateway\",backend=\"valkey\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.sideeb2ae4fcd19f1fa->lab/sideeb2ae4fcd19f1fa/consumer/crypto/crypto\",source=\"lab/franzfer.v1.data.sideeb2ae4fcd19f1fa\",target=\"lab/sideeb2ae4fcd19f1fa/consumer/crypto/crypto\",route=\"sideeb2ae4fcd19f1fa\",cluster=\"lab\",role=\"consumer\",node=\"crypto\",sender=\"gateway\",recipient=\"crypto\",topic=\"franzfer.v1.data.sideeb2ae4fcd19f1fa\",group=\"franzfer.v1.sideeb2ae4fcd19f1fa.crypto\",backend=\"valkey\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.sideeb2ae4fcd19f1fb->lab/sideeb2ae4fcd19f1fb/consumer/archive/reports\",source=\"lab/franzfer.v1.data.sideeb2ae4fcd19f1fb\",target=\"lab/sideeb2ae4fcd19f1fb/consumer/archive/reports\",route=\"sideeb2ae4fcd19f1fb\",cluster=\"lab\",role=\"consumer\",node=\"reports\",sender=\"gateway\",recipient=\"archive\",topic=\"franzfer.v1.data.sideeb2ae4fcd19f1fb\",group=\"franzfer.v1.sideeb2ae4fcd19f1fb.archive\",backend=\"valkey\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/sideeb2ae4fcd19f1fb/producer/gateway/submit->lab/franzfer.v1.data.sideeb2ae4fcd19f1fb\",source=\"lab/sideeb2ae4fcd19f1fb/producer/gateway/submit\",target=\"lab/franzfer.v1.data.sideeb2ae4fcd19f1fb\",route=\"sideeb2ae4fcd19f1fb\",cluster=\"lab\",role=\"producer\",node=\"submit\",sender=\"gateway\",recipient=\"\",topic=\"franzfer.v1.data.sideeb2ae4fcd19f1fb\",group=\"franzfer.v1.receipts.sideeb2ae4fcd19f1fb.gateway\",backend=\"valkey\",mode=\"kafka_only\"} 1"
+  ],
+  "idle": {
+    "processes": 6,
+    "rss_kib": 105988,
+    "anon_kib": 25848,
+    "threads": 78,
+    "fds": 150,
+    "cgroup_bytes": 47538176
+  },
+  "retired_before_restart": [
+    10,
+    10,
+    10,
+    10,
+    10
+  ],
+  "traces": {
+    "transfers": 20,
+    "correlated": 20,
+    "events": {
+      "franzfer.begin": 15,
+      "franzfer.first_chunk": 15,
+      "franzfer.published": 20,
+      "franzfer.delivered": 30,
+      "franzfer.end": 15,
+      "franzfer.archive_copy": 10,
+      "franzfer.archived": 10,
+      "franzfer.receipt": 70,
+      "franzfer.inline": 15
+    }
+  },
+  "dropped_before_restart": 0,
+  "dropped_on_http_503": 85,
+  "restart": {
+    "processes": 6,
+    "rss_kib": 104400,
+    "anon_kib": 24444,
+    "threads": 78,
+    "fds": 150,
+    "cgroup_bytes": 40271872
+  },
+  "archived": 15,
+  "published": 30,
+  "delivered": 45,
+  "finished": 1798653387.9462128,
+  "clean_stops": 2,
+  "redeliveries_after_restart": 0
+}

@@ -1,0 +1,35 @@
+==1== Memcheck, a memory error detector
+==1== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==1== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==1== Command: /usr/bin/franzfer --config /config.toml init
+==1== 
+==1== 
+==1== HEAP SUMMARY:
+==1==     in use at exit: 24,676 bytes in 68 blocks
+==1==   total heap usage: 104,754 allocs, 104,686 frees, 23,623,523 bytes allocated
+==1== 
+==1== 64 bytes in 1 blocks are possibly lost in loss record 2 of 5
+==1==    at 0x48417B4: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==1==    by 0xA68F7E: <std::thread::thread::Thread>::new (in /usr/bin/franzfer)
+==1==    by 0xA68E4C: <std::thread::thread::Thread>::new_current (in /usr/bin/franzfer)
+==1==    by 0xA7942C: std::thread::current::init_current (in /usr/bin/franzfer)
+==1==    by 0xA5BC42: <std::sync::mpmc::context::Context>::new (in /usr/bin/franzfer)
+==1==    by 0x79A02F: <std::sys::thread_local::native::lazy::Storage<core::cell::Cell<core::option::Option<std::sync::mpmc::context::Context>>, ()>>::get_or_init_slow::<<std::sync::mpmc::context::Context>::with::CONTEXT::{K#0}::{closure#0}::{closure#0}> (in /usr/bin/franzfer)
+==1==    by 0x770A5B: <std::sync::mpmc::array::Channel<(core::result::Result<bool, franzfer_state::Error>, core::time::Duration, bool)>>::recv (in /usr/bin/franzfer)
+==1==    by 0x764D59: <franzfer_state::writer::Journal>::bind_route (in /usr/bin/franzfer)
+==1==    by 0x35BF83: franzfer::storage::init (in /usr/bin/franzfer)
+==1==    by 0x407C5D: franzfer::execute_one::{closure#0} (in /usr/bin/franzfer)
+==1==    by 0x3FC610: <tokio::runtime::park::CachedParkThread>::block_on::<franzfer::main::{closure#0}> (in /usr/bin/franzfer)
+==1==    by 0x498A1D: franzfer::main (in /usr/bin/franzfer)
+==1== 
+==1== LEAK SUMMARY:
+==1==    definitely lost: 0 bytes in 0 blocks
+==1==    indirectly lost: 0 bytes in 0 blocks
+==1==      possibly lost: 64 bytes in 1 blocks
+==1==    still reachable: 24,612 bytes in 67 blocks
+==1==         suppressed: 0 bytes in 0 blocks
+==1== Reachable blocks (those to which a pointer was found) are not shown.
+==1== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==1== 
+==1== For lists of detected and suppressed errors, rerun with: -s
+==1== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

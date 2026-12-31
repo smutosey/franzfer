@@ -1,0 +1,7 @@
+vectors.json SHA-256 01b5c4f3e62fd8506c0632994ef78c637908fcb86ad9ccdaba0ee3baa1f2a7f4
+running 1 test
+test independent_wire_corpus ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+65 vectors (20 accepted, 45 rejected), 6 assembly sequences: PASS

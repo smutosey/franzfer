@@ -1,0 +1,182 @@
+{
+  "route": "ipca9f34c79b1cc4a2c",
+  "binary_sha256": "1215cc5762c0002f704355a48e0a551e6f84a7e3a293f57a7c79e75b12b86497",
+  "recipients": {
+    "archive": {
+      "first_size": 0,
+      "deliveries": 1,
+      "after_restart": 0,
+      "positions": {
+        "franzfer.v1.data.ipca9f34c79b1cc4a2c": {
+          "committed": 1,
+          "low": 0,
+          "high": 1
+        },
+        "franzfer.v1.replay.ipca9f34c79b1cc4a2c.archive": {
+          "committed": 1,
+          "low": 0,
+          "high": 1
+        }
+      }
+    },
+    "crypto": {
+      "first_size": 0,
+      "deliveries": 1,
+      "after_restart": 0,
+      "positions": {
+        "franzfer.v1.data.ipca9f34c79b1cc4a2c": {
+          "committed": 1,
+          "low": 0,
+          "high": 1
+        },
+        "franzfer.v1.replay.ipca9f34c79b1cc4a2c.crypto": {
+          "committed": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    }
+  },
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "before": {
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "8bc9da9b86d74a16a53357a99a225a7f"
+    },
+    "archive": {
+      "recipient": "archive",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "8bc9da9b86d74a16a53357a99a225a7f"
+    }
+  },
+  "archive_bytes": 0,
+  "spool_bytes": 0,
+  "retention": {
+    "before_ms": 1798663349880,
+    "candidates": [
+      {
+        "publication": "b6a890a7fd424f23aafb2a69056fc563",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0,
+        "transfer": "8bc9da9b86d74a16a53357a99a225a7f"
+      }
+    ],
+    "dry_run": true,
+    "limit": 32,
+    "unverified": 0
+  },
+  "changed_scope_exit": 1,
+  "after": {
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "8bc9da9b86d74a16a53357a99a225a7f"
+    },
+    "archive": {
+      "recipient": "archive",
+      "seq": 3,
+      "stage": "Delivered",
+      "transfer": "8bc9da9b86d74a16a53357a99a225a7f"
+    }
+  },
+  "inspect": {
+    "archive": [
+      {
+        "publication": "b6a890a7fd424f23aafb2a69056fc563",
+        "recipient": "archive",
+        "revision": 1,
+        "route": "ipca9f34c79b1cc4a2c",
+        "sender": "gateway",
+        "seq": 3,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0,
+        "stage": "DELIVERED",
+        "transfer": "8bc9da9b86d74a16a53357a99a225a7f"
+      }
+    ],
+    "crypto": [
+      {
+        "publication": "b6a890a7fd424f23aafb2a69056fc563",
+        "recipient": "crypto",
+        "revision": 1,
+        "route": "ipca9f34c79b1cc4a2c",
+        "sender": "gateway",
+        "seq": 2,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0,
+        "stage": "DELIVERED",
+        "transfer": "8bc9da9b86d74a16a53357a99a225a7f"
+      }
+    ]
+  },
+  "drained": [
+    "archive",
+    "crypto",
+    "gateway"
+  ],
+  "after_retry": {
+    "before_ms": 1798663352258,
+    "candidates": [],
+    "dry_run": true,
+    "limit": 32,
+    "unverified": 0
+  },
+  "temporary_preserved": true,
+  "audit": [
+    [
+      "41cfd62857226125af09511dd71a7c92",
+      "STARTED"
+    ],
+    [
+      "41cfd62857226125af09511dd71a7c92",
+      "OK"
+    ]
+  ],
+  "events": {
+    "archive": [
+      [
+        "b6a890a7fd424f23aafb2a69056fc563",
+        "READY",
+        "0000000000000001",
+        1
+      ],
+      [
+        "b6a890a7fd424f23aafb2a69056fc563",
+        "DELIVERED",
+        "0000000000000002",
+        1
+      ],
+      [
+        "dc6ee1d589254464b595fa5ff9e87479",
+        "DELIVERED",
+        "0000000000000003",
+        1
+      ]
+    ],
+    "crypto": [
+      [
+        "b6a890a7fd424f23aafb2a69056fc563",
+        "READY",
+        "0000000000000001",
+        1
+      ],
+      [
+        "b6a890a7fd424f23aafb2a69056fc563",
+        "DELIVERED",
+        "0000000000000002",
+        1
+      ]
+    ]
+  },
+  "replay": [
+    [
+      "dc6ee1d589254464b595fa5ff9e87479",
+      "8bc9da9b86d74a16a53357a99a225a7f",
+      "archive"
+    ]
+  ]
+}

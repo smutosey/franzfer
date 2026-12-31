@@ -1,0 +1,299 @@
+{
+  "scope": "offline file mock only; no Kafka offsets or client executions",
+  "routes": {
+    "legacy": {
+      "topic_label": "legacy.synthetic.files",
+      "group_labels": [
+        "legacy.synthetic.archive",
+        "legacy.synthetic.audit"
+      ]
+    },
+    "franzfer": {
+      "topic_label": "franzfer.v1.data.synthetic",
+      "group_labels": [
+        "franzfer.v1.synthetic.archive",
+        "franzfer.v1.synthetic.audit"
+      ]
+    }
+  },
+  "originals": [
+    {
+      "id": 0,
+      "name": "synthetic-000000.enc",
+      "size": 1048576,
+      "sha256": "9eb262827b1a0f87c4ff67cc3cf3ee6651579e94c679a476e83b700d70f8d7d6"
+    },
+    {
+      "id": 1,
+      "name": "synthetic-000001.enc",
+      "size": 1048576,
+      "sha256": "4802c3da4d2d7e7105c85d27d3f15fa433386efa31e6ce479ef86c4c4a8d73dc"
+    },
+    {
+      "id": 2,
+      "name": "synthetic-000002.enc",
+      "size": 1048576,
+      "sha256": "fb79a956d13ff8f78e2ca8a83e1637fb2f93bac5c8133e3f32ecbdf9b8a28202"
+    },
+    {
+      "id": 3,
+      "name": "same-bytes-new-id.enc",
+      "size": 1048576,
+      "sha256": "fb79a956d13ff8f78e2ca8a83e1637fb2f93bac5c8133e3f32ecbdf9b8a28202"
+    },
+    {
+      "id": 4,
+      "name": "synthetic-000003.enc",
+      "size": 37,
+      "sha256": "6f82187ef55c9e5dab527e74c6fc451d15a1d59b9e2b766c8ee8927d3abd7d0a"
+    },
+    {
+      "id": 5,
+      "name": "synthetic-000004.enc",
+      "size": 71,
+      "sha256": "8ecfbaed8dde9f36fc691e4cfd1c4d3e136e5ce7ba74297ace098a2529edae16"
+    },
+    {
+      "id": 6,
+      "name": "synthetic-000005.enc",
+      "size": 133,
+      "sha256": "76cd414be5c2ac74eeab53681627c0bd2b3808b3c4b660576b53a55d0a05db03"
+    },
+    {
+      "id": 7,
+      "name": "synthetic-000006.enc",
+      "size": 257,
+      "sha256": "f3be0231e54fc7de24a58976d8a5e3d46f12486fe88363aa33a3284c9be40915"
+    }
+  ],
+  "shadow": {
+    "legacy": {
+      "archive": 8,
+      "audit": 8
+    },
+    "franzfer": {
+      "archive": 8,
+      "audit": 8
+    }
+  },
+  "cutover": {
+    "utc": "2026-12-30T19:55:40.857970+00:00",
+    "stopped": "legacy",
+    "last_admitted": 1,
+    "waiting": [],
+    "claimed": [
+      "synthetic-000000.enc",
+      "synthetic-000001.enc"
+    ],
+    "registry": {
+      "0": {
+        "archive": "confirmed",
+        "audit": "confirmed"
+      },
+      "1": {
+        "archive": "confirmed",
+        "audit": "confirmed"
+      }
+    }
+  },
+  "rollback": {
+    "utc": "2026-12-30T19:55:40.976938+00:00",
+    "stopped": "franzfer",
+    "last_admitted": 7,
+    "waiting": [
+      "same-bytes-new-id.enc"
+    ],
+    "claimed": [
+      "synthetic-000002.enc",
+      "synthetic-000003.enc",
+      "synthetic-000004.enc",
+      "synthetic-000005.enc",
+      "synthetic-000006.enc"
+    ],
+    "registry": {
+      "0": {
+        "archive": "confirmed",
+        "audit": "confirmed"
+      },
+      "1": {
+        "archive": "confirmed",
+        "audit": "confirmed"
+      },
+      "2": {
+        "archive": "confirmed",
+        "audit": "confirmed"
+      },
+      "3": {
+        "archive": "not_started",
+        "audit": "not_started"
+      },
+      "4": {
+        "archive": "confirmed",
+        "audit": "not_started"
+      },
+      "5": {
+        "archive": "confirmed",
+        "audit": "no_application_ack"
+      },
+      "6": {
+        "archive": "confirmed",
+        "audit": "wrong_digest"
+      },
+      "7": {
+        "archive": "confirmed",
+        "audit": "missing_output"
+      }
+    },
+    "reassigned": [
+      3
+    ],
+    "blocked_broadcast": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "pairs": [
+    {
+      "id": 0,
+      "recipient": "archive",
+      "owner": "legacy",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 0,
+      "recipient": "audit",
+      "owner": "legacy",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 1,
+      "recipient": "archive",
+      "owner": "legacy",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 1,
+      "recipient": "audit",
+      "owner": "legacy",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 2,
+      "recipient": "archive",
+      "owner": "franzfer",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 2,
+      "recipient": "audit",
+      "owner": "franzfer",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 3,
+      "recipient": "archive",
+      "owner": "legacy",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 3,
+      "recipient": "audit",
+      "owner": "legacy",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 4,
+      "recipient": "archive",
+      "owner": "franzfer",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 4,
+      "recipient": "audit",
+      "owner": "franzfer",
+      "attempts": 0,
+      "evidence": "not_started",
+      "outcome": "uncertain"
+    },
+    {
+      "id": 5,
+      "recipient": "archive",
+      "owner": "franzfer",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 5,
+      "recipient": "audit",
+      "owner": "franzfer",
+      "attempts": 1,
+      "evidence": "no_application_ack",
+      "outcome": "uncertain"
+    },
+    {
+      "id": 6,
+      "recipient": "archive",
+      "owner": "franzfer",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 6,
+      "recipient": "audit",
+      "owner": "franzfer",
+      "attempts": 1,
+      "evidence": "wrong_digest",
+      "outcome": "uncertain",
+      "observed_size": 133,
+      "observed_sha256": "6dacbbcd7323db7554b3f9a64ac0518b25315905136b7b3e62c0eb39dd43901f"
+    },
+    {
+      "id": 7,
+      "recipient": "archive",
+      "owner": "franzfer",
+      "attempts": 1,
+      "evidence": "confirmed",
+      "outcome": "confirmed"
+    },
+    {
+      "id": 7,
+      "recipient": "audit",
+      "owner": "franzfer",
+      "attempts": 1,
+      "evidence": "missing_output",
+      "outcome": "uncertain"
+    }
+  ],
+  "uncertain": {
+    "4": "not_started",
+    "5": "no_application_ack",
+    "6": "wrong_digest",
+    "7": "missing_output"
+  },
+  "totals": {
+    "confirmed": 12,
+    "uncertain": 4
+  }
+}

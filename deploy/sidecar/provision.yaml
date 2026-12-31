@@ -1,0 +1,55 @@
+# Create once on a fresh claim with Kafka topics, ACLs and offsets already provisioned.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: packages-archive-provision
+spec:
+  backoffLimit: 0
+  template:
+    spec:
+      restartPolicy: Never
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        runAsGroup: 10001
+        fsGroup: 10001
+        fsGroupChangePolicy: OnRootMismatch
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: provision
+          image: franzfer:kafka
+          imagePullPolicy: Never
+          command: ["/bin/bash", "-ec"]
+          args:
+            - |
+              umask 007
+              /usr/bin/franzfer --config /etc/franzfer/franzfer.toml check-config
+              mkdir /data/state
+              mkdir /data/exchange
+              exec /usr/bin/franzfer --config /etc/franzfer/franzfer.toml init
+          securityContext:
+            readOnlyRootFilesystem: true
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+            limits: {cpu: "2", memory: 2Gi}
+          volumeMounts:
+            - {name: data, mountPath: /data}
+            - {name: config, mountPath: /etc/franzfer, readOnly: true}
+            - {name: tls, mountPath: /etc/franzfer-tls, readOnly: true}
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: packages-archive
+        - name: config
+          configMap:
+            name: packages-archive-config-v1
+        - name: tls
+          secret:
+            secretName: packages-archive-tls
+            defaultMode: 0440

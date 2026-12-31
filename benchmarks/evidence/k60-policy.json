@@ -1,0 +1,55 @@
+{
+  "route": "ipce5ccfac5010c7121",
+  "topics": {
+    "franzfer.v1.data.ipce5ccfac5010c7121": {
+      "partitions": 1,
+      "smallest_isr": 1,
+      "cleanup.policy": "delete",
+      "max.message.bytes": 1048588,
+      "retention.ms": 86400000,
+      "retention.bytes": -1,
+      "min.insync.replicas": 1
+    },
+    "franzfer.v1.replay.ipce5ccfac5010c7121.archive": {
+      "partitions": 1,
+      "smallest_isr": 1,
+      "cleanup.policy": "delete",
+      "max.message.bytes": 1048588,
+      "retention.ms": 86400000,
+      "retention.bytes": -1,
+      "min.insync.replicas": 1
+    },
+    "franzfer.v1.replay.ipce5ccfac5010c7121.crypto": {
+      "partitions": 1,
+      "smallest_isr": 1,
+      "cleanup.policy": "delete",
+      "max.message.bytes": 1048588,
+      "retention.ms": 86400000,
+      "retention.bytes": -1,
+      "min.insync.replicas": 1
+    },
+    "franzfer.v1.receipt.ipce5ccfac5010c7121.archive": {
+      "partitions": 1,
+      "smallest_isr": 1,
+      "cleanup.policy": "delete",
+      "max.message.bytes": 1048588,
+      "retention.ms": 86400000,
+      "retention.bytes": -1,
+      "min.insync.replicas": 1
+    },
+    "franzfer.v1.receipt.ipce5ccfac5010c7121.crypto": {
+      "partitions": 1,
+      "smallest_isr": 1,
+      "cleanup.policy": "delete",
+      "max.message.bytes": 1048588,
+      "retention.ms": 86400000,
+      "retention.bytes": -1,
+      "min.insync.replicas": 1
+    }
+  },
+  "min_isr": 1,
+  "max_record_bytes": 786432,
+  "batch_bytes": 1048576,
+  "retention_ms": 86400000,
+  "write_probe": false
+}

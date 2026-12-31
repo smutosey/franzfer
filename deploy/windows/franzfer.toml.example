@@ -1,0 +1,17 @@
+# Single receiver. Replace all lab values before initialization.
+# Use forward slashes or TOML literal strings for Windows paths.
+profile = "standard"
+route = "packages"
+sender = "gateway"
+recipients = [{ id = "archive", kafka = true, s3 = false }]
+recipient = "archive"
+receipts = false
+cluster = "lab"
+bootstrap = "kafka:9094"
+ca = "C:/Franzfer/ca.pem"
+certificate = "C:/Franzfer/agent.pem"
+private_key = "C:/Franzfer/agent.key"
+state = "D:/Franzfer/state"
+exchange = "D:/Franzfer/exchange"
+storage_id = "packages_archive"
+monitor = "127.0.0.1:9702"

@@ -1,0 +1,1 @@
+{"scenario": "small", "seed": 41, "size": 10240, "files": 10000, "verified_bytes": 102400000, "duplicate_detected": true, "transport": "observer-only"}

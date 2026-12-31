@@ -1,0 +1,21 @@
+test_archive_must_exist_and_match (test_snapshot.Recovery.test_archive_must_exist_and_match) ... ok
+test_busy_agent (test_snapshot.Recovery.test_busy_agent) ... ok
+test_delivered_cannot_hide_uncertainty (test_snapshot.Recovery.test_delivered_cannot_hide_uncertainty) ... ok
+test_external_pickup_preserves_audit_and_negative_receipt (test_snapshot.Recovery.test_external_pickup_preserves_audit_and_negative_receipt) ... ok
+test_external_pickup_rejects_bad_receipt_chain (test_snapshot.Recovery.test_external_pickup_rejects_bad_receipt_chain) ... ok
+test_external_pickup_rejects_surviving_source_reference (test_snapshot.Recovery.test_external_pickup_rejects_surviving_source_reference) ... ok
+test_external_pickup_requires_unique_case_and_hash (test_snapshot.Recovery.test_external_pickup_requires_unique_case_and_hash) ... ok
+test_no_overwrite (test_snapshot.Recovery.test_no_overwrite) ... ok
+test_no_wal_side_files (test_snapshot.Recovery.test_no_wal_side_files) ... ok
+test_only_delivered_moves_can_retire_source (test_snapshot.Recovery.test_only_delivered_moves_can_retire_source) ... ok
+test_reject_stale_journal (test_snapshot.Recovery.test_reject_stale_journal) ... ok
+test_reject_wrong_identity_and_corruption (test_snapshot.Recovery.test_reject_wrong_identity_and_corruption) ... ok
+test_retired_kafka_spool_roundtrip (test_snapshot.Recovery.test_retired_kafka_spool_roundtrip) ... ok
+test_retirement_rejects_surviving_spool_and_open_intent (test_snapshot.Recovery.test_retirement_rejects_surviving_spool_and_open_intent) ... ok
+test_retirement_requires_complete_proof (test_snapshot.Recovery.test_retirement_requires_complete_proof) ... ok
+test_roundtrip (test_snapshot.Recovery.test_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 9.632s
+
+OK

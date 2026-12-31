@@ -1,0 +1,55 @@
+{
+  "route": "senderbe1dba338469ab2d",
+  "topic": "franzfer.v1.data.senderbe1dba338469ab2d",
+  "size": 20971537,
+  "parts": 641,
+  "settings": {
+    "profile": "standard",
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "chunk_bytes": 32768,
+    "max_file_bytes": 20971537
+  },
+  "linger_ms": 75,
+  "ready": {
+    "binary_sha256": "40bf7edb16ebe49f23b626220e70f45492c3659e69a70c62c5cc2a5f89cf483f"
+  },
+  "stopped": {
+    "identity": {
+      "transfer": "503afdb44733466e910e2a81f23190bd",
+      "publication": "eeb1cc21c49047dfa038ca0e12cd878c",
+      "plan": {
+        "created": 1798689764475,
+        "partition": 0,
+        "object": false,
+        "chunk": 32768
+      },
+      "plan_sha256": "6fc4ba82676628e9d0209975127426c1dc474db43feac85d1fa338a26e1e419a",
+      "sha256": "198bb8e754223f55fc638d5003a7228ec350b3d999c5c71fbad878785a12e66a"
+    },
+    "signal": "SIGKILL",
+    "cut_links": 3,
+    "rejected": 2,
+    "stage": "PLANNED",
+    "confirmed": 0
+  },
+  "before_restart": {
+    "high": 643,
+    "begin": 1,
+    "chunks": 641,
+    "end": 1,
+    "lost_end_ack": true
+  },
+  "done": {
+    "stage": "PUBLISHED",
+    "confirmed": 1,
+    "unchanged_snapshot_and_plan": true
+  },
+  "after_restart": {
+    "high": 1286,
+    "begin": 1,
+    "chunks": 641,
+    "end": 1,
+    "verified_wire_bytes": true
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "route": "ipc00efa167b769e20b",
+  "binary_sha256": "df98764bdbf50a932e8ec00e9be3ca5635d2d847eb0b762e18da5a6d3c290c94",
+  "sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+  "before": {
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "e4ee38c8ae9748cfa7b8bb483eb419bf"
+    },
+    "archive": {
+      "recipient": "archive",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "e4ee38c8ae9748cfa7b8bb483eb419bf"
+    }
+  },
+  "retention": {
+    "before_ms": 1798662555440,
+    "candidates": [
+      {
+        "publication": "38d47203f5fb4924bced94c7c4e8e7b0",
+        "sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+        "size": 1048576,
+        "transfer": "e4ee38c8ae9748cfa7b8bb483eb419bf"
+      }
+    ],
+    "dry_run": true,
+    "limit": 32,
+    "unverified": 0
+  },
+  "changed_scope_exit": 1,
+  "after": {
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "e4ee38c8ae9748cfa7b8bb483eb419bf"
+    },
+    "archive": {
+      "recipient": "archive",
+      "seq": 3,
+      "stage": "Delivered",
+      "transfer": "e4ee38c8ae9748cfa7b8bb483eb419bf"
+    }
+  },
+  "inspect": {
+    "archive": [
+      {
+        "publication": "38d47203f5fb4924bced94c7c4e8e7b0",
+        "recipient": "archive",
+        "revision": 1,
+        "route": "ipc00efa167b769e20b",
+        "sender": "gateway",
+        "seq": 3,
+        "sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+        "size": 1048576,
+        "stage": "DELIVERED",
+        "transfer": "e4ee38c8ae9748cfa7b8bb483eb419bf"
+      }
+    ],
+    "crypto": [
+      {
+        "publication": "38d47203f5fb4924bced94c7c4e8e7b0",
+        "recipient": "crypto",
+        "revision": 1,
+        "route": "ipc00efa167b769e20b",
+        "sender": "gateway",
+        "seq": 2,
+        "sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+        "size": 1048576,
+        "stage": "DELIVERED",
+        "transfer": "e4ee38c8ae9748cfa7b8bb483eb419bf"
+      }
+    ]
+  },
+  "drained": [
+    "archive",
+    "crypto",
+    "gateway"
+  ],
+  "after_retry": {
+    "before_ms": 1798662557908,
+    "candidates": [],
+    "dry_run": true,
+    "limit": 32,
+    "unverified": 0
+  },
+  "audit": [
+    [
+      "a392baa9053e247168bb8171a9ac1bae",
+      "STARTED"
+    ],
+    [
+      "a392baa9053e247168bb8171a9ac1bae",
+      "OK"
+    ]
+  ],
+  "events": {
+    "archive": [
+      [
+        "38d47203f5fb4924bced94c7c4e8e7b0",
+        "READY",
+        "0000000000000001",
+        1
+      ],
+      [
+        "38d47203f5fb4924bced94c7c4e8e7b0",
+        "DELIVERED",
+        "0000000000000002",
+        1
+      ],
+      [
+        "d27ea8aa09b94ecaae2ade90d7b23a2e",
+        "DELIVERED",
+        "0000000000000003",
+        1
+      ]
+    ],
+    "crypto": [
+      [
+        "38d47203f5fb4924bced94c7c4e8e7b0",
+        "READY",
+        "0000000000000001",
+        1
+      ],
+      [
+        "38d47203f5fb4924bced94c7c4e8e7b0",
+        "DELIVERED",
+        "0000000000000002",
+        1
+      ]
+    ]
+  },
+  "replay": [
+    [
+      "d27ea8aa09b94ecaae2ade90d7b23a2e",
+      "e4ee38c8ae9748cfa7b8bb483eb419bf",
+      "archive"
+    ]
+  ]
+}

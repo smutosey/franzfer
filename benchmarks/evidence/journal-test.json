@@ -1,0 +1,224 @@
+{
+  "sqlite": "3.40.1",
+  "rows": 64,
+  "value_bytes": 256,
+  "valkey": "Valkey server v=8.1.3 sha=00000000:0 malloc=jemalloc-5.3.0 bits=64 build=ad8a949730ac7c94",
+  "results": [
+    {
+      "round": 0,
+      "mode": "sqlite",
+      "batch": 1,
+      "elapsed_ns": 448132972
+    },
+    {
+      "round": 0,
+      "mode": "valkey",
+      "batch": 1,
+      "elapsed_ns": 327100836
+    },
+    {
+      "round": 0,
+      "mode": "raw",
+      "batch": 1,
+      "elapsed_ns": 1340907369
+    },
+    {
+      "round": 0,
+      "mode": "sqlite",
+      "batch": 8,
+      "elapsed_ns": 409812718
+    },
+    {
+      "round": 0,
+      "mode": "valkey",
+      "batch": 8,
+      "elapsed_ns": 498576178
+    },
+    {
+      "round": 0,
+      "mode": "raw",
+      "batch": 8,
+      "elapsed_ns": 362855212
+    },
+    {
+      "round": 1,
+      "mode": "valkey",
+      "batch": 1,
+      "elapsed_ns": 1550796946
+    },
+    {
+      "round": 1,
+      "mode": "raw",
+      "batch": 1,
+      "elapsed_ns": 1049518202
+    },
+    {
+      "round": 1,
+      "mode": "sqlite",
+      "batch": 8,
+      "elapsed_ns": 133911147
+    },
+    {
+      "round": 1,
+      "mode": "valkey",
+      "batch": 8,
+      "elapsed_ns": 189776931
+    },
+    {
+      "round": 1,
+      "mode": "raw",
+      "batch": 8,
+      "elapsed_ns": 162220946
+    },
+    {
+      "round": 1,
+      "mode": "sqlite",
+      "batch": 1,
+      "elapsed_ns": 1084449872
+    },
+    {
+      "round": 2,
+      "mode": "raw",
+      "batch": 1,
+      "elapsed_ns": 1557251841
+    },
+    {
+      "round": 2,
+      "mode": "sqlite",
+      "batch": 8,
+      "elapsed_ns": 48581425
+    },
+    {
+      "round": 2,
+      "mode": "valkey",
+      "batch": 8,
+      "elapsed_ns": 51815075
+    },
+    {
+      "round": 2,
+      "mode": "raw",
+      "batch": 8,
+      "elapsed_ns": 39463257
+    },
+    {
+      "round": 2,
+      "mode": "sqlite",
+      "batch": 1,
+      "elapsed_ns": 688904475
+    },
+    {
+      "round": 2,
+      "mode": "valkey",
+      "batch": 1,
+      "elapsed_ns": 380441174
+    },
+    {
+      "round": 3,
+      "mode": "sqlite",
+      "batch": 8,
+      "elapsed_ns": 158560975
+    },
+    {
+      "round": 3,
+      "mode": "valkey",
+      "batch": 8,
+      "elapsed_ns": 245154921
+    },
+    {
+      "round": 3,
+      "mode": "raw",
+      "batch": 8,
+      "elapsed_ns": 124543676
+    },
+    {
+      "round": 3,
+      "mode": "sqlite",
+      "batch": 1,
+      "elapsed_ns": 1462340182
+    },
+    {
+      "round": 3,
+      "mode": "valkey",
+      "batch": 1,
+      "elapsed_ns": 392981358
+    },
+    {
+      "round": 3,
+      "mode": "raw",
+      "batch": 1,
+      "elapsed_ns": 487099065
+    },
+    {
+      "round": 4,
+      "mode": "valkey",
+      "batch": 8,
+      "elapsed_ns": 66001316
+    },
+    {
+      "round": 4,
+      "mode": "raw",
+      "batch": 8,
+      "elapsed_ns": 60161521
+    },
+    {
+      "round": 4,
+      "mode": "sqlite",
+      "batch": 1,
+      "elapsed_ns": 580653928
+    },
+    {
+      "round": 4,
+      "mode": "valkey",
+      "batch": 1,
+      "elapsed_ns": 493679094
+    },
+    {
+      "round": 4,
+      "mode": "raw",
+      "batch": 1,
+      "elapsed_ns": 287381731
+    },
+    {
+      "round": 4,
+      "mode": "sqlite",
+      "batch": 8,
+      "elapsed_ns": 46324725
+    },
+    {
+      "round": 5,
+      "mode": "raw",
+      "batch": 8,
+      "elapsed_ns": 34642362
+    },
+    {
+      "round": 5,
+      "mode": "sqlite",
+      "batch": 1,
+      "elapsed_ns": 375670634
+    },
+    {
+      "round": 5,
+      "mode": "valkey",
+      "batch": 1,
+      "elapsed_ns": 282829251
+    },
+    {
+      "round": 5,
+      "mode": "raw",
+      "batch": 1,
+      "elapsed_ns": 295738132
+    },
+    {
+      "round": 5,
+      "mode": "sqlite",
+      "batch": 8,
+      "elapsed_ns": 38961531
+    },
+    {
+      "round": 5,
+      "mode": "valkey",
+      "batch": 8,
+      "elapsed_ns": 71874348
+    }
+  ]
+}

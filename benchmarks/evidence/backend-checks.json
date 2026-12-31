@@ -1,0 +1,270 @@
+{
+  "--no-default-features": {
+    "passed": 83,
+    "failed": 0,
+    "ignored": 6,
+    "binaries": [
+      [
+        40,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        2
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "--all-features": {
+    "passed": 100,
+    "failed": 0,
+    "ignored": 14,
+    "binaries": [
+      [
+        48,
+        0,
+        0
+      ],
+      [
+        8,
+        0,
+        6
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        3
+      ],
+      [
+        2,
+        0,
+        2
+      ],
+      [
+        5,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "test": {
+    "passed": 6,
+    "failed": 0,
+    "ignored": 0,
+    "binaries": [
+      [
+        6,
+        0,
+        0
+      ]
+    ],
+    "tests": [
+      "backend::valkey::tests::only_explicit_local_addresses",
+      "backend::valkey::tests::ram",
+      "backend::valkey::tests::aof",
+      "backend::fjall_store::tests::foreign_database_is_not_given_a_journal_keyspace",
+      "backend::fjall_store::tests::missing_and_incomplete_journals_are_not_initialized_on_open",
+      "backend::fjall_store::tests::exclusive_writer_and_atomic_changes_survive_reopen"
+    ]
+  },
+  "cycle": {
+    "passed": 4,
+    "failed": 0,
+    "ignored": 0,
+    "binaries": [
+      [
+        4,
+        0,
+        0
+      ]
+    ],
+    "tests": [
+      "offsets_keeps_no_local_history_on_restart",
+      "valkey_ram_restores_while_the_server_is_alive",
+      "valkey_aof_restores_the_journal",
+      "fjall_restores_the_journal"
+    ]
+  },
+  "tls": {
+    "passed": 1,
+    "failed": 0,
+    "ignored": 0,
+    "binaries": [
+      [
+        1,
+        0,
+        0
+      ]
+    ],
+    "tests": [
+      "backend::valkey::tests::tls_aof"
+    ]
+  },
+  "release_sha256": "fba589b56ab299b1678b3d1d734798cc8cbdd8c1542bc609d1bf082d27a89845"
+}

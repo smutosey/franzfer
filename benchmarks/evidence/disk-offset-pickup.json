@@ -1,0 +1,70 @@
+{
+  "route": "restartbfc19913033ed5ee",
+  "transfer": "46d8b99630874bd0b987f24bcbccc145",
+  "settings": {
+    "journal_backend": "offsets",
+    "allow_volatile_state": true,
+    "move_on_delivery": true,
+    "kafka_fetch_backoff_ms": 10
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "after_kill": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "before_restart": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "after_delivery": {
+      "data": 8,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "after_refetch": {
+      "data": 8,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    }
+  },
+  "other_transfer": "1f5e790536f5407096208d2300de67b4",
+  "binary_sha256": "030d2acc6091a2abd8f586a0830e3ab4580c13afb01c51d78685ae4df5f31c22",
+  "signal": "SIGKILL",
+  "taken_before_crash": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  },
+  "second_taken": true,
+  "first": {
+    "taken": true,
+    "reappeared": true,
+    "checked": {
+      "size": 1048576,
+      "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+    }
+  },
+  "second": {
+    "taken": true,
+    "reappeared": true,
+    "checked": {
+      "size": 1048576,
+      "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+    }
+  },
+  "refetched": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  }
+}

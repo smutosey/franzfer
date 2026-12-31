@@ -1,0 +1,54 @@
+{
+  "route": "restart243616c2027b3c62",
+  "transfer": "4a1404e9670b4f6284a2b5596fb65e4f",
+  "settings": {
+    "kafka_fetch_backoff_ms": 10,
+    "move_on_delivery": true
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "after_kill": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 2
+    },
+    "before_restart": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    },
+    "after_delivery": {
+      "data": 4,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    },
+    "after_refetch": {
+      "data": 4,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    }
+  },
+  "binary_sha256": "030d2acc6091a2abd8f586a0830e3ab4580c13afb01c51d78685ae4df5f31c22",
+  "signal": "SIGKILL",
+  "stage": {
+    "size": 524288,
+    "sha256": "c98514052ecdb251ec294da7393912a750c34da76b5347deea42982b2b0fe628"
+  },
+  "delivered": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  },
+  "refetched": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  }
+}

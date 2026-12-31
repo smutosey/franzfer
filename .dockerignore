@@ -1,0 +1,14 @@
+# Ship only the binary selected by deploy/container/Dockerfile.
+**
+!deploy/
+!deploy/container/
+!deploy/container/Dockerfile
+!tools/
+!tools/check/
+!tools/check/Dockerfile
+!.local/
+!.local/artifacts/
+!.local/artifacts/kafka/
+!.local/artifacts/kafka/franzfer
+!.local/artifacts/s3/
+!.local/artifacts/s3/franzfer

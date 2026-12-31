@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "corrupt",
+    "at_ns": 8219395028939,
+    "checked_ns": 8219395107829,
+    "recipient": "archive",
+    "name": "synthetic-000620.enc",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "kind": "late_fix",
+    "at_ns": 8219421588150,
+    "checked_ns": 8219421606264,
+    "recipient": "archive",
+    "name": "synthetic-000620.enc",
+    "size": 10240,
+    "sha256": "e7efc8af01205c9958fa5d476e1fc1d091295bd6c9b8b5d3e5c405c98a07fd7a"
+  }
+]

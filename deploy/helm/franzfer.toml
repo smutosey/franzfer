@@ -1,0 +1,20 @@
+# Example for a NEW Kafka receiver. Bind the sender to the same route and revision.
+profile = "standard"
+route = "packages"
+revision = 1
+sender = "gateway"
+recipients = [{ id = "archive", kafka = true, s3 = false }]
+recipient = "archive"
+mode = "kafka_only"
+journal_backend = "sqlite"
+process_durability = false
+move_on_delivery = true
+cluster = "lab"
+bootstrap = "kafka:9094"
+ca = "/srv/franzfer/certs/ca.pem"
+certificate = "/srv/franzfer/certs/archive.pem"
+private_key = "/srv/franzfer/certs/archive.key"
+state = "/srv/franzfer/state"
+exchange = "/srv/franzfer/exchange"
+storage_id = "packages_archive"
+monitor = "127.0.0.1:9090"

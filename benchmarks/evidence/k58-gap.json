@@ -1,0 +1,52 @@
+{
+  "route": "gap371b95b1e68664ac",
+  "transfer": "61391157b5284b2aa548c9f71a0c5266",
+  "settings": {
+    "profile": "standard",
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "receipts": false,
+    "move_on_delivery": true
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "before_trim": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "before_restart": {
+      "data": 0,
+      "replay": 0,
+      "low": 4,
+      "high": 8
+    },
+    "after_refusal": {
+      "data": 0,
+      "replay": 0,
+      "low": 4,
+      "high": 8
+    }
+  },
+  "other_transfer": "ba600abe19d3492daae09b3dc3adb216",
+  "binary_sha256": "40bf7edb16ebe49f23b626220e70f45492c3659e69a70c62c5cc2a5f89cf483f",
+  "topic_id": "AAAAAFuOSogAAAAAQ0F1jA",
+  "retention_gap": {
+    "exit": 1,
+    "reason": "Kafka retention gap or truncated partition",
+    "journal": {
+      "generation": 1,
+      "safe": 0,
+      "ack": 0,
+      "inbox": [],
+      "outbox": []
+    },
+    "exchange": []
+  }
+}

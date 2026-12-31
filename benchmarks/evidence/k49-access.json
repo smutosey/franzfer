@@ -1,0 +1,29 @@
+{
+  "image": "franzfer:k49-current",
+  "image_id": "sha256:0de22eb7bdcb46aa55f9b459c15433bd6963625d9713c7216307b8eb79ad2bc5",
+  "route": "ipc933f5fcc5693e956",
+  "transfer": "8646873c1ca0451eada61ca5001d3691",
+  "stage": "PUBLISHED",
+  "control": "10001:10001 700",
+  "owner": "10001:10001",
+  "other": "10002:10001",
+  "rejected_exit": {
+    "status": 1,
+    "inspect": 1,
+    "retry": 1,
+    "drain": 1
+  },
+  "rejection": "control directory must be private",
+  "config_readable": true,
+  "other_control_writable": false,
+  "other_journal_readable": false,
+  "other_key_readable": false,
+  "owner_status": true,
+  "owner_drain": true,
+  "journal": {
+    "publications": 1,
+    "replays": 0,
+    "audit": 0
+  },
+  "lab": "smokec"
+}

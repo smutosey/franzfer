@@ -1,0 +1,34 @@
+   Compiling franzfer-agent v0.1.0 (/work/crates/franzfer-agent)
+    Finished `test` profile [unoptimized] target(s) in 1.65s
+     Running unittests src/main.rs (/build/debug/build/franzfer-agent/8c347e188651c77f/out/franzfer-8c347e188651c77f)
+
+running 1 test
+single injected OffsetCommit result Ok(())
+Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)
+position after five injected OffsetFetch errors Offset(4)
+test kafka::coordinator::tests::not_coordinator_on_commit_and_fetch ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 51 filtered out; finished in 5.33s
+
+    Finished `test` profile [unoptimized] target(s) in 0.21s
+     Running unittests src/main.rs (/build/debug/build/franzfer-agent/8c347e188651c77f/out/franzfer-8c347e188651c77f)
+
+running 1 test
+single injected OffsetCommit result Ok(())
+Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)
+position after five injected OffsetFetch errors Offset(4)
+test kafka::coordinator::tests::not_coordinator_on_commit_and_fetch ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 51 filtered out; finished in 5.62s
+
+    Finished `test` profile [unoptimized] target(s) in 0.24s
+     Running unittests src/main.rs (/build/debug/build/franzfer-agent/8c347e188651c77f/out/franzfer-8c347e188651c77f)
+
+running 1 test
+single injected OffsetCommit result Ok(())
+Kafka OffsetFetch waiting for group coordinator, retrying within 10s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)
+position after five injected OffsetFetch errors Offset(4)
+test kafka::coordinator::tests::not_coordinator_on_commit_and_fetch ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 51 filtered out; finished in 5.22s
+

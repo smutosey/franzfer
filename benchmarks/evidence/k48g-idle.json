@@ -1,0 +1,265 @@
+{
+  "routes": [
+    "side007d2358f0ac97a",
+    "side007d2358f0ac97b"
+  ],
+  "rounds": 8,
+  "started": 1798661298.92888,
+  "samples": [
+    {
+      "round": 0,
+      "processes": 6,
+      "rss_kib": 106612,
+      "anon_kib": 24892,
+      "threads": 73,
+      "fds": 161,
+      "cgroup_bytes": 52920320,
+      "metric_lines": [
+        575,
+        580,
+        575,
+        575,
+        579
+      ]
+    },
+    {
+      "round": 1,
+      "processes": 6,
+      "rss_kib": 106892,
+      "anon_kib": 25172,
+      "threads": 73,
+      "fds": 161,
+      "cgroup_bytes": 55062528,
+      "metric_lines": [
+        575,
+        580,
+        575,
+        575,
+        579
+      ]
+    },
+    {
+      "round": 2,
+      "processes": 6,
+      "rss_kib": 107448,
+      "anon_kib": 25608,
+      "threads": 78,
+      "fds": 161,
+      "cgroup_bytes": 56528896,
+      "metric_lines": [
+        575,
+        580,
+        575,
+        575,
+        579
+      ]
+    },
+    {
+      "round": 3,
+      "processes": 6,
+      "rss_kib": 107788,
+      "anon_kib": 25948,
+      "threads": 78,
+      "fds": 161,
+      "cgroup_bytes": 58626048,
+      "metric_lines": [
+        575,
+        580,
+        575,
+        575,
+        579
+      ]
+    },
+    {
+      "round": 4,
+      "processes": 6,
+      "rss_kib": 107940,
+      "anon_kib": 26100,
+      "threads": 78,
+      "fds": 161,
+      "cgroup_bytes": 59056128,
+      "metric_lines": [
+        575,
+        580,
+        575,
+        575,
+        579
+      ]
+    },
+    {
+      "round": 5,
+      "processes": 6,
+      "rss_kib": 108020,
+      "anon_kib": 26180,
+      "threads": 78,
+      "fds": 161,
+      "cgroup_bytes": 60518400,
+      "metric_lines": [
+        575,
+        580,
+        575,
+        575,
+        579
+      ]
+    },
+    {
+      "round": 6,
+      "processes": 6,
+      "rss_kib": 108108,
+      "anon_kib": 26268,
+      "threads": 78,
+      "fds": 161,
+      "cgroup_bytes": 61825024,
+      "metric_lines": [
+        575,
+        580,
+        575,
+        575,
+        579
+      ]
+    },
+    {
+      "round": 7,
+      "processes": 6,
+      "rss_kib": 108172,
+      "anon_kib": 26332,
+      "threads": 78,
+      "fds": 161,
+      "cgroup_bytes": 62803968,
+      "metric_lines": [
+        575,
+        580,
+        575,
+        575,
+        579
+      ]
+    },
+    {
+      "round": 8,
+      "processes": 6,
+      "rss_kib": 108260,
+      "anon_kib": 26420,
+      "threads": 78,
+      "fds": 161,
+      "cgroup_bytes": 60481536,
+      "metric_lines": [
+        575,
+        580,
+        575,
+        575,
+        579
+      ]
+    }
+  ],
+  "logs": [
+    {
+      "events": 375,
+      "other_lines": 0
+    },
+    {
+      "events": 66,
+      "other_lines": 0
+    }
+  ],
+  "backend": "sqlite",
+  "sqlite_cache_kib": 512,
+  "memory_idle_release_secs": 5,
+  "image": "sha256:b44f1e4959c65dc4a6a4170b94b95f50d988c07d4767312ba12edc420e1ac90d",
+  "binary_sha256": "ef008422e35df588e8134b5b70128c369ec20812e946f326c371283f6b22d13b",
+  "edges": [
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.side007d2358f0ac97a->lab/side007d2358f0ac97a/consumer/archive/recv\",source=\"lab/franzfer.v1.data.side007d2358f0ac97a\",target=\"lab/side007d2358f0ac97a/consumer/archive/recv\",route=\"side007d2358f0ac97a\",cluster=\"lab\",role=\"consumer\",node=\"recv\",sender=\"gateway\",recipient=\"archive\",topic=\"franzfer.v1.data.side007d2358f0ac97a\",group=\"franzfer.v1.side007d2358f0ac97a.archive\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/side007d2358f0ac97a/producer/gateway/send->lab/franzfer.v1.data.side007d2358f0ac97a\",source=\"lab/side007d2358f0ac97a/producer/gateway/send\",target=\"lab/franzfer.v1.data.side007d2358f0ac97a\",route=\"side007d2358f0ac97a\",cluster=\"lab\",role=\"producer\",node=\"send\",sender=\"gateway\",recipient=\"\",topic=\"franzfer.v1.data.side007d2358f0ac97a\",group=\"franzfer.v1.receipts.side007d2358f0ac97a.gateway\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.side007d2358f0ac97a->lab/side007d2358f0ac97a/consumer/crypto/crypto\",source=\"lab/franzfer.v1.data.side007d2358f0ac97a\",target=\"lab/side007d2358f0ac97a/consumer/crypto/crypto\",route=\"side007d2358f0ac97a\",cluster=\"lab\",role=\"consumer\",node=\"crypto\",sender=\"gateway\",recipient=\"crypto\",topic=\"franzfer.v1.data.side007d2358f0ac97a\",group=\"franzfer.v1.side007d2358f0ac97a.crypto\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.side007d2358f0ac97b->lab/side007d2358f0ac97b/consumer/archive/reports\",source=\"lab/franzfer.v1.data.side007d2358f0ac97b\",target=\"lab/side007d2358f0ac97b/consumer/archive/reports\",route=\"side007d2358f0ac97b\",cluster=\"lab\",role=\"consumer\",node=\"reports\",sender=\"gateway\",recipient=\"archive\",topic=\"franzfer.v1.data.side007d2358f0ac97b\",group=\"franzfer.v1.side007d2358f0ac97b.archive\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/side007d2358f0ac97b/producer/gateway/submit->lab/franzfer.v1.data.side007d2358f0ac97b\",source=\"lab/side007d2358f0ac97b/producer/gateway/submit\",target=\"lab/franzfer.v1.data.side007d2358f0ac97b\",route=\"side007d2358f0ac97b\",cluster=\"lab\",role=\"producer\",node=\"submit\",sender=\"gateway\",recipient=\"\",topic=\"franzfer.v1.data.side007d2358f0ac97b\",group=\"franzfer.v1.receipts.side007d2358f0ac97b.gateway\",backend=\"sqlite\",mode=\"kafka_only\"} 1"
+  ],
+  "idle": {
+    "processes": 6,
+    "rss_kib": 108276,
+    "anon_kib": 26436,
+    "threads": 78,
+    "fds": 161,
+    "cgroup_bytes": 64253952
+  },
+  "released": {
+    "before": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "after": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "memory": {
+      "processes": 6,
+      "rss_kib": 106336,
+      "anon_kib": 24496,
+      "threads": 78,
+      "fds": 161,
+      "cgroup_bytes": 61714432
+    }
+  },
+  "traces": {
+    "transfers": 90,
+    "correlated": 90,
+    "events": {
+      "franzfer.sender_archived": 45,
+      "franzfer.begin": 15,
+      "franzfer.first_chunk": 15,
+      "franzfer.published": 90,
+      "franzfer.archive_copy": 45,
+      "franzfer.delivered": 135,
+      "franzfer.end": 15,
+      "franzfer.archived": 45,
+      "franzfer.receipt": 315,
+      "franzfer.inline": 120
+    }
+  },
+  "dropped_before_restart": 0,
+  "collector": "otel/opentelemetry-collector:0.135.0",
+  "confirmed_spans": 840,
+  "worker_failure": {
+    "exit": 1,
+    "graceful_peers": [
+      "recv",
+      "reports",
+      "send",
+      "submit"
+    ]
+  },
+  "sender_conflict": {
+    "transfer_id": "6e3283132f7d4b8181ea9c03594c9330",
+    "kafka_high_watermarks": [
+      60,
+      60,
+      60
+    ],
+    "conflicting_bytes_preserved": true,
+    "verified_recipients": [
+      "recv",
+      "crypto"
+    ]
+  },
+  "dropped_on_http_503": 90,
+  "restart": {
+    "processes": 6,
+    "rss_kib": 105312,
+    "anon_kib": 23956,
+    "threads": 78,
+    "fds": 161,
+    "cgroup_bytes": 42319872
+  },
+  "sender_archive_sha256_matches": 51,
+  "archived": 51,
+  "published": 101,
+  "delivered": 152,
+  "finished": 1798661339.531708,
+  "clean_stops": 2,
+  "redeliveries_after_restart": 0
+}

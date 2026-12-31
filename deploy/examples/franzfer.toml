@@ -1,0 +1,59 @@
+# Test publisher. Set recipient = "archive" on the receiver, with its own certificates and directories.
+# Legacy fixture. For a new route see routes.toml or ../sidecar/franzfer.toml (profile = "standard").
+route = "packages"
+revision = 1
+sender = "gateway"
+recipients = [
+  { id = "archive", kafka = true, s3 = false },
+  { id = "crypto", kafka = true, s3 = false }
+]
+cluster = "lab"
+bootstrap = "kafka:9094"
+ca = "/srv/franzfer/certs/ca.pem"
+certificate = "/srv/franzfer/certs/gateway.pem"
+private_key = "/srv/franzfer/certs/gateway.key"
+exchange = "/srv/franzfer/exchange"
+state = "/srv/franzfer/state"
+storage_id = "gateway_local"
+mode = "kafka_only"
+# Choose before init. See docs/state-backends.md for recovery and limitations.
+# journal_backend = "sqlite"  # sqlite (default), fjall, valkey, offsets
+# For valkey only. Remote TLS needs the valkey-tls build feature.
+# valkey_address = "tls://journal.example.org:6380"
+# For Cluster, replace valkey_address with both lists below.
+# valkey_seeds = ["tls://db1.example.org:6380", "tls://db2.example.org:6380"]
+# valkey_nodes = ["tls://db1.example.org:6380", "tls://db2.example.org:6380", "tls://db3.example.org:6380"]
+# For Sentinel, set seeds to Sentinel endpoints, keep nodes as allowed data
+# servers, then set the master name and optionally a separate secret.
+# valkey_sentinel_master = "journal"
+# valkey_sentinel_password_env = "SENTINEL_PASSWORD"
+# valkey_ca = "/etc/franzfer/valkey-ca.pem"
+# valkey_password_env = "FRANZFER_VALKEY_PASSWORD"
+# valkey_aof = true
+# Required only for offsets or valkey_aof = false. Loses history on failure.
+# allow_volatile_state = true
+# Optional grouping limits, shown with defaults. Bytes are per group.
+# capture_workers = 16  # 1..32 sender file sync threads
+# capture_batch_files = 32  # 1..128
+# capture_batch_bytes = 16777216  # 1..268435456
+# receive_workers = 16  # 1..32
+# upload_workers = 16  # 1..32
+# s3_part_workers = 1  # 1..4
+# receive_batch_records = 64  # 1..256
+# receive_batch_bytes = 16777216  # 1..268435456
+# receive_linger_ms = 12  # 0..100
+# kafka_prefetch_kib = 16384  # 1..262144 per consumer, separate from the decoded batch
+# kafka_fetch_backoff_ms = 1000  # 1..1000 after reaching a prefetch limit
+# kafka_fetch_partition_kib = 4160  # optional, receiver only, 1..65536 KiB per partition
+# Keep false for full durability. True can lose committed files on host failure.
+# process_durability = false
+# Receiver only. Opt in before init. Transfers ownership to exchange without
+# an extra retained inbox copy. Incompatible with archive_local and process_durability.
+# move_on_delivery = false
+partitions = 1
+chunk_bytes = 524288
+max_record_bytes = 786432
+max_file_bytes = 5368709120
+max_parts = 10240
+reserve_free_bytes = 67108864
+spool_quota = 12884901888

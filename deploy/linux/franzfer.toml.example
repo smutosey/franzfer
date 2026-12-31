@@ -1,0 +1,16 @@
+# Single sender. Replace all lab values before initialization.
+# With receipts off, the sender keeps captured files. Monitor the spool quota.
+profile = "standard"
+route = "packages"
+sender = "gateway"
+recipients = [{ id = "archive", kafka = true, s3 = false }]
+receipts = false
+cluster = "lab"
+bootstrap = "kafka:9094"
+ca = "/srv/franzfer/certs/ca.pem"
+certificate = "/srv/franzfer/certs/gateway.pem"
+private_key = "/srv/franzfer/certs/gateway.key"
+state = "/srv/franzfer/state"
+exchange = "/srv/franzfer/exchange"
+storage_id = "packages_gateway"
+monitor = "127.0.0.1:9701"

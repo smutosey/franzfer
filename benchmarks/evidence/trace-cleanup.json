@@ -1,0 +1,45 @@
+{
+  "before": {
+    "windows_free_bytes": 42321170432,
+    "docker_fs_used_bytes": 142455975936,
+    "docker_vhdx_bytes": 180031062016
+  },
+  "labs": {
+    "legacya": {
+      "deleted_topics": 11,
+      "verified_absent": true,
+      "retained": "legacy.synthetic.legacya-f4a296f95dac.files"
+    },
+    "smokeb": {
+      "deleted_topics": 30,
+      "verified_absent": true,
+      "retained": "franzfer.v1.data.packages",
+      "deleted_versions": 0,
+      "deleted_payload_bytes": 0,
+      "remaining_bench_payload_bytes": 0
+    },
+    "smokec": {
+      "deleted_topics": 115,
+      "verified_absent": true,
+      "retained": "legacy.synthetic.bench44085c8a61442541.files",
+      "deleted_versions": 55250,
+      "deleted_payload_bytes": 22673703995,
+      "remaining_bench_payload_bytes": 387973823
+    }
+  },
+  "after": {
+    "windows_free_bytes": 45436030976,
+    "docker_fs_used_bytes": 44106149888,
+    "docker_vhdx_bytes": 180031062016,
+    "checked_utc": "2026-12-30T09:29:08.001594+00:00",
+    "running": [
+      "franzfer-bench-valkey-56011137-ram 3 hours ago",
+      "franzfer-bench-valkey-56011137-aof 3 hours ago",
+      "franzfer-lab-legacya-kafka 14 hours ago",
+      "franzfer-lab-smokec-s3 14 hours ago",
+      "franzfer-lab-smokec-kafka 14 hours ago",
+      "franzfer-lab-smokeb-s3 14 hours ago",
+      "franzfer-lab-smokeb-kafka 14 hours ago"
+    ]
+  }
+}

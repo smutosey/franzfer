@@ -1,0 +1,105 @@
+{
+  "route": "rebalancef45d5582ce8e1ac8",
+  "settings": {
+    "receive_workers": 1,
+    "kafka_fetch_backoff_ms": 10,
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "kafka_group_assignment": true
+  },
+  "transfers": [
+    "fa53492ad1ea412695bb85aa8738f5c7",
+    "148a746254e046599cf0ca144ae88ed7"
+  ],
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "partial": {
+      "data": 4,
+      "replay": 0,
+      "low": 0,
+      "high": 6
+    },
+    "split": {
+      "data": 4,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "resumed": {
+      "data": 8,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "stopped": {
+      "data": 8,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    }
+  },
+  "assignments": {
+    "before": {
+      "franzfer": [
+        "franzfer.v1.data.rebalancef45d5582ce8e1ac8",
+        "franzfer.v1.replay.rebalancef45d5582ce8e1ac8.archive"
+      ]
+    },
+    "split": {
+      "franzfer": [
+        "franzfer.v1.replay.rebalancef45d5582ce8e1ac8.archive"
+      ],
+      "000-peer": [
+        "franzfer.v1.data.rebalancef45d5582ce8e1ac8"
+      ]
+    },
+    "after": {
+      "franzfer": [
+        "franzfer.v1.data.rebalancef45d5582ce8e1ac8",
+        "franzfer.v1.replay.rebalancef45d5582ce8e1ac8.archive"
+      ]
+    }
+  },
+  "ready": {
+    "pid": 18,
+    "binary_sha256": "887f0a152619ceebbc640d2251e4f00efcbc604be3552105b3e6f8c52e46fb5c"
+  },
+  "partial": {
+    "first": {
+      "size": 1048576,
+      "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+    },
+    "part": {
+      "size": 524288,
+      "sha256": "7012b333f3fa90f6b78054b0325e20dfc27932c371144119bab86307e98193fc"
+    },
+    "second_owner_exit": 1
+  },
+  "paused": {
+    "pid": 18
+  },
+  "done": {
+    "pid": 18,
+    "delivered": [
+      "fa53492ad1ea412695bb85aa8738f5c7",
+      "148a746254e046599cf0ca144ae88ed7"
+    ],
+    "second": {
+      "size": 1048576,
+      "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+    },
+    "missing_journal_exit": 1
+  },
+  "events": [
+    "1798660052700 info assignment_ready route=rebalancef45d5582ce8e1ac8 role=consumer node=archive_local transfer=- {\"assigned\":2,\"epoch\":1,\"expected\":2}",
+    "1798660055108 info assignment_waiting route=rebalancef45d5582ce8e1ac8 role=consumer node=archive_local transfer=- {\"assigned\":0,\"epoch\":2,\"expected\":2}",
+    "1798660055116 info assignment_waiting route=rebalancef45d5582ce8e1ac8 role=consumer node=archive_local transfer=- {\"assigned\":1,\"epoch\":3,\"expected\":2}",
+    "1798660058118 info assignment_waiting route=rebalancef45d5582ce8e1ac8 role=consumer node=archive_local transfer=- {\"assigned\":0,\"epoch\":4,\"expected\":2}",
+    "1798660058639 info assignment_ready route=rebalancef45d5582ce8e1ac8 role=consumer node=archive_local transfer=- {\"assigned\":2,\"epoch\":5,\"expected\":2}"
+  ]
+}

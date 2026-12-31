@@ -1,0 +1,16 @@
+{
+  "uid": 1000,
+  "filesystem": "tmpfs",
+  "options": "rw,nosuid,nodev,noexec,size=16384k,nr_inodes=409600,mode=700,uid=1000,gid=1000",
+  "capacity_bytes": 16777216,
+  "binary_sha256": "887f0a152619ceebbc640d2251e4f00efcbc604be3552105b3e6f8c52e46fb5c",
+  "errno": 28,
+  "filled_bytes": 16773120,
+  "exit": 1,
+  "journal_exists": false,
+  "failure": "Error: instance default\n\nCaused by:\n    journal SQL: database or disk is full",
+  "free_after_bytes": 16773120,
+  "unit": "franzfer-disk-v_g3jdc4.service",
+  "collected": true,
+  "private_network": true
+}

@@ -1,0 +1,15 @@
+[workspace]
+resolver = "3"
+
+[package]
+name = "franzfer-journal-flow"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+franzfer-core = { path = "../../crates/franzfer-core" }
+franzfer-state = { path = "../../crates/franzfer-state" }
+redb = "=5.0.1"
+fjall = { version = "=3.1.13", default-features = false }
+tempfile = "3"

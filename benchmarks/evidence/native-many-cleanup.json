@@ -1,0 +1,37 @@
+[
+  {
+    "run": "bencha72a65f614ea8109",
+    "temporary_versions": 1001,
+    "payload_bytes": 1048576019,
+    "previously_removed": 500,
+    "remaining": 0
+  },
+  {
+    "run": "benchdcd5986cfb7aff66",
+    "temporary_versions": 1001,
+    "payload_bytes": 1048576019,
+    "previously_removed": 0,
+    "remaining": 0
+  },
+  {
+    "run": "bench72fd8e46040f0393",
+    "temporary_versions": 1001,
+    "payload_bytes": 1048576019,
+    "previously_removed": 0,
+    "remaining": 0
+  },
+  {
+    "run": "bench74ea27736746a48e",
+    "temporary_versions": 1001,
+    "payload_bytes": 1048576019,
+    "previously_removed": 0,
+    "remaining": 0
+  },
+  {
+    "run": "bench1da05bffae18bcda",
+    "temporary_versions": 1001,
+    "payload_bytes": 1048576019,
+    "previously_removed": 0,
+    "remaining": 0
+  }
+]

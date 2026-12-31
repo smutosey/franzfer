@@ -1,0 +1,62 @@
+# Each instance owns its exchange, storage and optional monitor.
+[defaults]
+# New Kafka-only SQLite FULL routes can run without a return channel.
+# Keep true on routes initialized with receipts (the compatibility default).
+receipts = false
+cluster = "lab"
+bootstrap = "kafka:9094"
+ca = "/srv/franzfer/certs/ca.pem"
+sender = "gateway"
+recipients = [{id = "archive", kafka = true, s3 = false}]
+
+[defaults.producer]
+"linger.ms" = "0"
+
+[defaults.consumer]
+"fetch.wait.max.ms" = "100"
+
+[defaults.observability]
+log_format = "json"
+histograms = true
+
+[instances.send_packages]
+route = "packages"
+storage_id = "packages_out"
+certificate = "/srv/franzfer/certs/gateway.pem"
+private_key = "/srv/franzfer/certs/gateway.key"
+exchange = "/srv/franzfer/packages/outgoing"
+state = "/srv/franzfer/packages/sender"
+monitor = "127.0.0.1:9701"
+include_suffixes = [".enc"]
+# Keep zero-byte placeholders in the input directory for the next scan.
+skip_empty_files = true
+
+[instances.receive_packages]
+route = "packages"
+storage_id = "packages_in"
+recipient = "archive"
+certificate = "/srv/franzfer/certs/archive.pem"
+private_key = "/srv/franzfer/certs/archive.key"
+exchange = "/srv/franzfer/packages/incoming"
+state = "/srv/franzfer/packages/receiver"
+archive_dir = "/srv/franzfer/packages/archive"
+monitor = "127.0.0.1:9702"
+
+[instances.send_reports]
+route = "reports"
+storage_id = "reports_out"
+certificate = "/srv/franzfer/certs/gateway.pem"
+private_key = "/srv/franzfer/certs/gateway.key"
+exchange = "/srv/franzfer/reports/outgoing"
+state = "/srv/franzfer/reports/sender"
+monitor = "127.0.0.1:9703"
+
+[instances.receive_reports]
+route = "reports"
+storage_id = "reports_in"
+recipient = "archive"
+certificate = "/srv/franzfer/certs/archive.pem"
+private_key = "/srv/franzfer/certs/archive.key"
+exchange = "/srv/franzfer/reports/incoming"
+state = "/srv/franzfer/reports/receiver"
+monitor = "127.0.0.1:9704"

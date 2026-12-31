@@ -1,0 +1,3 @@
+{"id": 0, "name": "synthetic-000000.enc", "size": 1073741824, "sha256": "6335dc7596fd80d4eac2809a8b3d3a8d97879232c8f111017e771111a583f24f", "seed": 41, "recipients": ["archive"]}
+{"id": 1, "name": "synthetic-000001.enc", "size": 1073741824, "sha256": "6f76ed4af4d6bc6afdd8f202118096d37b4d7e6862e0277cfc515d04c7d606eb", "seed": 41, "recipients": ["archive"]}
+{"id": 2, "name": "synthetic-000002.enc", "size": 1073741824, "sha256": "0cacac62a6559bfb31626cf531a47fbc6a4979f551989d99269eb8fac58fa922", "seed": 41, "recipients": ["archive"]}

@@ -1,0 +1,69 @@
+{
+  "route": "restart6ef4a55f6c31aef8",
+  "transfer": "80afc98c56734644ad196964aa1d5f21",
+  "settings": {
+    "journal_backend": "offsets",
+    "allow_volatile_state": true,
+    "move_on_delivery": true,
+    "kafka_fetch_backoff_ms": 10
+  },
+  "positions": {
+    "after_init_kill": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "after_kill": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 2
+    },
+    "before_restart": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    },
+    "after_delivery": {
+      "data": 4,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    },
+    "after_refetch": {
+      "data": 4,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    }
+  },
+  "binary_sha256": "df98764bdbf50a932e8ec00e9be3ca5635d2d847eb0b762e18da5a6d3c290c94",
+  "init": {
+    "intent": true,
+    "marker": false,
+    "held": true,
+    "signal": "SIGKILL"
+  },
+  "init_resumed": true,
+  "signal": "SIGKILL",
+  "stage": {
+    "size": 524288,
+    "sha256": "c98514052ecdb251ec294da7393912a750c34da76b5347deea42982b2b0fe628"
+  },
+  "delivered": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  },
+  "refetched": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  }
+}

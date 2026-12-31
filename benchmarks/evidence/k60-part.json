@@ -1,0 +1,144 @@
+{
+  "route": "partf1b3d35b23a4f150",
+  "group": "franzfer.v1.partf1b3d35b23a4f150.archive",
+  "settings": {
+    "profile": "standard",
+    "receipts": false,
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "move_on_delivery": true,
+    "max_file_bytes": 1048576,
+    "spool_quota": 2097152,
+    "reserve_free_bytes": 67108864
+  },
+  "positions": {
+    "initial": {
+      "data": [
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0
+      ],
+      "watermarks": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "paused": {
+      "data": [
+        0,
+        0
+      ],
+      "replay": [
+        0,
+        0
+      ],
+      "watermarks": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "before_release": {
+      "data": [
+        0,
+        1
+      ],
+      "replay": [
+        0,
+        0
+      ],
+      "watermarks": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "recovered": {
+      "data": [
+        4,
+        1
+      ],
+      "replay": [
+        0,
+        0
+      ],
+      "watermarks": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "reopened": {
+      "data": [
+        4,
+        1
+      ],
+      "replay": [
+        0,
+        0
+      ],
+      "watermarks": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "transfers": [
+    "5a3ac09cf91a4cdea9409c960f834779",
+    "18e9d763c33c41bda002cedfde2f3bb9"
+  ],
+  "started": {
+    "binary_sha256": "b1366153ef1f97d51a460956925f5bb54413196ca59ab1cb727016e8cef3d291",
+    "pid": 17
+  },
+  "paused": {
+    "held_bytes": 1572864
+  },
+  "independent": {
+    "size": 18,
+    "sha256": "cd409c9b6be643f6f92bf3776b0cfd72716ddde28281e02646981352f59da9b0"
+  },
+  "recovered": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  },
+  "done": {
+    "delivered": [
+      "18e9d763c33c41bda002cedfde2f3bb9",
+      "5a3ac09cf91a4cdea9409c960f834779"
+    ],
+    "outputs_after_reopen": [],
+    "pauses": 1,
+    "resumes": 1
+  }
+}

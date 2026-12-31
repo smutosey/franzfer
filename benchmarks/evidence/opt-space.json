@@ -1,0 +1,23 @@
+{
+  "checked_utc": "2026-12-30T11:32:59.1877805Z",
+  "windows_free_bytes": 45376069632,
+  "docker_vhdx_bytes": 180026867712,
+  "docker_fs_used_bytes": 45221330944,
+  "trimmed_bytes": 167608320,
+  "diskpart_started": false,
+  "windows_error": "Operation canceled by the user",
+  "ram_keys_before_save": 0,
+  "ram_snapshot": "SAVE +OK",
+  "ram_keys_after_restart": 0,
+  "running": [
+    "franzfer-bench-valkey-56011137-aof",
+    "franzfer-bench-valkey-56011137-ram",
+    "franzfer-lab-legacya-kafka",
+    "franzfer-lab-smokeb-kafka",
+    "franzfer-lab-smokeb-s3",
+    "franzfer-lab-smokec-kafka",
+    "franzfer-lab-smokec-s3"
+  ],
+  "docker_context": "desktop-linux",
+  "docker_volumes": 237
+}

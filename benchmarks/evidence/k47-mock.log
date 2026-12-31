@@ -1,0 +1,10 @@
+    Finished `test` profile [unoptimized] target(s) in 1.72s
+     Running unittests src/main.rs (/build/debug/build/franzfer-agent/47ada6865e33081d/out/franzfer-47ada6865e33081d)
+
+running 1 test
+single injected OffsetCommit result Ok(())
+position after five injected OffsetFetch errors Offset(4)
+test kafka::coordinator::tests::not_coordinator_on_commit_and_fetch ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 101 filtered out; finished in 5.52s
+

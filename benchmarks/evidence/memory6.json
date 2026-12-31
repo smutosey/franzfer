@@ -1,0 +1,1609 @@
+{
+  "routes": [
+    "side8663615d404edaa",
+    "side8663615d404edab"
+  ],
+  "rounds": 6,
+  "started": 1798652651.433227,
+  "samples": [],
+  "logs": [
+    {
+      "events": 21115,
+      "other_lines": 0
+    },
+    {
+      "events": 55,
+      "other_lines": 0
+    }
+  ],
+  "image": "sha256:d1c50c4c5d647afe2154fc54086f16b0ea370d8063d5c4f2778ef1aab3c15da0",
+  "binary_sha256": "b12cb8c75e081e8af5424132aa4a7761e27273b2b3b747d76947605c2ee67920",
+  "study": [
+    {
+      "label": "start",
+      "files": 0,
+      "elapsed": 0.234,
+      "roles": {
+        "recv": {
+          "anon_kib": 4172,
+          "budget": -2000,
+          "cache": 183920,
+          "fds": 30,
+          "free": 1039696,
+          "maps": 0,
+          "pages": 39,
+          "pid": 10,
+          "sqlite": 348320,
+          "threads": 14,
+          "used": 2208432
+        },
+        "crypto": {
+          "anon_kib": 4100,
+          "budget": -2000,
+          "cache": 183944,
+          "fds": 29,
+          "free": 1062864,
+          "maps": 0,
+          "pages": 39,
+          "pid": 9,
+          "sqlite": 348352,
+          "threads": 14,
+          "used": 2205744
+        },
+        "reports": {
+          "anon_kib": 4172,
+          "budget": -2000,
+          "cache": 183944,
+          "fds": 29,
+          "free": 1042512,
+          "maps": 0,
+          "pages": 39,
+          "pid": 11,
+          "sqlite": 348352,
+          "threads": 14,
+          "used": 2205616
+        },
+        "send": {
+          "anon_kib": 3976,
+          "budget": -2000,
+          "cache": 183936,
+          "fds": 29,
+          "free": 1054304,
+          "maps": 0,
+          "pages": 39,
+          "pid": 12,
+          "sqlite": 348328,
+          "threads": 14,
+          "used": 2202016
+        },
+        "submit": {
+          "anon_kib": 3976,
+          "budget": -2000,
+          "cache": 183944,
+          "fds": 29,
+          "free": 1069632,
+          "maps": 0,
+          "pages": 39,
+          "pid": 13,
+          "sqlite": 348336,
+          "threads": 14,
+          "used": 2170304
+        }
+      },
+      "cgroup": {
+        "anon": 22446080,
+        "file": 761856,
+        "slab": 1443248
+      }
+    },
+    {
+      "label": "warm",
+      "files": 10,
+      "elapsed": 3.266,
+      "roles": {
+        "recv": {
+          "anon_kib": 4712,
+          "budget": -2000,
+          "cache": 183920,
+          "fds": 30,
+          "free": 1645968,
+          "maps": 0,
+          "pages": 39,
+          "pid": 10,
+          "sqlite": 348344,
+          "threads": 14,
+          "used": 2318960
+        },
+        "crypto": {
+          "anon_kib": 4592,
+          "budget": -2000,
+          "cache": 183944,
+          "fds": 29,
+          "free": 1498336,
+          "maps": 0,
+          "pages": 39,
+          "pid": 9,
+          "sqlite": 348376,
+          "threads": 14,
+          "used": 2294560
+        },
+        "reports": {
+          "anon_kib": 4592,
+          "budget": -2000,
+          "cache": 183944,
+          "fds": 29,
+          "free": 1356640,
+          "maps": 0,
+          "pages": 39,
+          "pid": 11,
+          "sqlite": 348376,
+          "threads": 14,
+          "used": 2292896
+        },
+        "send": {
+          "anon_kib": 4344,
+          "budget": -2000,
+          "cache": 183936,
+          "fds": 29,
+          "free": 1731648,
+          "maps": 0,
+          "pages": 39,
+          "pid": 12,
+          "sqlite": 348376,
+          "threads": 14,
+          "used": 2307008
+        },
+        "submit": {
+          "anon_kib": 4308,
+          "budget": -2000,
+          "cache": 183944,
+          "fds": 29,
+          "free": 1629936,
+          "maps": 0,
+          "pages": 39,
+          "pid": 13,
+          "sqlite": 348384,
+          "threads": 14,
+          "used": 2248976
+        }
+      },
+      "cgroup": {
+        "anon": 24657920,
+        "file": 7196672,
+        "slab": 1714704
+      }
+    },
+    {
+      "label": "batch-1",
+      "files": 1010,
+      "elapsed": 49.437,
+      "roles": {
+        "recv": {
+          "anon_kib": 6676,
+          "budget": -2000,
+          "cache": 579952,
+          "fds": 30,
+          "free": 2963376,
+          "maps": 0,
+          "pages": 130,
+          "pid": 10,
+          "sqlite": 745832,
+          "threads": 15,
+          "used": 2959440
+        },
+        "crypto": {
+          "anon_kib": 6720,
+          "budget": -2000,
+          "cache": 527752,
+          "fds": 29,
+          "free": 4099376,
+          "maps": 0,
+          "pages": 118,
+          "pid": 9,
+          "sqlite": 693448,
+          "threads": 15,
+          "used": 2867920
+        },
+        "reports": {
+          "anon_kib": 7020,
+          "budget": -2000,
+          "cache": 532104,
+          "fds": 29,
+          "free": 4363872,
+          "maps": 0,
+          "pages": 119,
+          "pid": 11,
+          "sqlite": 697816,
+          "threads": 15,
+          "used": 2881952
+        },
+        "send": {
+          "anon_kib": 6192,
+          "budget": -2000,
+          "cache": 915072,
+          "fds": 29,
+          "free": 3905776,
+          "maps": 0,
+          "pages": 207,
+          "pid": 12,
+          "sqlite": 1082200,
+          "threads": 15,
+          "used": 3307280
+        },
+        "submit": {
+          "anon_kib": 5836,
+          "budget": -2000,
+          "cache": 653960,
+          "fds": 29,
+          "free": 3855984,
+          "maps": 0,
+          "pages": 147,
+          "pid": 13,
+          "sqlite": 820128,
+          "threads": 15,
+          "used": 2967952
+        }
+      },
+      "cgroup": {
+        "anon": 38912000,
+        "file": 35299328,
+        "slab": 4427824
+      }
+    },
+    {
+      "label": "batch-2",
+      "files": 2010,
+      "elapsed": 85.094,
+      "roles": {
+        "recv": {
+          "anon_kib": 7152,
+          "budget": -2000,
+          "cache": 958576,
+          "fds": 30,
+          "free": 2968784,
+          "maps": 0,
+          "pages": 217,
+          "pid": 10,
+          "sqlite": 1125848,
+          "threads": 15,
+          "used": 3408688
+        },
+        "crypto": {
+          "anon_kib": 7372,
+          "budget": -2000,
+          "cache": 871560,
+          "fds": 29,
+          "free": 4279600,
+          "maps": 0,
+          "pages": 197,
+          "pid": 9,
+          "sqlite": 1038520,
+          "threads": 15,
+          "used": 3289808
+        },
+        "reports": {
+          "anon_kib": 7540,
+          "budget": -2000,
+          "cache": 862856,
+          "fds": 29,
+          "free": 4369312,
+          "maps": 0,
+          "pages": 195,
+          "pid": 11,
+          "sqlite": 1029784,
+          "threads": 15,
+          "used": 3273824
+        },
+        "send": {
+          "anon_kib": 7104,
+          "budget": -2000,
+          "cache": 1646208,
+          "fds": 29,
+          "free": 4020288,
+          "maps": 0,
+          "pages": 375,
+          "pid": 12,
+          "sqlite": 1818072,
+          "threads": 15,
+          "used": 4097984
+        },
+        "submit": {
+          "anon_kib": 6424,
+          "budget": -2000,
+          "cache": 1106568,
+          "fds": 29,
+          "free": 3912640,
+          "maps": 0,
+          "pages": 251,
+          "pid": 13,
+          "sqlite": 1274400,
+          "threads": 15,
+          "used": 3480640
+        }
+      },
+      "cgroup": {
+        "anon": 41807872,
+        "file": 43982848,
+        "slab": 6149648
+      }
+    },
+    {
+      "label": "batch-3",
+      "files": 3010,
+      "elapsed": 124.203,
+      "roles": {
+        "recv": {
+          "anon_kib": 7624,
+          "budget": -2000,
+          "cache": 1345904,
+          "fds": 30,
+          "free": 2982832,
+          "maps": 0,
+          "pages": 306,
+          "pid": 10,
+          "sqlite": 1516648,
+          "threads": 15,
+          "used": 3828816
+        },
+        "crypto": {
+          "anon_kib": 7824,
+          "budget": -2000,
+          "cache": 1197960,
+          "fds": 29,
+          "free": 4309440,
+          "maps": 0,
+          "pages": 272,
+          "pid": 9,
+          "sqlite": 1368168,
+          "threads": 15,
+          "used": 3661376
+        },
+        "reports": {
+          "anon_kib": 8008,
+          "budget": -2000,
+          "cache": 1202312,
+          "fds": 29,
+          "free": 4396544,
+          "maps": 0,
+          "pages": 273,
+          "pid": 11,
+          "sqlite": 1372536,
+          "threads": 15,
+          "used": 3656192
+        },
+        "send": {
+          "anon_kib": 7636,
+          "budget": -2000,
+          "cache": 2111872,
+          "fds": 29,
+          "free": 4036496,
+          "maps": 0,
+          "pages": 536,
+          "pid": 12,
+          "sqlite": 2285448,
+          "threads": 15,
+          "used": 4606064
+        },
+        "submit": {
+          "anon_kib": 6980,
+          "budget": -2000,
+          "cache": 1567880,
+          "fds": 29,
+          "free": 3955904,
+          "maps": 0,
+          "pages": 357,
+          "pid": 13,
+          "sqlite": 1739456,
+          "threads": 15,
+          "used": 3982144
+        }
+      },
+      "cgroup": {
+        "anon": 40554496,
+        "file": 52457472,
+        "slab": 7629832
+      }
+    },
+    {
+      "label": "batch-4",
+      "files": 4010,
+      "elapsed": 161.891,
+      "roles": {
+        "recv": {
+          "anon_kib": 8124,
+          "budget": -2000,
+          "cache": 1733232,
+          "fds": 30,
+          "free": 3066480,
+          "maps": 0,
+          "pages": 395,
+          "pid": 10,
+          "sqlite": 1905400,
+          "threads": 15,
+          "used": 4240784
+        },
+        "crypto": {
+          "anon_kib": 8244,
+          "budget": -2000,
+          "cache": 1520008,
+          "fds": 29,
+          "free": 4334864,
+          "maps": 0,
+          "pages": 346,
+          "pid": 9,
+          "sqlite": 1691400,
+          "threads": 15,
+          "used": 4008688
+        },
+        "reports": {
+          "anon_kib": 8468,
+          "budget": -2000,
+          "cache": 1550472,
+          "fds": 29,
+          "free": 4428848,
+          "maps": 0,
+          "pages": 353,
+          "pid": 11,
+          "sqlite": 1721976,
+          "threads": 15,
+          "used": 4041680
+        },
+        "send": {
+          "anon_kib": 7660,
+          "budget": -2000,
+          "cache": 2111872,
+          "fds": 29,
+          "free": 4028272,
+          "maps": 0,
+          "pages": 703,
+          "pid": 12,
+          "sqlite": 2285448,
+          "threads": 15,
+          "used": 4630672
+        },
+        "submit": {
+          "anon_kib": 7496,
+          "budget": -2000,
+          "cache": 2029192,
+          "fds": 29,
+          "free": 3990496,
+          "maps": 0,
+          "pages": 463,
+          "pid": 13,
+          "sqlite": 2202464,
+          "threads": 15,
+          "used": 4471840
+        }
+      },
+      "cgroup": {
+        "anon": 42516480,
+        "file": 61243392,
+        "slab": 8997544
+      }
+    },
+    {
+      "label": "batch-5",
+      "files": 5010,
+      "elapsed": 205.594,
+      "roles": {
+        "recv": {
+          "anon_kib": 8504,
+          "budget": -2000,
+          "cache": 2111856,
+          "fds": 30,
+          "free": 3040768,
+          "maps": 0,
+          "pages": 483,
+          "pid": 10,
+          "sqlite": 2285416,
+          "threads": 15,
+          "used": 4639232
+        },
+        "crypto": {
+          "anon_kib": 8668,
+          "budget": -2000,
+          "cache": 1868168,
+          "fds": 29,
+          "free": 4356544,
+          "maps": 0,
+          "pages": 426,
+          "pid": 9,
+          "sqlite": 2040840,
+          "threads": 15,
+          "used": 4384320
+        },
+        "reports": {
+          "anon_kib": 8876,
+          "budget": -2000,
+          "cache": 1876872,
+          "fds": 29,
+          "free": 4446192,
+          "maps": 0,
+          "pages": 428,
+          "pid": 11,
+          "sqlite": 2049576,
+          "threads": 15,
+          "used": 4397072
+        },
+        "send": {
+          "anon_kib": 7688,
+          "budget": -2000,
+          "cache": 2111872,
+          "fds": 29,
+          "free": 4016272,
+          "maps": 0,
+          "pages": 869,
+          "pid": 12,
+          "sqlite": 2285448,
+          "threads": 15,
+          "used": 4659056
+        },
+        "submit": {
+          "anon_kib": 7616,
+          "budget": -2000,
+          "cache": 2111880,
+          "fds": 29,
+          "free": 3996208,
+          "maps": 0,
+          "pages": 567,
+          "pid": 13,
+          "sqlite": 2285456,
+          "threads": 15,
+          "used": 4572624
+        }
+      },
+      "cgroup": {
+        "anon": 43909120,
+        "file": 70242304,
+        "slab": 10542152
+      }
+    },
+    {
+      "label": "batch-6",
+      "files": 6010,
+      "elapsed": 259.953,
+      "roles": {
+        "recv": {
+          "anon_kib": 8568,
+          "budget": -2000,
+          "cache": 2111856,
+          "fds": 30,
+          "free": 3086096,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 2285416,
+          "threads": 15,
+          "used": 4651248
+        },
+        "crypto": {
+          "anon_kib": 9004,
+          "budget": -2000,
+          "cache": 2111880,
+          "fds": 29,
+          "free": 4363184,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 2285448,
+          "threads": 15,
+          "used": 4664400
+        },
+        "reports": {
+          "anon_kib": 9196,
+          "budget": -2000,
+          "cache": 2111880,
+          "fds": 29,
+          "free": 4473488,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 2285448,
+          "threads": 15,
+          "used": 4648304
+        },
+        "send": {
+          "anon_kib": 7720,
+          "budget": -2000,
+          "cache": 2111872,
+          "fds": 29,
+          "free": 4023984,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 2285448,
+          "threads": 15,
+          "used": 4675920
+        },
+        "submit": {
+          "anon_kib": 7628,
+          "budget": -2000,
+          "cache": 2111880,
+          "fds": 29,
+          "free": 3990816,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 2285456,
+          "threads": 15,
+          "used": 4590304
+        }
+      },
+      "cgroup": {
+        "anon": 44691456,
+        "file": 78704640,
+        "slab": 11867088
+      }
+    },
+    {
+      "label": "idle",
+      "files": 6010,
+      "elapsed": 275.125,
+      "roles": {
+        "recv": {
+          "anon_kib": 8568,
+          "budget": -2000,
+          "cache": 2111856,
+          "fds": 30,
+          "free": 3086048,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 2285416,
+          "threads": 15,
+          "used": 4651296
+        },
+        "crypto": {
+          "anon_kib": 9004,
+          "budget": -2000,
+          "cache": 2111880,
+          "fds": 29,
+          "free": 4362032,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 2285448,
+          "threads": 15,
+          "used": 4665552
+        },
+        "reports": {
+          "anon_kib": 9196,
+          "budget": -2000,
+          "cache": 2111880,
+          "fds": 29,
+          "free": 4472896,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 2285448,
+          "threads": 15,
+          "used": 4648896
+        },
+        "send": {
+          "anon_kib": 7720,
+          "budget": -2000,
+          "cache": 2111872,
+          "fds": 29,
+          "free": 4023648,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 2285448,
+          "threads": 15,
+          "used": 4676256
+        },
+        "submit": {
+          "anon_kib": 7628,
+          "budget": -2000,
+          "cache": 2111880,
+          "fds": 29,
+          "free": 3990352,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 2285456,
+          "threads": 15,
+          "used": 4590768
+        }
+      },
+      "cgroup": {
+        "anon": 44687360,
+        "file": 78704640,
+        "slab": 11697424
+      }
+    },
+    {
+      "label": "release-pages",
+      "files": 6010,
+      "elapsed": 275.297,
+      "roles": {
+        "recv": {
+          "anon_kib": 8568,
+          "budget": -2000,
+          "cache": 14192,
+          "fds": 30,
+          "free": 5111504,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 267400,
+          "threads": 15,
+          "used": 2625840
+        },
+        "crypto": {
+          "anon_kib": 9004,
+          "budget": -2000,
+          "cache": 14216,
+          "fds": 29,
+          "free": 6386720,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2640864
+        },
+        "reports": {
+          "anon_kib": 9196,
+          "budget": -2000,
+          "cache": 14216,
+          "fds": 29,
+          "free": 6498592,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2623200
+        },
+        "send": {
+          "anon_kib": 7720,
+          "budget": -2000,
+          "cache": 14208,
+          "fds": 29,
+          "free": 6048400,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2651504
+        },
+        "submit": {
+          "anon_kib": 7628,
+          "budget": -2000,
+          "cache": 14216,
+          "fds": 29,
+          "free": 6015840,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 267440,
+          "threads": 15,
+          "used": 2565280
+        }
+      },
+      "cgroup": {
+        "anon": 44691456,
+        "file": 78704640,
+        "slab": 11707248
+      }
+    },
+    {
+      "label": "return-free",
+      "files": 6010,
+      "elapsed": 275.469,
+      "roles": {
+        "recv": {
+          "anon_kib": 5304,
+          "budget": -2000,
+          "cache": 18544,
+          "fds": 30,
+          "free": 5000960,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 267400,
+          "threads": 15,
+          "used": 2625792
+        },
+        "crypto": {
+          "anon_kib": 6860,
+          "budget": -2000,
+          "cache": 18568,
+          "fds": 29,
+          "free": 6112288,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2640864
+        },
+        "reports": {
+          "anon_kib": 6676,
+          "budget": -2000,
+          "cache": 18568,
+          "fds": 29,
+          "free": 6211728,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2623344
+        },
+        "send": {
+          "anon_kib": 5308,
+          "budget": -2000,
+          "cache": 18560,
+          "fds": 29,
+          "free": 5941904,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2651504
+        },
+        "submit": {
+          "anon_kib": 5100,
+          "budget": -2000,
+          "cache": 18568,
+          "fds": 29,
+          "free": 5909104,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 267440,
+          "threads": 15,
+          "used": 2565520
+        }
+      },
+      "cgroup": {
+        "anon": 31551488,
+        "file": 78704640,
+        "slab": 11713720
+      }
+    },
+    {
+      "label": "reopen-1",
+      "files": 6010,
+      "elapsed": 277.156,
+      "roles": {
+        "recv": {
+          "anon_kib": 5728,
+          "budget": -2000,
+          "cache": 44656,
+          "fds": 30,
+          "free": 3932816,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 267400,
+          "threads": 15,
+          "used": 2600304
+        },
+        "crypto": {
+          "anon_kib": 6828,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6142960,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2610192
+        },
+        "reports": {
+          "anon_kib": 6692,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6354976,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2590688
+        },
+        "send": {
+          "anon_kib": 6088,
+          "budget": -2000,
+          "cache": 788864,
+          "fds": 29,
+          "free": 4134576,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 957576,
+          "threads": 15,
+          "used": 3311952
+        },
+        "submit": {
+          "anon_kib": 6000,
+          "budget": -2000,
+          "cache": 823688,
+          "fds": 29,
+          "free": 5211616,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 992528,
+          "threads": 15,
+          "used": 3263008
+        }
+      },
+      "cgroup": {
+        "anon": 33648640,
+        "file": 78704640,
+        "slab": 11636144
+      }
+    },
+    {
+      "label": "reopen-2",
+      "files": 6010,
+      "elapsed": 278.797,
+      "roles": {
+        "recv": {
+          "anon_kib": 5840,
+          "budget": -2000,
+          "cache": 44656,
+          "fds": 30,
+          "free": 3931776,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 267400,
+          "threads": 15,
+          "used": 2601344
+        },
+        "crypto": {
+          "anon_kib": 6912,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6134240,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2618912
+        },
+        "reports": {
+          "anon_kib": 6784,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6346256,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2599408
+        },
+        "send": {
+          "anon_kib": 6220,
+          "budget": -2000,
+          "cache": 788864,
+          "fds": 29,
+          "free": 4217120,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 957576,
+          "threads": 15,
+          "used": 3319520
+        },
+        "submit": {
+          "anon_kib": 6028,
+          "budget": -2000,
+          "cache": 823688,
+          "fds": 29,
+          "free": 4145792,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 992528,
+          "threads": 15,
+          "used": 3263872
+        }
+      },
+      "cgroup": {
+        "anon": 34111488,
+        "file": 78704640,
+        "slab": 11594536
+      }
+    },
+    {
+      "label": "reopen-3",
+      "files": 6010,
+      "elapsed": 280.391,
+      "roles": {
+        "recv": {
+          "anon_kib": 5968,
+          "budget": -2000,
+          "cache": 44656,
+          "fds": 30,
+          "free": 3981696,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 267400,
+          "threads": 15,
+          "used": 2608768
+        },
+        "crypto": {
+          "anon_kib": 6988,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6238032,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2617520
+        },
+        "reports": {
+          "anon_kib": 6812,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6336544,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2609120
+        },
+        "send": {
+          "anon_kib": 6276,
+          "budget": -2000,
+          "cache": 788864,
+          "fds": 29,
+          "free": 4280992,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 957576,
+          "threads": 15,
+          "used": 3325280
+        },
+        "submit": {
+          "anon_kib": 6032,
+          "budget": -2000,
+          "cache": 823688,
+          "fds": 29,
+          "free": 4139200,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 992528,
+          "threads": 15,
+          "used": 3270464
+        }
+      },
+      "cgroup": {
+        "anon": 34406400,
+        "file": 78704640,
+        "slab": 11611872
+      }
+    },
+    {
+      "label": "reopen-4",
+      "files": 6010,
+      "elapsed": 282.187,
+      "roles": {
+        "recv": {
+          "anon_kib": 5984,
+          "budget": -2000,
+          "cache": 44656,
+          "fds": 30,
+          "free": 3976576,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 267400,
+          "threads": 15,
+          "used": 2613888
+        },
+        "crypto": {
+          "anon_kib": 7024,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6239360,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2616192
+        },
+        "reports": {
+          "anon_kib": 6812,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6334704,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2610960
+        },
+        "send": {
+          "anon_kib": 6280,
+          "budget": -2000,
+          "cache": 788864,
+          "fds": 29,
+          "free": 4281040,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 957576,
+          "threads": 15,
+          "used": 3329328
+        },
+        "submit": {
+          "anon_kib": 6056,
+          "budget": -2000,
+          "cache": 823688,
+          "fds": 29,
+          "free": 4138496,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 992528,
+          "threads": 15,
+          "used": 3271168
+        }
+      },
+      "cgroup": {
+        "anon": 34492416,
+        "file": 78704640,
+        "slab": 11565040
+      }
+    },
+    {
+      "label": "reopen-5",
+      "files": 6010,
+      "elapsed": 283.969,
+      "roles": {
+        "recv": {
+          "anon_kib": 5984,
+          "budget": -2000,
+          "cache": 44656,
+          "fds": 30,
+          "free": 3972688,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 267400,
+          "threads": 15,
+          "used": 2617776
+        },
+        "crypto": {
+          "anon_kib": 7024,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6226288,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2629264
+        },
+        "reports": {
+          "anon_kib": 6824,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6333824,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2615936
+        },
+        "send": {
+          "anon_kib": 6280,
+          "budget": -2000,
+          "cache": 788864,
+          "fds": 29,
+          "free": 4273344,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 957576,
+          "threads": 15,
+          "used": 3337024
+        },
+        "submit": {
+          "anon_kib": 6112,
+          "budget": -2000,
+          "cache": 823688,
+          "fds": 29,
+          "free": 4216640,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 992528,
+          "threads": 15,
+          "used": 3274944
+        }
+      },
+      "cgroup": {
+        "anon": 34562048,
+        "file": 78704640,
+        "slab": 11560992
+      }
+    },
+    {
+      "label": "reopen-6",
+      "files": 6010,
+      "elapsed": 285.641,
+      "roles": {
+        "recv": {
+          "anon_kib": 5984,
+          "budget": -2000,
+          "cache": 44656,
+          "fds": 30,
+          "free": 3969104,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 267400,
+          "threads": 15,
+          "used": 2621360
+        },
+        "crypto": {
+          "anon_kib": 7028,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6228768,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2626784
+        },
+        "reports": {
+          "anon_kib": 6824,
+          "budget": -2000,
+          "cache": 44680,
+          "fds": 29,
+          "free": 6334880,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2614880
+        },
+        "send": {
+          "anon_kib": 6280,
+          "budget": -2000,
+          "cache": 788864,
+          "fds": 29,
+          "free": 4269040,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 957576,
+          "threads": 15,
+          "used": 3341328
+        },
+        "submit": {
+          "anon_kib": 6140,
+          "budget": -2000,
+          "cache": 823688,
+          "fds": 29,
+          "free": 4211456,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 992528,
+          "threads": 15,
+          "used": 3280128
+        }
+      },
+      "cgroup": {
+        "anon": 34594816,
+        "file": 78708736,
+        "slab": 11553608
+      }
+    },
+    {
+      "label": "after-cycles",
+      "files": 6010,
+      "elapsed": 285.812,
+      "roles": {
+        "recv": {
+          "anon_kib": 6064,
+          "budget": -2000,
+          "cache": 14192,
+          "fds": 30,
+          "free": 3968560,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 267400,
+          "threads": 15,
+          "used": 2621904
+        },
+        "crypto": {
+          "anon_kib": 7028,
+          "budget": -2000,
+          "cache": 14216,
+          "fds": 29,
+          "free": 6227744,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2627808
+        },
+        "reports": {
+          "anon_kib": 6824,
+          "budget": -2000,
+          "cache": 14216,
+          "fds": 29,
+          "free": 6334272,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2615488
+        },
+        "send": {
+          "anon_kib": 6280,
+          "budget": -2000,
+          "cache": 14208,
+          "fds": 29,
+          "free": 4960672,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2649696
+        },
+        "submit": {
+          "anon_kib": 6140,
+          "budget": -2000,
+          "cache": 14216,
+          "fds": 29,
+          "free": 4938512,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 267440,
+          "threads": 15,
+          "used": 2553072
+        }
+      },
+      "cgroup": {
+        "anon": 34676736,
+        "file": 78708736,
+        "slab": 11531680
+      }
+    },
+    {
+      "label": "after-trim",
+      "files": 6010,
+      "elapsed": 285.984,
+      "roles": {
+        "recv": {
+          "anon_kib": 5376,
+          "budget": -2000,
+          "cache": 18544,
+          "fds": 30,
+          "free": 3968064,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 267400,
+          "threads": 15,
+          "used": 2622400
+        },
+        "crypto": {
+          "anon_kib": 6468,
+          "budget": -2000,
+          "cache": 18568,
+          "fds": 29,
+          "free": 6227440,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2628112
+        },
+        "reports": {
+          "anon_kib": 6348,
+          "budget": -2000,
+          "cache": 18568,
+          "fds": 29,
+          "free": 6333728,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2616032
+        },
+        "send": {
+          "anon_kib": 5820,
+          "budget": -2000,
+          "cache": 18560,
+          "fds": 29,
+          "free": 4960128,
+          "maps": 0,
+          "pages": 1029,
+          "pid": 12,
+          "sqlite": 267432,
+          "threads": 15,
+          "used": 2650240
+        },
+        "submit": {
+          "anon_kib": 5596,
+          "budget": -2000,
+          "cache": 18568,
+          "fds": 29,
+          "free": 4938112,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 267440,
+          "threads": 15,
+          "used": 2553472
+        }
+      },
+      "cgroup": {
+        "anon": 31911936,
+        "file": 78708736,
+        "slab": 11535776
+      }
+    },
+    {
+      "label": "verified",
+      "files": 6020,
+      "elapsed": 289.766,
+      "roles": {
+        "recv": {
+          "anon_kib": 5660,
+          "budget": -2000,
+          "cache": 205680,
+          "fds": 30,
+          "free": 3855760,
+          "maps": 0,
+          "pages": 571,
+          "pid": 10,
+          "sqlite": 372232,
+          "threads": 15,
+          "used": 2746992
+        },
+        "crypto": {
+          "anon_kib": 6800,
+          "budget": -2000,
+          "cache": 183944,
+          "fds": 29,
+          "free": 6124208,
+          "maps": 0,
+          "pages": 500,
+          "pid": 9,
+          "sqlite": 350424,
+          "threads": 15,
+          "used": 2731344
+        },
+        "reports": {
+          "anon_kib": 6604,
+          "budget": -2000,
+          "cache": 179592,
+          "fds": 29,
+          "free": 6244784,
+          "maps": 0,
+          "pages": 508,
+          "pid": 11,
+          "sqlite": 346056,
+          "threads": 15,
+          "used": 2713168
+        },
+        "send": {
+          "anon_kib": 6192,
+          "budget": -2000,
+          "cache": 362368,
+          "fds": 29,
+          "free": 4676240,
+          "maps": 0,
+          "pages": 1031,
+          "pid": 12,
+          "sqlite": 529512,
+          "threads": 15,
+          "used": 2934128
+        },
+        "submit": {
+          "anon_kib": 5972,
+          "budget": -2000,
+          "cache": 270984,
+          "fds": 29,
+          "free": 4746304,
+          "maps": 0,
+          "pages": 678,
+          "pid": 13,
+          "sqlite": 437792,
+          "threads": 15,
+          "used": 2745280
+        }
+      },
+      "cgroup": {
+        "anon": 33542144,
+        "file": 78884864,
+        "slab": 11548768
+      }
+    }
+  ],
+  "edges": [
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.side8663615d404edaa->lab/side8663615d404edaa/consumer/archive/recv\",source=\"lab/franzfer.v1.data.side8663615d404edaa\",target=\"lab/side8663615d404edaa/consumer/archive/recv\",route=\"side8663615d404edaa\",cluster=\"lab\",role=\"consumer\",node=\"recv\",sender=\"gateway\",recipient=\"archive\",topic=\"franzfer.v1.data.side8663615d404edaa\",group=\"franzfer.v1.side8663615d404edaa.archive\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/side8663615d404edaa/producer/gateway/send->lab/franzfer.v1.data.side8663615d404edaa\",source=\"lab/side8663615d404edaa/producer/gateway/send\",target=\"lab/franzfer.v1.data.side8663615d404edaa\",route=\"side8663615d404edaa\",cluster=\"lab\",role=\"producer\",node=\"send\",sender=\"gateway\",recipient=\"\",topic=\"franzfer.v1.data.side8663615d404edaa\",group=\"franzfer.v1.receipts.side8663615d404edaa.gateway\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.side8663615d404edaa->lab/side8663615d404edaa/consumer/crypto/crypto\",source=\"lab/franzfer.v1.data.side8663615d404edaa\",target=\"lab/side8663615d404edaa/consumer/crypto/crypto\",route=\"side8663615d404edaa\",cluster=\"lab\",role=\"consumer\",node=\"crypto\",sender=\"gateway\",recipient=\"crypto\",topic=\"franzfer.v1.data.side8663615d404edaa\",group=\"franzfer.v1.side8663615d404edaa.crypto\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.side8663615d404edab->lab/side8663615d404edab/consumer/archive/reports\",source=\"lab/franzfer.v1.data.side8663615d404edab\",target=\"lab/side8663615d404edab/consumer/archive/reports\",route=\"side8663615d404edab\",cluster=\"lab\",role=\"consumer\",node=\"reports\",sender=\"gateway\",recipient=\"archive\",topic=\"franzfer.v1.data.side8663615d404edab\",group=\"franzfer.v1.side8663615d404edab.archive\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/side8663615d404edab/producer/gateway/submit->lab/franzfer.v1.data.side8663615d404edab\",source=\"lab/side8663615d404edab/producer/gateway/submit\",target=\"lab/franzfer.v1.data.side8663615d404edab\",route=\"side8663615d404edab\",cluster=\"lab\",role=\"producer\",node=\"submit\",sender=\"gateway\",recipient=\"\",topic=\"franzfer.v1.data.side8663615d404edab\",group=\"franzfer.v1.receipts.side8663615d404edab.gateway\",backend=\"sqlite\",mode=\"kafka_only\"} 1"
+  ],
+  "idle": {
+    "processes": 6,
+    "rss_kib": 111824,
+    "anon_kib": 32612,
+    "threads": 78,
+    "fds": 160,
+    "cgroup_bytes": 133910528
+  },
+  "traces": {
+    "transfers": 6020,
+    "correlated": 6020,
+    "events": {
+      "franzfer.begin": 15,
+      "franzfer.first_chunk": 15,
+      "franzfer.published": 6020,
+      "franzfer.archive_copy": 3010,
+      "franzfer.delivered": 9030,
+      "franzfer.end": 15,
+      "franzfer.archived": 3010,
+      "franzfer.receipt": 21070,
+      "franzfer.inline": 9015
+    }
+  },
+  "dropped_before_restart": 0,
+  "dropped_on_http_503": 85,
+  "restart": {
+    "processes": 6,
+    "rss_kib": 112980,
+    "anon_kib": 33272,
+    "threads": 78,
+    "fds": 160,
+    "cgroup_bytes": 51163136
+  },
+  "archived": 3015,
+  "published": 6030,
+  "delivered": 9045,
+  "finished": 1798652969.9655495,
+  "clean_stops": 2,
+  "redeliveries_after_restart": 0
+}

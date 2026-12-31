@@ -1,0 +1,65 @@
+{
+  "route": "growth1e5145d8647fef0f",
+  "transfer": "9f3d85e26fbc4c4699fddd8ab02eec2e",
+  "settings": {
+    "profile": "standard",
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "receipts": false,
+    "move_on_delivery": true
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "before_growth": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    },
+    "before_restart": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4,
+      "partition_1": {
+        "committed": null,
+        "low": 0,
+        "high": 0
+      }
+    },
+    "after_refusal": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4,
+      "partition_1": {
+        "committed": null,
+        "low": 0,
+        "high": 0
+      }
+    }
+  },
+  "binary_sha256": "279eda1469e18aee540f30d0a2f864db02c5d7509e6a894b955d5f592262ea6a",
+  "topic_id": "AAAAAAMCRyr/////i/S9qw",
+  "partitions": {
+    "configured": 1,
+    "observed": 2
+  },
+  "partition_growth": {
+    "exit": 1,
+    "reason": "topic franzfer.v1.data.growth1e5145d8647fef0f: invalid partition count or ACL",
+    "journal": {
+      "generation": 1,
+      "safe": 0,
+      "ack": 0,
+      "inbox": [],
+      "outbox": []
+    },
+    "exchange": []
+  }
+}

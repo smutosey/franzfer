@@ -1,0 +1,151 @@
+{
+  "route": "ipcd89eb3314aa6307d",
+  "binary_sha256": "f26491a6fda4f57f4464dc14f92890d8cb81da51e8534e97e23ba546af78f723",
+  "doctor": {
+    "archive": "journal, Kafka topic metadata and input positions OK (no write probe)",
+    "crypto": "journal, Kafka topic metadata and input positions OK (no write probe)",
+    "gateway": "journal and Kafka publication metadata OK (receipts disabled, no write probe)"
+  },
+  "recipients": {
+    "archive": {
+      "file": {
+        "size": 1048576,
+        "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+      },
+      "journal": {
+        "generation": 3,
+        "safe": 4,
+        "ack": 4,
+        "inbox": [
+          "DELIVERED"
+        ],
+        "outbox": [
+          [
+            "READY",
+            2
+          ],
+          [
+            "DELIVERED",
+            2
+          ]
+        ]
+      },
+      "redeliveries": 0,
+      "positions": {
+        "franzfer.v1.data.ipcd89eb3314aa6307d": {
+          "committed": 4,
+          "low": 0,
+          "high": 4
+        },
+        "franzfer.v1.replay.ipcd89eb3314aa6307d.archive": {
+          "committed": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    },
+    "crypto": {
+      "file": {
+        "size": 1048576,
+        "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+      },
+      "journal": {
+        "generation": 3,
+        "safe": 4,
+        "ack": 4,
+        "inbox": [
+          "DELIVERED"
+        ],
+        "outbox": [
+          [
+            "READY",
+            2
+          ],
+          [
+            "DELIVERED",
+            2
+          ]
+        ]
+      },
+      "redeliveries": 0,
+      "positions": {
+        "franzfer.v1.data.ipcd89eb3314aa6307d": {
+          "committed": 4,
+          "low": 0,
+          "high": 4
+        },
+        "franzfer.v1.replay.ipcd89eb3314aa6307d.crypto": {
+          "committed": 0,
+          "low": 0,
+          "high": 0
+        }
+      }
+    }
+  },
+  "status": {
+    "gateway": {
+      "receipts": 0,
+      "outbox": 0,
+      "pending": 0,
+      "unfinished": 0,
+      "receipts_enabled": false,
+      "journal_backend": "sqlite"
+    },
+    "archive": {
+      "receipts": 0,
+      "outbox": 0,
+      "pending": 0,
+      "unfinished": 0,
+      "receipts_enabled": false,
+      "journal_backend": "sqlite"
+    },
+    "crypto": {
+      "receipts": 0,
+      "outbox": 0,
+      "pending": 0,
+      "unfinished": 0,
+      "receipts_enabled": false,
+      "journal_backend": "sqlite"
+    }
+  },
+  "transfer": "83d51ef2473d43b68a7553533a84e82d",
+  "sender_archive": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  },
+  "crash": {
+    "signal": "SIGKILL",
+    "taken_before_crash": {
+      "size": 1048576,
+      "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+    },
+    "second_taken": false,
+    "journal": {
+      "generation": 2,
+      "safe": 0,
+      "ack": 0,
+      "inbox": [
+        "DELIVERED"
+      ],
+      "outbox": [
+        [
+          "READY",
+          2
+        ],
+        [
+          "DELIVERED",
+          2
+        ]
+      ]
+    }
+  },
+  "sender_state": "PUBLISHED",
+  "changed_policy_exit": 1,
+  "topics": [
+    "franzfer.v1.data.ipcd89eb3314aa6307d",
+    "franzfer.v1.replay.ipcd89eb3314aa6307d.archive",
+    "franzfer.v1.replay.ipcd89eb3314aa6307d.crypto"
+  ],
+  "receipt_topics": 0,
+  "receipt_acls": 0
+}

@@ -1,0 +1,179 @@
+{
+  "route": "restartde0ea1583caf8b65",
+  "transfer": "3b68f2dfff9740a5a7000df329224bc8",
+  "settings": {
+    "profile": "standard",
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "kafka_fetch_backoff_ms": 10,
+    "receive_workers": 1,
+    "move_on_delivery": true
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "after_kill": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 17
+    },
+    "before_lost_receipt_ack": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 34
+    },
+    "before_restart": {
+      "data": 34,
+      "replay": 0,
+      "low": 0,
+      "high": 34
+    },
+    "after_delivery": {
+      "data": 34,
+      "replay": 0,
+      "low": 0,
+      "high": 34
+    },
+    "after_refetch": {
+      "data": 34,
+      "replay": 0,
+      "low": 0,
+      "high": 34
+    }
+  },
+  "binary_sha256": "57d578d9fd0711d5d8c311dcfbbf2b2288cd0d8dc131cb7693775831840c7c11",
+  "signal": "SIGKILL",
+  "stage": {
+    "size": 524288,
+    "sha256": "c98514052ecdb251ec294da7393912a750c34da76b5347deea42982b2b0fe628"
+  },
+  "before_ready": {
+    "generation": 2,
+    "safe": 0,
+    "ack": 0,
+    "inbox": [],
+    "outbox": []
+  },
+  "lost_receipt_ack": {
+    "signal": "SIGKILL",
+    "held": true,
+    "journal": {
+      "generation": 3,
+      "safe": 34,
+      "ack": 34,
+      "inbox": [
+        "DELIVERED"
+      ],
+      "outbox": [
+        [
+          "READY",
+          0
+        ],
+        [
+          "DELIVERED",
+          0
+        ]
+      ],
+      "events": [
+        {
+          "event_id": "948f8429edb04659a906ba3aac58b1ab",
+          "seq": 1,
+          "stage": "READY",
+          "publication": "d947793e1e044182bf373a87f5b72adb",
+          "observed_ms": 1798703724231
+        },
+        {
+          "event_id": "96a8bb00426d4d2c8c75a980c45cf56a",
+          "seq": 2,
+          "stage": "DELIVERED",
+          "publication": "d947793e1e044182bf373a87f5b72adb",
+          "observed_ms": 1798703724260
+        }
+      ]
+    },
+    "delivered": {
+      "size": 1048576,
+      "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+    }
+  },
+  "original": [
+    {
+      "offset": 0,
+      "event_id": "948f8429edb04659a906ba3aac58b1ab",
+      "seq": 1,
+      "stage": "READY",
+      "sha256": "45109198ecd11ab4550954d6503a11cad1e06c718ce9d93d44cb659914355ad2"
+    },
+    {
+      "offset": 1,
+      "event_id": "96a8bb00426d4d2c8c75a980c45cf56a",
+      "seq": 2,
+      "stage": "DELIVERED",
+      "sha256": "2ed1969bc64cec63d299ac7c95f2941e96ccc4483a61486749ae870b8a01e557"
+    }
+  ],
+  "delivered": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  },
+  "recovered": {
+    "generation": 4,
+    "safe": 34,
+    "ack": 34,
+    "inbox": [
+      "DELIVERED"
+    ],
+    "outbox": [
+      [
+        "READY",
+        1
+      ],
+      [
+        "DELIVERED",
+        1
+      ]
+    ],
+    "events": [
+      {
+        "event_id": "948f8429edb04659a906ba3aac58b1ab",
+        "seq": 1,
+        "stage": "READY",
+        "publication": "d947793e1e044182bf373a87f5b72adb",
+        "observed_ms": 1798703724231
+      },
+      {
+        "event_id": "96a8bb00426d4d2c8c75a980c45cf56a",
+        "seq": 2,
+        "stage": "DELIVERED",
+        "publication": "d947793e1e044182bf373a87f5b72adb",
+        "observed_ms": 1798703724260
+      }
+    ]
+  },
+  "replayed": [
+    {
+      "offset": 2,
+      "event_id": "948f8429edb04659a906ba3aac58b1ab",
+      "seq": 1,
+      "stage": "READY",
+      "sha256": "45109198ecd11ab4550954d6503a11cad1e06c718ce9d93d44cb659914355ad2"
+    },
+    {
+      "offset": 3,
+      "event_id": "96a8bb00426d4d2c8c75a980c45cf56a",
+      "seq": 2,
+      "stage": "DELIVERED",
+      "sha256": "2ed1969bc64cec63d299ac7c95f2941e96ccc4483a61486749ae870b8a01e557"
+    }
+  ],
+  "refetched": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  }
+}

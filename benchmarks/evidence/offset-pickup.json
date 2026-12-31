@@ -1,0 +1,68 @@
+{
+  "route": "restart409996194b8041f2",
+  "transfer": "2ec1fee380d942c5bc32b4b5f5c675e5",
+  "settings": {
+    "journal_backend": "offsets",
+    "allow_volatile_state": true
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "after_kill": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "before_restart": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "after_delivery": {
+      "data": 8,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    },
+    "after_refetch": {
+      "data": 8,
+      "replay": 0,
+      "low": 0,
+      "high": 8
+    }
+  },
+  "other_transfer": "378e32991df74501922528a2992a486c",
+  "binary_sha256": "fba589b56ab299b1678b3d1d734798cc8cbdd8c1542bc609d1bf082d27a89845",
+  "signal": "SIGKILL",
+  "taken_before_crash": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  },
+  "second_taken": true,
+  "first": {
+    "taken": true,
+    "reappeared": true,
+    "checked": {
+      "size": 1048576,
+      "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+    }
+  },
+  "second": {
+    "taken": true,
+    "reappeared": true,
+    "checked": {
+      "size": 1048576,
+      "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+    }
+  },
+  "refetched": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  }
+}

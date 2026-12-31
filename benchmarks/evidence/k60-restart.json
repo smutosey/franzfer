@@ -1,0 +1,121 @@
+{
+  "samples": {
+    "initial": {
+      "live": 200,
+      "ready": 200,
+      "metrics": 200,
+      "series": 593,
+      "observed_after_s": 0.354,
+      "franzfer_spool_headroom_bytes": "NaN",
+      "franzfer_disk_headroom_bytes": "66891776",
+      "franzfer_ready": "1"
+    },
+    "below_reserve": {
+      "live": 200,
+      "ready": 503,
+      "metrics": 200,
+      "series": 593,
+      "observed_after_s": 3.706,
+      "franzfer_spool_headroom_bytes": "NaN",
+      "franzfer_disk_headroom_bytes": "0",
+      "franzfer_ready": "0"
+    },
+    "disk_restored": {
+      "live": 200,
+      "ready": 200,
+      "metrics": 200,
+      "series": 593,
+      "observed_after_s": 5.114,
+      "franzfer_spool_headroom_bytes": "NaN",
+      "franzfer_disk_headroom_bytes": "66887680",
+      "franzfer_ready": "1"
+    },
+    "kafka_offline": {
+      "live": 200,
+      "ready": 503,
+      "metrics": 200,
+      "series": 593,
+      "observed_after_s": 0.002,
+      "franzfer_spool_headroom_bytes": "NaN",
+      "franzfer_disk_headroom_bytes": "66887680",
+      "franzfer_ready": "0"
+    },
+    "kafka_restored": {
+      "live": 200,
+      "ready": 200,
+      "metrics": 200,
+      "series": 593,
+      "observed_after_s": 2.471,
+      "franzfer_spool_headroom_bytes": "NaN",
+      "franzfer_disk_headroom_bytes": "66887680",
+      "franzfer_ready": "1"
+    },
+    "quota_exhausted": {
+      "live": 200,
+      "ready": 503,
+      "metrics": 200,
+      "series": 593,
+      "observed_after_s": 0.178,
+      "franzfer_spool_headroom_bytes": "0",
+      "franzfer_disk_headroom_bytes": "66887680",
+      "franzfer_ready": "0"
+    },
+    "quota_restored": {
+      "live": 200,
+      "ready": 200,
+      "metrics": 200,
+      "series": 593,
+      "observed_after_s": 0.001,
+      "franzfer_spool_headroom_bytes": "2097152",
+      "franzfer_disk_headroom_bytes": "66875392",
+      "franzfer_ready": "1"
+    }
+  },
+  "interrupted": 2,
+  "rejected": 1,
+  "verified": {
+    "restart.enc": {
+      "size": 1048576,
+      "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+    },
+    "interleaved.enc": {
+      "size": 1048576,
+      "sha256": "dec89eabd2ef2293748d802c3d75bfe7fe7fdd54a30cc101a1c4cf34a254cb53"
+    }
+  },
+  "pid": 37,
+  "tmpfs_bytes": 134217728,
+  "restart": {
+    "wait_s": 1,
+    "deadline_ms": 1798704348728,
+    "restart_ms": 1798704347752,
+    "signal": "SIGKILL",
+    "consumed_ms": 1798704348749
+  },
+  "binary_sha256": "ebf088e5d8e9cc8bcaf73c3030a4780dcde352371c569f0056f3455c6eab2b8c",
+  "settings": {
+    "receive_workers": 1,
+    "kafka_fetch_backoff_ms": 10,
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "move_on_delivery": true,
+    "receive_batch_records": 1,
+    "max_file_bytes": 1048576,
+    "spool_quota": 2097152,
+    "reserve_free_bytes": 67108864,
+    "monitor": "127.0.0.1:9080",
+    "receipts": false
+  },
+  "route": "health5a001e6c3b618e9f",
+  "exit": 0,
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ]
+}

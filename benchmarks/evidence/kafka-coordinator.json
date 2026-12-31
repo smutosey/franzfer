@@ -1,0 +1,45 @@
+{
+  "binary_sha256": "39ab6f5f2f65a2d93237472b666ff666caac081a665f53c8bc86e4388f785173",
+  "clock": "monotonic_ns",
+  "complete": true,
+  "count": 1000,
+  "deliveries": 1000,
+  "digest_budget_exceeded": false,
+  "elapsed_ns": 324518106611,
+  "failures": [],
+  "files": 1000,
+  "groups": 1,
+  "local_digest_baseline_ns": 829900617,
+  "max_scan_ns": 184575333,
+  "missing": [],
+  "ok": false,
+  "partitions": 1,
+  "phase": "load",
+  "poll_ms": 5.0,
+  "resolution_s": 1e-09,
+  "run": "benchb3522255c50851cb",
+  "scans": 52772,
+  "scenario": "many",
+  "seed": 41,
+  "size": 1048576,
+  "variant": "B",
+  "verified_bytes": 1048576000,
+  "confirmed_including_warmup": 1001,
+  "gateway_log": [
+    "route benchb3522255c50851cb paused for 1s: Consumer commit error: NotCoordinator (Broker: Not coordinator)",
+    "route benchb3522255c50851cb paused for 2s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route benchb3522255c50851cb paused for 4s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route benchb3522255c50851cb paused for 8s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route benchb3522255c50851cb paused for 16s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)",
+    "route benchb3522255c50851cb paused for 32s: Meta data fetch error: NotCoordinator (Broker: Not coordinator)"
+  ],
+  "coordinator_log": [
+    "[2026-12-30 07:01:55,263] INFO [GroupCoordinator id=1] Scheduling unloading of metadata for __consumer_offsets-0 with epoch OptionalInt[19] (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)",
+    "[2026-12-30 07:02:45,313] INFO [GroupCoordinator id=1] Finished loading of metadata from __consumer_offsets-0 with epoch 20 in 32ms where 0ms was spent in the scheduler. Loaded 13695 records which total to 2577635 bytes. (org.apache.kafka.coordinator.common.runtime.CoordinatorRuntime)"
+  ],
+  "operator_observation": {
+    "action": "docker restart -t 2 of archive container only",
+    "measured_files_before_restart": 161,
+    "profile": "F"
+  }
+}

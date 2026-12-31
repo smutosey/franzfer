@@ -1,0 +1,108 @@
+{
+  "route": "quota42b88de546fca99d",
+  "transfer": "e8ba5db42a8344d6baacf28ca07729e6",
+  "settings": {
+    "profile": "standard",
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "receipts": false,
+    "move_on_delivery": true,
+    "max_file_bytes": 1048576,
+    "spool_quota": 1048576,
+    "reserve_free_bytes": 67108864
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "before_quota": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    },
+    "after_quota_first": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    },
+    "after_quota_retry": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    },
+    "after_quota_released": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 4
+    }
+  },
+  "binary_sha256": "91a1a7748296beaf68b255b9231ae0cfee3bd459732f10344a457950b169c6cf",
+  "topic_id": "/////70LQOcAAAAAB8JtZg",
+  "record_sha256": "cbaff93d4d080e413ae5f0b52caaa134945ecd96ce62d87a096055a0636a4654",
+  "quota_first": {
+    "exit": 1,
+    "reason": "spool quota or disk reserve exhausted",
+    "journal": {
+      "generation": 2,
+      "safe": 0,
+      "ack": 0,
+      "inbox": [],
+      "outbox": [],
+      "incidents": [
+        [
+          "franzfer.v1.data.quota42b88de546fca99d/0/0/cbaff93d4d080e413ae5f0b52caaa134945ecd96ce62d87a096055a0636a4654",
+          "wire"
+        ]
+      ],
+      "quarantine": {}
+    },
+    "exchange": []
+  },
+  "quota_retry": {
+    "exit": 1,
+    "reason": "spool quota or disk reserve exhausted",
+    "journal": {
+      "generation": 3,
+      "safe": 0,
+      "ack": 0,
+      "inbox": [],
+      "outbox": [],
+      "incidents": [
+        [
+          "franzfer.v1.data.quota42b88de546fca99d/0/0/cbaff93d4d080e413ae5f0b52caaa134945ecd96ce62d87a096055a0636a4654",
+          "wire"
+        ]
+      ],
+      "quarantine": {}
+    },
+    "exchange": []
+  },
+  "quota_released": {
+    "exit": 1,
+    "reason": "unexpected route or sender",
+    "journal": {
+      "generation": 4,
+      "safe": 0,
+      "ack": 0,
+      "inbox": [],
+      "outbox": [],
+      "incidents": [
+        [
+          "franzfer.v1.data.quota42b88de546fca99d/0/0/cbaff93d4d080e413ae5f0b52caaa134945ecd96ce62d87a096055a0636a4654",
+          "wire"
+        ]
+      ],
+      "quarantine": {
+        "cbaff93d4d080e413ae5f0b52caaa134945ecd96ce62d87a096055a0636a4654.bin": "cbaff93d4d080e413ae5f0b52caaa134945ecd96ce62d87a096055a0636a4654"
+      }
+    },
+    "exchange": []
+  }
+}

@@ -1,0 +1,329 @@
+--- a/crates/franzfer-agent/src/fs/crash.rs
++++ b/crates/franzfer-agent/src/fs/crash.rs
+@@ -1,4 +1,4 @@
+-//! Kill the SQLite writer between the claim and the next durable plan.
++//! Kill the SQLite writer between the combined claim and the next durable plan.
+ use super::{capture_sources, move_new, regular, resume_capture, sync_capture, sync_file};
+ use crate::send::Plan;
+ use anyhow::{Result, bail};
+@@ -58,8 +58,10 @@
+     )?;
+     let publication = [3; 16];
+     db.plan_batch(vec![plan(&first, publication)?])?;
+-    assert_eq!(db.published_batch(vec![(FIRST, publication)])?, 1);
+-    db.claim_batch(vec![next.clone()])?;
++    assert_eq!(
++        db.publish_and_claim(vec![(FIRST, publication)], vec![next.clone()])?,
++        1
++    );
+ 
+     let (src, dst) = (Path::new(&next.source), Path::new(&next.spool));
+     sync_file(src, LIMIT)?;
+--- a/crates/franzfer-agent/src/send.rs
++++ b/crates/franzfer-agent/src/send.rs
+@@ -758,20 +758,29 @@
+         if !self.prepared.as_slice().is_empty() {
+             return self.publish_next(c, j, p).await;
+         }
+-        let batch = self.inputs.scheduled_batch(c, now)?;
++        let batch = match self.inputs.scheduled_batch(c, now) {
++            Ok(batch) => batch,
++            Err(error) => {
++                self.flush(j)?;
++                return Err(error);
++            }
++        };
+         if batch.is_empty() {
++            self.flush(j)?;
+             return Ok(false);
+         }
+-        self.prepared = Self::prepare_batch(c, j, batch)?.into_iter();
++        self.prepared = self.prepare_batch(c, j, batch)?.into_iter();
+         crate::telemetry::backlog(self.prepared.len());
+         self.publish_next(c, j, p).await
+     }
+ 
+-    fn prepare_batch(c: &Config, j: &Journal, batch: Vec<Transfer>) -> Result<Vec<Prepared>> {
+-        {
+-            let _timer = telemetry::SENDER_CLAIM.start();
+-            j.claim_batch(batch.clone())?;
+-        }
++    fn prepare_batch(
++        &mut self,
++        c: &Config,
++        j: &Journal,
++        batch: Vec<Transfer>,
++    ) -> Result<Vec<Prepared>> {
++        self.commit(j, &batch)?;
+         let paths: Vec<_> = batch
+             .iter()
+             .map(|t| (Path::new(&t.source), Path::new(&t.spool)))
+@@ -824,7 +833,9 @@
+             return Err(error);
+         }
+         self.acknowledged.push(pair);
+-        if self.prepared.as_slice().is_empty() {
++        // The SQLite publisher can commit the ACKs with the next claim.
++        // Receipt readers must see PUBLISHED before the next poll.
++        if self.prepared.as_slice().is_empty() && c.receipts {
+             self.flush(j)?;
+         }
+         Ok(true)
+@@ -833,19 +844,31 @@
+     /// Only completed sends enter this bounded buffer. A crash before commit
+     /// leaves the original plans and IDs available for idempotent redelivery.
+     pub fn flush(&mut self, j: &Journal) -> Result<()> {
+-        if !self.acknowledged.is_empty() {
+-            {
+-                let _timer = telemetry::SENDER_PUBLISHED.start();
+-                j.published_batch(
+-                    self.acknowledged
+-                        .iter()
+-                        .map(|&(id, publication, _)| (id, publication))
+-                        .collect(),
+-                )?;
+-            }
+-            for (id, _, size) in self.acknowledged.drain(..) {
+-                report_published(id, size);
+-            }
++        self.commit(j, &[])
++    }
++
++    fn commit(&mut self, j: &Journal, next: &[Transfer]) -> Result<()> {
++        if self.acknowledged.is_empty() {
++            if !next.is_empty() {
++                let _timer = telemetry::SENDER_CLAIM.start();
++                j.claim_batch(next.to_vec())?;
++            }
++            return Ok(());
++        }
++        let publications = self
++            .acknowledged
++            .iter()
++            .map(|&(id, publication, _)| (id, publication))
++            .collect();
++        if next.is_empty() {
++            let _timer = telemetry::SENDER_PUBLISHED.start();
++            j.published_batch(publications)?;
++        } else {
++            let _timer = telemetry::SENDER_HANDOFF.start();
++            j.publish_and_claim(publications, next.to_vec())?;
++        }
++        for (id, _, size) in self.acknowledged.drain(..) {
++            report_published(id, size);
+         }
+         Ok(())
+     }
+--- a/crates/franzfer-agent/src/send/scan_tests.rs
++++ b/crates/franzfer-agent/src/send/scan_tests.rs
+@@ -144,7 +144,11 @@
+         .map(|t| dir.join(format!("{}.bin", hex::encode(t.id))))
+         .collect();
+     write(&paths[1], b"bad")?;
+-    assert!(Scan::prepare_batch(&c, &j, batch.clone()).is_err());
++    assert!(
++        Scan::start(&j, false)?
++            .prepare_batch(&c, &j, batch.clone())
++            .is_err()
++    );
+     assert_eq!(std::fs::read(&paths[0])?, b"abc");
+     assert_eq!(std::fs::read(&paths[1])?, b"bad");
+     assert!(!paths[2].exists());
+@@ -328,3 +332,33 @@
+     assert!(!Path::new(&t.spool).exists());
+     Ok(())
+ }
++
++#[test]
++fn sender_handoff_claims_before_move_and_flushes_the_last_batch() -> Result<()> {
++    let root = tempfile::tempdir()?;
++    let mut c = setup(root.path())?;
++    c.receipts = false;
++    let j = Journal::create(&root.path().join("journal"), "sender")?;
++    let mut scan = Scan::start(&j, false)?;
++    let mut ids = Vec::new();
++    for n in 1..=2 {
++        let path = c.exchange.join(format!("doc{n}.enc"));
++        write(&path, b"abc")?;
++        let batch = Inputs::default().next_batch(&c)?;
++        let job = scan.prepare_batch(&c, &j, batch)?.pop().unwrap();
++        assert!(!path.exists());
++        let id = job.transfer.id;
++        assert_eq!(j.unfinished()?, vec![job.transfer]);
++        assert_eq!(j.stage(id)?.as_deref(), Some("PLANNED"));
++        assert!(scan.acknowledged.is_empty());
++        scan.acknowledged
++            .push((id, job.publication, job.manifest.size));
++        ids.push(id);
++    }
++    assert_eq!(j.stage(ids[0])?.as_deref(), Some("PUBLISHED"));
++    scan.flush(&j)?;
++    scan.flush(&j)?;
++    assert_eq!(j.stage(ids[1])?.as_deref(), Some("PUBLISHED"));
++    assert!(j.unfinished()?.is_empty());
++    Ok(())
++}
+--- a/crates/franzfer-agent/src/session.rs
++++ b/crates/franzfer-agent/src/session.rs
+@@ -106,8 +106,13 @@
+     health.ready(true);
+     telemetry::connected();
+     while !stopping() {
+-        if control::service(c, j).await? || stopping() {
+-            break;
++        match control::service(c, j).await {
++            Ok(false) if !stopping() => {}
++            Ok(_) => break,
++            Err(error) => {
++                scan.flush(j)?;
++                return Err(error);
++            }
+         }
+         health.tick();
+         if let Some(deadline) = next_scan {
+--- a/crates/franzfer-agent/src/telemetry.rs
++++ b/crates/franzfer-agent/src/telemetry.rs
+@@ -228,6 +228,7 @@
+ mod timer;
+ pub use timer::{S3_GET, S3_HEAD, S3_PUT, Timer};
+ pub static SENDER_CLAIM: Timer = Timer::new("sender_claim");
++pub static SENDER_HANDOFF: Timer = Timer::new("sender_handoff");
+ pub static SENDER_PLAN: Timer = Timer::new("sender_plan");
+ pub static SENDER_PUBLISHED: Timer = Timer::new("sender_published");
+ pub static SOURCE_SYNC: Timer = Timer::new("source_sync");
+@@ -278,10 +279,11 @@
+ pub static POSITION: Timer = Timer::new("position");
+ pub static OUTPUT_NAMES: Timer = Timer::new("output_names");
+ pub static WIRE_BYTES: AtomicU64 = AtomicU64::new(0);
+-fn phases(journal: (u64, u64)) -> [(&'static str, (u64, u64)); 49] {
++fn phases(journal: (u64, u64)) -> [(&'static str, (u64, u64)); 50] {
+     [
+         ("journal", journal),
+         ("sender_claim", SENDER_CLAIM.read()),
++        ("sender_handoff", SENDER_HANDOFF.read()),
+         ("sender_plan", SENDER_PLAN.read()),
+         ("sender_published", SENDER_PUBLISHED.read()),
+         ("source_sync", SOURCE_SYNC.read()),
+--- a/crates/franzfer-state/src/transfers.rs
++++ b/crates/franzfer-state/src/transfers.rs
+@@ -159,27 +159,7 @@
+         if self.is_remote() {
+             return self.remote(move |tx| remote::claim_batch(tx, transfers));
+         }
+-        self.call(move |db| {
+-            let tx = db.transaction()?;
+-            {
+-                let mut insert = tx.prepare(
+-                    "INSERT INTO transfers(id,route,revision,sender,source,spool,stage)
+-                     VALUES(?1,?2,?3,?4,?5,?6,'CLAIM_INTENT')",
+-                )?;
+-                for t in transfers {
+-                    insert.execute(params![
+-                        t.id,
+-                        t.route,
+-                        t.revision.to_be_bytes(),
+-                        t.sender,
+-                        t.source,
+-                        t.spool
+-                    ])?;
+-                }
+-            }
+-            tx.commit()?;
+-            Ok(())
+-        })
++        self.publish_and_claim(Vec::new(), transfers).map(|_| ())
+     }
+ 
+     /// Commit the whole batch or none of it. Exact retries preserve existing stages.
+@@ -301,6 +281,19 @@
+     pub fn published_batch(&self, publications: Vec<(Id, Id)>) -> Result<usize> {
+         if self.is_remote() {
+             return self.remote(move |tx| remote::published_batch(tx, publications));
++        }
++        self.publish_and_claim(publications, Vec::new())
++    }
++
++    /// Atomically confirm the previous Kafka batch and reserve its successor.
++    /// No source may move until the combined SQLite transaction succeeds.
++    pub fn publish_and_claim(
++        &self,
++        publications: Vec<(Id, Id)>,
++        transfers: Vec<Transfer>,
++    ) -> Result<usize> {
++        if self.is_remote() {
++            return Err(Error::Conflict("combined claim requires a local journal"));
+         }
+         self.call(move |db| {
+             let tx = db.transaction()?;
+@@ -328,6 +321,22 @@
+                 tx.execute("UPDATE publications SET confirmed=1 WHERE transfer=?1 AND id=?2", args)?;
+                 changed += 1;
+             }
++            if !transfers.is_empty() {
++                let mut insert = tx.prepare(
++                    "INSERT INTO transfers(id,route,revision,sender,source,spool,stage)
++                     VALUES(?1,?2,?3,?4,?5,?6,'CLAIM_INTENT')",
++                )?;
++                for t in transfers {
++                    insert.execute(params![
++                        t.id,
++                        t.route,
++                        t.revision.to_be_bytes(),
++                        t.sender,
++                        t.source,
++                        t.spool
++                    ])?;
++                }
++            }
+             tx.commit()?;
+             Ok(changed)
+         })
+--- a/crates/franzfer-state/tests/captured_plan.rs
++++ b/crates/franzfer-state/tests/captured_plan.rs
+@@ -212,3 +212,46 @@
+     assert!(!db.plan(id, [7; 16], vec![1]).unwrap());
+     assert!(!publish().unwrap());
+ }
++
++#[test]
++fn kafka_batch_handoff_is_atomic_in_both_directions() {
++    let dir = tempfile::tempdir().unwrap();
++    let path = dir.path().join("journal");
++    let pair = |n| (transfer(n).id, plan(n).publication_id);
++    let db = Journal::create(&path, "storage").unwrap();
++    db.claim_batch(vec![transfer(1)]).unwrap();
++    db.plan_batch(vec![plan(1)]).unwrap();
++    // Inserting the second claim fails after updating both publication tables.
++    assert!(
++        db.publish_and_claim(vec![pair(1)], vec![transfer(2), transfer(1)])
++            .is_err()
++    );
++    assert!(
++        db.publish_and_claim(vec![pair(3)], vec![transfer(2)])
++            .is_err()
++    );
++    drop(db);
++    let db = Journal::open(&path, "storage").unwrap();
++    assert_eq!(db.unfinished().unwrap(), vec![transfer(1)]);
++    assert_eq!(
++        db.stage(transfer(1).id).unwrap().as_deref(),
++        Some("PLANNED")
++    );
++    assert_eq!(
++        db.publish_and_claim(vec![pair(1)], vec![transfer(2)])
++            .unwrap(),
++        1
++    );
++    drop(db);
++    let db = Journal::open(&path, "storage").unwrap();
++    assert_eq!(db.unfinished().unwrap(), vec![transfer(2)]);
++    assert_eq!(
++        db.stage(transfer(1).id).unwrap().as_deref(),
++        Some("PUBLISHED")
++    );
++    assert_eq!(
++        db.stage(transfer(2).id).unwrap().as_deref(),
++        Some("CLAIM_INTENT")
++    );
++    assert_eq!(db.published_batch(vec![pair(1)]).unwrap(), 0);
++}

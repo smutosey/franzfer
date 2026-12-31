@@ -1,0 +1,106 @@
+{
+  "routes": [
+    "sideec88650a555b5ba",
+    "sideec88650a555b5bb"
+  ],
+  "rounds": 1,
+  "started": 1798651400.0607214,
+  "samples": [
+    {
+      "round": 0,
+      "processes": 6,
+      "rss_kib": 101996,
+      "anon_kib": 25156,
+      "threads": 73,
+      "fds": 160,
+      "cgroup_bytes": 47730688,
+      "metric_lines": [
+        522,
+        527,
+        522,
+        522,
+        526
+      ]
+    },
+    {
+      "round": 1,
+      "processes": 6,
+      "rss_kib": 102368,
+      "anon_kib": 25528,
+      "threads": 73,
+      "fds": 160,
+      "cgroup_bytes": 48852992,
+      "metric_lines": [
+        522,
+        527,
+        522,
+        522,
+        526
+      ]
+    }
+  ],
+  "logs": [
+    {
+      "events": 65,
+      "other_lines": 0
+    },
+    {
+      "events": 40,
+      "other_lines": 0
+    }
+  ],
+  "image": "sha256:6adada75c049d72cd696d69429d04d7c50526c59f347c0620523eb7900f45cf0",
+  "binary_sha256": "bc170f4c5230e1bef0e66e4a624437f2c649870007f4f2aff02ad8ae8117ad79",
+  "edges": [
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.sideec88650a555b5ba->lab/sideec88650a555b5ba/consumer/archive/recv\",source=\"lab/franzfer.v1.data.sideec88650a555b5ba\",target=\"lab/sideec88650a555b5ba/consumer/archive/recv\",route=\"sideec88650a555b5ba\",cluster=\"lab\",role=\"consumer\",node=\"recv\",sender=\"gateway\",recipient=\"archive\",topic=\"franzfer.v1.data.sideec88650a555b5ba\",group=\"franzfer.v1.sideec88650a555b5ba.archive\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/sideec88650a555b5ba/producer/gateway/send->lab/franzfer.v1.data.sideec88650a555b5ba\",source=\"lab/sideec88650a555b5ba/producer/gateway/send\",target=\"lab/franzfer.v1.data.sideec88650a555b5ba\",route=\"sideec88650a555b5ba\",cluster=\"lab\",role=\"producer\",node=\"send\",sender=\"gateway\",recipient=\"\",topic=\"franzfer.v1.data.sideec88650a555b5ba\",group=\"franzfer.v1.receipts.sideec88650a555b5ba.gateway\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.sideec88650a555b5ba->lab/sideec88650a555b5ba/consumer/crypto/crypto\",source=\"lab/franzfer.v1.data.sideec88650a555b5ba\",target=\"lab/sideec88650a555b5ba/consumer/crypto/crypto\",route=\"sideec88650a555b5ba\",cluster=\"lab\",role=\"consumer\",node=\"crypto\",sender=\"gateway\",recipient=\"crypto\",topic=\"franzfer.v1.data.sideec88650a555b5ba\",group=\"franzfer.v1.sideec88650a555b5ba.crypto\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.sideec88650a555b5bb->lab/sideec88650a555b5bb/consumer/archive/reports\",source=\"lab/franzfer.v1.data.sideec88650a555b5bb\",target=\"lab/sideec88650a555b5bb/consumer/archive/reports\",route=\"sideec88650a555b5bb\",cluster=\"lab\",role=\"consumer\",node=\"reports\",sender=\"gateway\",recipient=\"archive\",topic=\"franzfer.v1.data.sideec88650a555b5bb\",group=\"franzfer.v1.sideec88650a555b5bb.archive\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/sideec88650a555b5bb/producer/gateway/submit->lab/franzfer.v1.data.sideec88650a555b5bb\",source=\"lab/sideec88650a555b5bb/producer/gateway/submit\",target=\"lab/franzfer.v1.data.sideec88650a555b5bb\",route=\"sideec88650a555b5bb\",cluster=\"lab\",role=\"producer\",node=\"submit\",sender=\"gateway\",recipient=\"\",topic=\"franzfer.v1.data.sideec88650a555b5bb\",group=\"franzfer.v1.receipts.sideec88650a555b5bb.gateway\",backend=\"sqlite\",mode=\"kafka_only\"} 1"
+  ],
+  "idle": {
+    "processes": 6,
+    "rss_kib": 102552,
+    "anon_kib": 25584,
+    "threads": 78,
+    "fds": 160,
+    "cgroup_bytes": 48906240
+  },
+  "traces": {
+    "transfers": 20,
+    "correlated": 20,
+    "events": {
+      "franzfer.begin": 15,
+      "franzfer.first_chunk": 15,
+      "franzfer.published": 20,
+      "franzfer.delivered": 30,
+      "franzfer.end": 15,
+      "franzfer.receipt": 70,
+      "franzfer.inline": 15
+    }
+  },
+  "worker_failure": {
+    "exit": 1,
+    "graceful_peers": [
+      "recv",
+      "reports",
+      "send",
+      "submit"
+    ]
+  },
+  "dropped_on_http_503": 75,
+  "restart": {
+    "processes": 6,
+    "rss_kib": 98752,
+    "anon_kib": 21920,
+    "threads": 78,
+    "fds": 160,
+    "cgroup_bytes": 38662144
+  },
+  "archived": 15,
+  "published": 30,
+  "delivered": 45,
+  "finished": 1798651422.501881,
+  "clean_stops": 2,
+  "redeliveries_after_restart": 0
+}

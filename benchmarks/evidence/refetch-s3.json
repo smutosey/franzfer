@@ -1,0 +1,19 @@
+{
+  "route": "benchfeaf3330d4135a94",
+  "transfer": "f6e337aa813b4ac896a120f8d3cb69a2",
+  "source": {
+    "id": 0,
+    "name": "synthetic-000000.enc",
+    "size": 1048576,
+    "sha256": "9eb262827b1a0f87c4ff67cc3cf3ee6651579e94c679a476e83b700d70f8d7d6",
+    "seed": 41,
+    "recipients": [
+      "archive"
+    ]
+  },
+  "recovered": {
+    "size": 1048576,
+    "sha256": "9eb262827b1a0f87c4ff67cc3cf3ee6651579e94c679a476e83b700d70f8d7d6"
+  },
+  "binary_sha256": "39ab6f5f2f65a2d93237472b666ff666caac081a665f53c8bc86e4388f785173"
+}

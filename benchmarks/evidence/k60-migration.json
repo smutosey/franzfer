@@ -1,0 +1,143 @@
+{
+  "route": "migration87e04e47b0fa2b",
+  "source_sha256": "20f241e175111d5b6a58e2e5f2aed2ffca3a3b07612f8bd7c18a5763cc070f1a",
+  "jar_sha256": "e860795bd3a3cb774db6f78c3bfd8e7fadb2261b4e1c8b07c1ae2c01d75e57e1",
+  "image": "gradle:7.6.4-jdk11@sha256:06c99a26fc18becd96b848324f21729e30a77dc1c4ac719edd2747c78a951347",
+  "legacy": {
+    "topic": "legacy.synthetic.migration87e04e47b0fa2b.files",
+    "group": "legacy.synthetic.migration87e04e47b0fa2b.archive"
+  },
+  "franzfer": {
+    "topic": "franzfer.v1.data.migration87e04e47b0fa2b",
+    "group": "franzfer.v1.migration87e04e47b0fa2b.archive"
+  },
+  "last_legacy": {
+    "started": "2026-12-31T07:50:26.463659+00:00",
+    "version": "openjdk 11.0.27 2025-04-15",
+    "position": {
+      "committed": 1,
+      "low": 0,
+      "high": 1
+    },
+    "output": {
+      "name": "sample-0.enc",
+      "size": 16384,
+      "sha256": "5c8d5763757e6345fa7d3c5d5d8826cc7d46a16356dc8b3620118b039c17b65d"
+    },
+    "stopped": "2026-12-31T07:50:32.697159+00:00"
+  },
+  "shadow": {
+    "phase": "shadow",
+    "binary_sha256": "42ee120451db0c0c2df6584e67e7edc6e56b0fbd8a21c97f61c171688949f8ff",
+    "outputs": [
+      {
+        "name": "sample-0.enc",
+        "size": 16384,
+        "sha256": "5c8d5763757e6345fa7d3c5d5d8826cc7d46a16356dc8b3620118b039c17b65d",
+        "application": "shadow",
+        "transfer": "deae300d0f1d4db5a953db60839557bf",
+        "publication": "064e9f8337f849fb8a40a1615139bad5"
+      }
+    ],
+    "published": 1,
+    "delivered": 1,
+    "stopped": "2026-12-31T07:50:35.776377+00:00",
+    "position": {
+      "committed": 1,
+      "low": 0,
+      "high": 1
+    }
+  },
+  "switch": {
+    "utc": "2026-12-31T07:50:35.883490+00:00",
+    "last_legacy": 0,
+    "next_owner": "franzfer"
+  },
+  "cutover": {
+    "phase": "cutover",
+    "binary_sha256": "42ee120451db0c0c2df6584e67e7edc6e56b0fbd8a21c97f61c171688949f8ff",
+    "outputs": [
+      {
+        "name": "sample-1.enc",
+        "size": 16384,
+        "sha256": "d1d34e5e678a5a95c89c2f772d3463334b761e7455bd2d4a9c7e36d0537045d9",
+        "application": "confirmed",
+        "transfer": "43b7155b77fd442da9b5508bcf86ab00",
+        "publication": "b7df1f92d27c440ba44a0183ae946947"
+      },
+      {
+        "name": "sample-2.enc",
+        "size": 16384,
+        "sha256": "eea182e99d740910277c1eac859e9e2861c27433f5e563b1e1a3c3315e4aaff7",
+        "application": "uncertain",
+        "transfer": "56aa24d8b6714977a3c6ee42b75799ac",
+        "publication": "3aaac3fd62b546f380ef0147a4e66e64"
+      }
+    ],
+    "held": {
+      "name": "sample-3.enc",
+      "size": 16384,
+      "sha256": "f177aff4a05f581ffb7e6809af1fe6798e077c4b0f2aa429794e341734d7da78"
+    },
+    "published": 3,
+    "delivered": 3,
+    "stopped": "2026-12-31T07:50:38.618398+00:00",
+    "position": {
+      "committed": 3,
+      "low": 0,
+      "high": 3
+    }
+  },
+  "rollback": {
+    "utc": "2026-12-31T07:50:38.764531+00:00",
+    "held": 3,
+    "next_owner": "legacy",
+    "excluded": [
+      "sample-0.enc",
+      "sample-1.enc",
+      "sample-2.enc"
+    ]
+  },
+  "returned": {
+    "started": "2026-12-31T07:50:39.305812+00:00",
+    "version": "openjdk 11.0.27 2025-04-15",
+    "position": {
+      "committed": 2,
+      "low": 0,
+      "high": 2
+    },
+    "output": {
+      "name": "sample-3.enc",
+      "size": 16384,
+      "sha256": "f177aff4a05f581ffb7e6809af1fe6798e077c4b0f2aa429794e341734d7da78"
+    },
+    "stopped": "2026-12-31T07:50:45.729668+00:00"
+  },
+  "after_rollback": {
+    "committed": 3,
+    "low": 0,
+    "high": 3
+  },
+  "registry": [
+    {
+      "name": "sample-0.enc",
+      "owner": "legacy",
+      "outcome": "confirmed"
+    },
+    {
+      "name": "sample-1.enc",
+      "owner": "franzfer",
+      "outcome": "confirmed"
+    },
+    {
+      "name": "sample-2.enc",
+      "owner": "franzfer",
+      "outcome": "uncertain"
+    },
+    {
+      "name": "sample-3.enc",
+      "owner": "legacy",
+      "outcome": "confirmed"
+    }
+  ]
+}

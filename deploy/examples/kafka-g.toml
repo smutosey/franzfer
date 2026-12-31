@@ -1,0 +1,27 @@
+# Franzfer Kafka profile G. Merge these keys at the root of BOTH configs.
+# Historical benchmark settings. For a new route use profile = "standard" or routes.toml.
+# This is a fragment, not a standalone configuration. Keep each role's paths and identity.
+# Use on a new SQLite route or one already configured for SQLite FULL and kafka_only.
+mode = "kafka_only"
+journal_backend = "sqlite"
+process_durability = false
+capture_batch_files = 32
+capture_batch_bytes = 16777216
+receive_workers = 16
+receive_batch_records = 64
+receive_batch_bytes = 16777216
+receive_linger_ms = 12
+kafka_prefetch_kib = 16384
+kafka_fetch_backoff_ms = 10
+
+# Optional on the receiver for 512 KiB chunks. See benchmarks/optimization.md.
+# kafka_fetch_partition_kib = 4160
+
+# Recommended for handoff without a retained receiver archive.
+# Add ONLY to the receiver before init. The sender retains its own spool.
+# move_on_delivery = true
+#
+# For an externally deduplicated route that tolerates crash redelivery,
+# replace journal_backend above with "offsets" on both roles and add
+# allow_volatile_state = true
+# Reconcile unannounced sender spool files manually after a crash.

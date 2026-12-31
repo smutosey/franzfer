@@ -1,0 +1,21 @@
+{"kind": "publish", "name": "synthetic-000000.enc", "at_ns": 1710922149379, "rename_end_ns": 1710922184977}
+{"kind": "publish", "name": "synthetic-000001.enc", "at_ns": 1710922186379, "rename_end_ns": 1710922202971}
+{"kind": "publish", "name": "synthetic-000002.enc", "at_ns": 1710922203572, "rename_end_ns": 1710922219172}
+{"kind": "publish", "name": "synthetic-000003.enc", "at_ns": 1710922219843, "rename_end_ns": 1710922234070}
+{"kind": "publish", "name": "synthetic-000004.enc", "at_ns": 1710922234551, "rename_end_ns": 1710922248918}
+{"kind": "publish", "name": "synthetic-000005.enc", "at_ns": 1710922249479, "rename_end_ns": 1710922262844}
+{"kind": "publish", "name": "synthetic-000006.enc", "at_ns": 1710922263285, "rename_end_ns": 1710922277542}
+{"kind": "publish", "name": "synthetic-000007.enc", "at_ns": 1710922278935, "rename_end_ns": 1710922292941}
+{"kind": "publish", "name": "synthetic-000008.enc", "at_ns": 1710922293933, "rename_end_ns": 1710922308190}
+{"kind": "publish", "name": "synthetic-000009.enc", "at_ns": 1710922308631, "rename_end_ns": 1710922328028}
+{"kind": "valid", "at_ns": 1712020634989, "checked_ns": 1712021933322, "recipient": "archive", "name": "synthetic-000004.enc", "size": 1048576, "sha256": "1e52b70d429d4f34bb39b2d3bd57713ed50d6016722ccce1d87164b55d7e36d9"}
+{"kind": "valid", "at_ns": 1713035921814, "checked_ns": 1713037063961, "recipient": "archive", "name": "synthetic-000005.enc", "size": 1048576, "sha256": "564c7c18b7f6451e7ec57d361fe72fe1b03c686b204d3c3efd6b33fb0c163c15"}
+{"kind": "valid", "at_ns": 1713037073980, "checked_ns": 1713037989501, "recipient": "archive", "name": "synthetic-000006.enc", "size": 1048576, "sha256": "a2a936e0f8bd689f991cebbd51ea554d9b90ad7d5a93b4cc45474a75286ffded"}
+{"kind": "duplicate", "at_ns": 1713043113792, "checked_ns": 1713043996126, "recipient": "archive", "name": "synthetic-000005.enc", "size": 1048576, "sha256": "564c7c18b7f6451e7ec57d361fe72fe1b03c686b204d3c3efd6b33fb0c163c15"}
+{"kind": "valid", "at_ns": 1713044039849, "checked_ns": 1713044897185, "recipient": "archive", "name": "synthetic-000007.enc", "size": 1048576, "sha256": "e41aa3d670f115eae4a20af26e131377ca0b2c2d0be9108fa2af8755656dc6f9"}
+{"kind": "valid", "at_ns": 1713044903657, "checked_ns": 1713045722400, "recipient": "archive", "name": "synthetic-000008.enc", "size": 1048576, "sha256": "c27d5861c364d92df00d153e0001c80e16442e57f5d21b06c759488be11d7c2f"}
+{"kind": "valid", "at_ns": 1714017882264, "checked_ns": 1714018831174, "recipient": "archive", "name": "synthetic-000001.enc", "size": 1048576, "sha256": "4802c3da4d2d7e7105c85d27d3f15fa433386efa31e6ce479ef86c4c4a8d73dc"}
+{"kind": "valid", "at_ns": 1714018839089, "checked_ns": 1714019738194, "recipient": "archive", "name": "synthetic-000003.enc", "size": 1048576, "sha256": "046c59c8329ad4e1bc19e3711b70ed59dd7bc85c0a7708630f7166960659387c"}
+{"kind": "valid", "at_ns": 1714025914349, "checked_ns": 1714026810929, "recipient": "archive", "name": "synthetic-000002.enc", "size": 1048576, "sha256": "fb79a956d13ff8f78e2ca8a83e1637fb2f93bac5c8133e3f32ecbdf9b8a28202"}
+{"kind": "valid", "at_ns": 1714026818483, "checked_ns": 1714027692425, "recipient": "archive", "name": "synthetic-000009.enc", "size": 1048576, "sha256": "c3ff0e5a02353e64c29762afbde055c76dfcc67602f3150a0a0a6f0b687c8f4b"}
+{"kind": "valid", "at_ns": 1714032871749, "checked_ns": 1714033742150, "recipient": "archive", "name": "synthetic-000000.enc", "size": 1048576, "sha256": "9eb262827b1a0f87c4ff67cc3cf3ee6651579e94c679a476e83b700d70f8d7d6"}

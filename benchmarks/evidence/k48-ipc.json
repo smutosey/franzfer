@@ -1,0 +1,122 @@
+{
+  "route": "ipcd6524ae06abf83dd",
+  "binary_sha256": "ef008422e35df588e8134b5b70128c369ec20812e946f326c371283f6b22d13b",
+  "sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+  "before": {
+    "archive": {
+      "recipient": "archive",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "7e3161bdb5ad46538f3bc58314ff3304"
+    },
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "7e3161bdb5ad46538f3bc58314ff3304"
+    }
+  },
+  "changed_scope_exit": 1,
+  "after": {
+    "crypto": {
+      "recipient": "crypto",
+      "seq": 2,
+      "stage": "Delivered",
+      "transfer": "7e3161bdb5ad46538f3bc58314ff3304"
+    },
+    "archive": {
+      "recipient": "archive",
+      "seq": 3,
+      "stage": "Delivered",
+      "transfer": "7e3161bdb5ad46538f3bc58314ff3304"
+    }
+  },
+  "inspect": {
+    "archive": [
+      {
+        "publication": "69862295f8894a31b4b61139d0545d93",
+        "recipient": "archive",
+        "revision": 1,
+        "route": "ipcd6524ae06abf83dd",
+        "sender": "gateway",
+        "seq": 3,
+        "sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+        "size": 1048576,
+        "stage": "DELIVERED",
+        "transfer": "7e3161bdb5ad46538f3bc58314ff3304"
+      }
+    ],
+    "crypto": [
+      {
+        "publication": "69862295f8894a31b4b61139d0545d93",
+        "recipient": "crypto",
+        "revision": 1,
+        "route": "ipcd6524ae06abf83dd",
+        "sender": "gateway",
+        "seq": 2,
+        "sha256": "fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83",
+        "size": 1048576,
+        "stage": "DELIVERED",
+        "transfer": "7e3161bdb5ad46538f3bc58314ff3304"
+      }
+    ]
+  },
+  "drained": [
+    "archive",
+    "crypto",
+    "gateway"
+  ],
+  "audit": [
+    [
+      "088d20792aa63fb7ffabb594266a85cb",
+      "STARTED"
+    ],
+    [
+      "088d20792aa63fb7ffabb594266a85cb",
+      "OK"
+    ]
+  ],
+  "events": {
+    "archive": [
+      [
+        "69862295f8894a31b4b61139d0545d93",
+        "READY",
+        "0000000000000001",
+        1
+      ],
+      [
+        "69862295f8894a31b4b61139d0545d93",
+        "DELIVERED",
+        "0000000000000002",
+        1
+      ],
+      [
+        "b255ea3940f34c93b0eca6dd1af12cd5",
+        "DELIVERED",
+        "0000000000000003",
+        1
+      ]
+    ],
+    "crypto": [
+      [
+        "69862295f8894a31b4b61139d0545d93",
+        "READY",
+        "0000000000000001",
+        1
+      ],
+      [
+        "69862295f8894a31b4b61139d0545d93",
+        "DELIVERED",
+        "0000000000000002",
+        1
+      ]
+    ]
+  },
+  "replay": [
+    [
+      "b255ea3940f34c93b0eca6dd1af12cd5",
+      "7e3161bdb5ad46538f3bc58314ff3304",
+      "archive"
+    ]
+  ]
+}

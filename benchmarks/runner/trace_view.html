@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Franzfer · Kafka trace</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px;max-width:1540px;background:#f4f6fa;color:#192f45;font:15px/1.45 system-ui,sans-serif}
+h1{font-size:clamp(21px,3vw,34px);letter-spacing:-.03em;margin:4px 0 16px}
+small{font-weight:650;letter-spacing:1.6px;color:#415c73}section{border:1px solid #d6deea;border-radius:12px;padding:14px 18px;background:white}
+nav,header,#legend{display:flex;flex-wrap:wrap;gap:12px;align-items:center}nav{justify-content:space-between}
+select,button{background:white;color:#1a435a;border:1px solid #bacbd8;border-radius:6px;padding:8px;font:inherit}
+button{cursor:pointer}canvas{display:block;width:100%;touch-action:pan-y;cursor:crosshair}
+#summary{padding:10px 0;font-weight:600}p{color:#4d6276;font-size:14px}#legend{margin:8px 0;font-size:13px;font-weight:600}
+#legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;background:currentColor}
+#tip{min-height:24px;font-variant-numeric:tabular-nums;font-weight:500}#scroll{overflow:auto}#plot{min-width:640px}a{color:#125a8a}
+</style>
+<small>FRANZFER &nbsp; / &nbsp; KAFKA</small>
+<h1>From publication to file verification</h1>
+<section><nav><header><select aria-label="Run" id="run"></select><b id="batch"></b></header>
+<button id="reset">Full range</button></nav>
+<div id="summary"></div>
+<div id="legend"><span style="color:#225ac3">Sender</span><span style="color:#007968">Receiver</span>
+<span style="color:#5630a8">SHA matched</span><span style="color:#ad5200">Short read</span><span style="color:#b11f42">Other SHA error</span></div>
+<div id="tip" aria-live="polite"></div><div id="scroll"><div id="plot"><canvas aria-label="Stage timeline in seconds"></canvas></div></div></section>
+<p>Drag across the timeline to zoom in. The upper curve counts files that passed verification for the first time. Ticks mark read errors. Bars show activity within each stage, rounded to milliseconds. Stages can overlap. Only external events are available for the JVM client. <a href="trace-results.md">Exact values and resources</a></p>
+<script>
+const data=/*DATA*/[], get=id=>document.getElementById(id), select=get('run'),
+canvas=document.querySelector('canvas'), ctx=canvas.getContext('2d'),
+sec=t=>(t/1000).toFixed(3)+' s', fmt=t=>t===null?'—':sec(t/1e6)
+let d,lo,hi,w,h,drag=null
+const pad=175, topY=134, dy=22
+data.forEach((v,i)=>select.add(new Option(v.name,i)))
+function reset(){
+ d=data[Number(select.value)];lo=0;hi=d.end;drag=null
+ get('batch').textContent=d.n===3?'3 × 1 GiB':'1000 × 1 MiB'
+ get('summary').textContent='Full size · '+fmt(d.full)+'     /     All hashes · '+fmt(d.elapsed)+'     /     Strict check '+(d.ok?'passed':'failed')
+ draw()
+}
+function draw(cursor){
+ w=get('plot').clientWidth;h=topY+dy*d.tracks.length+6
+ const scale=window.devicePixelRatio||1
+ canvas.width=w*scale;canvas.height=h*scale;canvas.style.height=h+'px';ctx.scale(scale,scale)
+ const X=t=>pad+(w-pad-20)*(t-lo)/(hi-lo)
+ ctx.font='12px system-ui';ctx.textBaseline='middle'
+ for(let i=0;i<=5;i++){
+  const t=lo+(hi-lo)*i/5,x=X(t)
+  ctx.fillStyle='#e3eaf4';ctx.fillRect(x,26,1,h-26)
+  ctx.fillStyle='#455a71';ctx.textAlign=i===5?'right':'center';ctx.fillText(sec(t),x,13)
+ }
+ ctx.textAlign='left';ctx.fillText('Verified / '+d.n,3,69);ctx.fillText('Read errors',3,113)
+ const count=t=>d.points.good.filter(v=>v<=t).length
+ ctx.strokeStyle='#5630a8';ctx.lineWidth=2;ctx.beginPath()
+ const Y=n=>98-65*n/d.n
+ let n=count(lo);ctx.moveTo(pad,Y(n))
+ for(let t of d.points.good)if(t>lo&&t<=hi){ctx.lineTo(X(t),Y(n));ctx.lineTo(X(t),Y(++n))}
+ ctx.lineTo(X(hi),Y(n));ctx.stroke()
+ for(const k of ['short','bad']){
+  ctx.fillStyle=k==='short'?'#ad5200':'#b11f42'
+  for(let t of d.points[k])if(t>=lo&&t<=hi)ctx.fillRect(X(t),105,2,15)
+ }
+ d.tracks.forEach(([role,label,spans],j)=>{
+  const y=topY+dy*j
+  ctx.fillStyle=role?'#007968':'#225ac3';ctx.fillText(label,3,y+7)
+  for(let k=0;k<spans.length;k+=2){
+    let a=Math.max(lo,spans[k]),b=Math.min(hi,spans[k+1]);if(a<b)ctx.fillRect(X(a),y,Math.max(.7,X(b)-X(a)),14)
+  }
+ })
+ let info='Interval '+sec(lo)+' — '+sec(hi)
+ if(cursor){
+  const [t,y]=cursor
+  ctx.fillStyle='#192f45';ctx.fillRect(X(t),26,1,h-26)
+  if(drag!==null){ctx.fillStyle='rgba(82,108,151,.14)';ctx.fillRect(X(drag),26,X(t)-X(drag),h-26)}
+  info=sec(t)+'  ·  Verified '+count(t)+' of '+d.n
+  const track=d.tracks[Math.floor((y-topY)/dy)]
+  if(track){
+   const spans=track[2]
+   for(let i=0;i<spans.length;i+=2)if(spans[i]<=t&&t<=spans[i+1]){info+='  ·  '+track[1]+'  ·  '+sec(spans[i])+' — '+sec(spans[i+1]);break}
+  }
+ }
+ get('tip').textContent=info
+}
+function time(e){return Math.max(lo,Math.min(hi,lo+(e.offsetX-pad)*(hi-lo)/(w-pad-20)))}
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);drag=time(e)}
+canvas.onpointermove=e=>draw([time(e),e.offsetY])
+canvas.onpointerup=e=>{let t=time(e);if(drag!==null&&Math.abs(t-drag)>Math.max(10,(hi-lo)/100)){lo=Math.min(drag,t);hi=Math.max(drag,t)}drag=null;draw()}
+canvas.onpointercancel=()=>{drag=null;draw()}
+canvas.onpointerleave=()=>{if(drag===null)draw()}
+get('reset').onclick=select.onchange=reset;window.onresize=()=>draw()
+select.value=String(Math.max(0,data.findIndex(v=>v.name.includes('manyS3'))));reset()
+</script></html>

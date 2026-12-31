@@ -1,0 +1,315 @@
+{
+  "routes": [
+    "side7478edaeb3df22a",
+    "side7478edaeb3df22b"
+  ],
+  "rounds": 1,
+  "started": 1798651114.2150161,
+  "samples": [
+    {
+      "round": 0,
+      "processes": 6,
+      "rss_kib": 1628052,
+      "anon_kib": 1538432,
+      "threads": 78,
+      "fds": 197,
+      "cgroup_bytes": 1654034432,
+      "metric_lines": [
+        522,
+        527,
+        522,
+        522,
+        526
+      ]
+    },
+    {
+      "round": 1,
+      "processes": 6,
+      "rss_kib": 1638292,
+      "anon_kib": 1548672,
+      "threads": 78,
+      "fds": 197,
+      "cgroup_bytes": 1666543616,
+      "metric_lines": [
+        522,
+        527,
+        522,
+        522,
+        526
+      ]
+    }
+  ],
+  "logs": [
+    {
+      "events": 65,
+      "other_lines": 201
+    },
+    {
+      "events": 40,
+      "other_lines": 201
+    }
+  ],
+  "image": "sha256:67763a6b58b5e6b6810a2155f8c1ad3f1552014b7dde91d3db265d2df4039b90",
+  "binary_sha256": "bc170f4c5230e1bef0e66e4a624437f2c649870007f4f2aff02ad8ae8117ad79",
+  "edges": [
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.side7478edaeb3df22a->lab/side7478edaeb3df22a/consumer/archive/recv\",source=\"lab/franzfer.v1.data.side7478edaeb3df22a\",target=\"lab/side7478edaeb3df22a/consumer/archive/recv\",route=\"side7478edaeb3df22a\",cluster=\"lab\",role=\"consumer\",node=\"recv\",sender=\"gateway\",recipient=\"archive\",topic=\"franzfer.v1.data.side7478edaeb3df22a\",group=\"franzfer.v1.side7478edaeb3df22a.archive\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/side7478edaeb3df22a/producer/gateway/send->lab/franzfer.v1.data.side7478edaeb3df22a\",source=\"lab/side7478edaeb3df22a/producer/gateway/send\",target=\"lab/franzfer.v1.data.side7478edaeb3df22a\",route=\"side7478edaeb3df22a\",cluster=\"lab\",role=\"producer\",node=\"send\",sender=\"gateway\",recipient=\"\",topic=\"franzfer.v1.data.side7478edaeb3df22a\",group=\"franzfer.v1.receipts.side7478edaeb3df22a.gateway\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.side7478edaeb3df22a->lab/side7478edaeb3df22a/consumer/crypto/crypto\",source=\"lab/franzfer.v1.data.side7478edaeb3df22a\",target=\"lab/side7478edaeb3df22a/consumer/crypto/crypto\",route=\"side7478edaeb3df22a\",cluster=\"lab\",role=\"consumer\",node=\"crypto\",sender=\"gateway\",recipient=\"crypto\",topic=\"franzfer.v1.data.side7478edaeb3df22a\",group=\"franzfer.v1.side7478edaeb3df22a.crypto\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/franzfer.v1.data.side7478edaeb3df22b->lab/side7478edaeb3df22b/consumer/archive/reports\",source=\"lab/franzfer.v1.data.side7478edaeb3df22b\",target=\"lab/side7478edaeb3df22b/consumer/archive/reports\",route=\"side7478edaeb3df22b\",cluster=\"lab\",role=\"consumer\",node=\"reports\",sender=\"gateway\",recipient=\"archive\",topic=\"franzfer.v1.data.side7478edaeb3df22b\",group=\"franzfer.v1.side7478edaeb3df22b.archive\",backend=\"sqlite\",mode=\"kafka_only\"} 1",
+    "franzfer_edge_info{id=\"lab/side7478edaeb3df22b/producer/gateway/submit->lab/franzfer.v1.data.side7478edaeb3df22b\",source=\"lab/side7478edaeb3df22b/producer/gateway/submit\",target=\"lab/franzfer.v1.data.side7478edaeb3df22b\",route=\"side7478edaeb3df22b\",cluster=\"lab\",role=\"producer\",node=\"submit\",sender=\"gateway\",recipient=\"\",topic=\"franzfer.v1.data.side7478edaeb3df22b\",group=\"franzfer.v1.receipts.side7478edaeb3df22b.gateway\",backend=\"sqlite\",mode=\"kafka_only\"} 1"
+  ],
+  "idle": {
+    "processes": 6,
+    "rss_kib": 1636772,
+    "anon_kib": 1547152,
+    "threads": 78,
+    "fds": 197,
+    "cgroup_bytes": 1664536576
+  },
+  "traces": {
+    "transfers": 20,
+    "correlated": 20,
+    "events": {
+      "franzfer.begin": 15,
+      "franzfer.first_chunk": 15,
+      "franzfer.published": 20,
+      "franzfer.delivered": 30,
+      "franzfer.end": 15,
+      "franzfer.receipt": 70,
+      "franzfer.inline": 15
+    }
+  },
+  "memcheck": [
+    {
+      "errors": [
+        [
+          "11",
+          "0"
+        ],
+        [
+          "10",
+          "0"
+        ],
+        [
+          "13",
+          "0"
+        ],
+        [
+          "12",
+          "0"
+        ],
+        [
+          "9",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "losses": {
+        "definitely": [
+          [
+            "11",
+            "0"
+          ],
+          [
+            "10",
+            "0"
+          ],
+          [
+            "13",
+            "0"
+          ],
+          [
+            "12",
+            "0"
+          ],
+          [
+            "9",
+            "0"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "indirectly": [
+          [
+            "11",
+            "0"
+          ],
+          [
+            "10",
+            "0"
+          ],
+          [
+            "13",
+            "0"
+          ],
+          [
+            "12",
+            "0"
+          ],
+          [
+            "9",
+            "0"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "possibly": [
+          [
+            "11",
+            "64"
+          ],
+          [
+            "10",
+            "64"
+          ],
+          [
+            "13",
+            "64"
+          ],
+          [
+            "12",
+            "64"
+          ],
+          [
+            "9",
+            "64"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "errors": [
+        [
+          "12",
+          "0"
+        ],
+        [
+          "10",
+          "0"
+        ],
+        [
+          "9",
+          "0"
+        ],
+        [
+          "13",
+          "0"
+        ],
+        [
+          "11",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "losses": {
+        "definitely": [
+          [
+            "12",
+            "0"
+          ],
+          [
+            "10",
+            "0"
+          ],
+          [
+            "9",
+            "0"
+          ],
+          [
+            "13",
+            "0"
+          ],
+          [
+            "11",
+            "0"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "indirectly": [
+          [
+            "12",
+            "0"
+          ],
+          [
+            "10",
+            "0"
+          ],
+          [
+            "9",
+            "0"
+          ],
+          [
+            "13",
+            "0"
+          ],
+          [
+            "11",
+            "0"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "possibly": [
+          [
+            "12",
+            "64"
+          ],
+          [
+            "10",
+            "64"
+          ],
+          [
+            "9",
+            "64"
+          ],
+          [
+            "13",
+            "64"
+          ],
+          [
+            "11",
+            "64"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ]
+      }
+    }
+  ],
+  "dropped_on_http_503": 75,
+  "restart": {
+    "processes": 6,
+    "rss_kib": 1564320,
+    "anon_kib": 1474700,
+    "threads": 78,
+    "fds": 197,
+    "cgroup_bytes": 1583185920
+  },
+  "archived": 15,
+  "published": 30,
+  "delivered": 45,
+  "finished": 1798651193.5328827,
+  "clean_stops": 2,
+  "redeliveries_after_restart": 0
+}

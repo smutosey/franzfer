@@ -1,0 +1,50 @@
+groups:
+  - name: franzfer
+    rules:
+      - alert: FranzferTargetDown
+        expr: up{job="franzfer"} == 0
+        for: 2m
+        labels: { severity: critical }
+        annotations:
+          summary: "{{ $labels.instance }} is unresponsive. Check the process and local collector."
+      - alert: FranzferNotReady
+        expr: (franzfer_ready == 0) * on(job,instance) group_left(cluster,route,node) franzfer_route_info
+        for: 2m
+        labels: { severity: critical }
+        annotations:
+          summary: "Route {{ $labels.route }} on {{ $labels.node }} is not ready. Check free space and the journal."
+      - alert: FranzferMissingRecipient
+        expr: |
+          franzfer_expected_subscription_info
+          unless on(cluster,route,sender,recipient,topic,group)
+          (franzfer_route_info{role="consumer"} and on(job,instance) (franzfer_ready == 1))
+        for: 5m
+        labels: { severity: warning }
+        annotations:
+          summary: "Subscriber {{ $labels.recipient }} is not ready for {{ $labels.route }}."
+      - alert: FranzferStalled
+        expr: |
+          (
+            ((franzfer_consumer_lag_records > 0) or (franzfer_backlog_files > 0))
+            and (time() - franzfer_last_progress_timestamp_seconds > 300)
+          ) * on(job,instance) group_left(cluster,route,node) franzfer_route_info
+        for: 5m
+        labels: { severity: warning }
+        annotations:
+          summary: "The queue on {{ $labels.node }} has stalled. Check lag and the age of the statistics."
+      - alert: FranzferWaitingForCoordinator
+        expr: franzfer_coordinator_waiting == 1
+        for: 1m
+        labels: { severity: warning }
+        annotations:
+          summary: "Client {{ $labels.instance }} is waiting for the coordinator. Check the broker and disk latency."
+      - alert: FranzferTelemetryDropped
+        expr: increase(franzfer_spans_dropped_total[5m]) > 0
+        labels: { severity: warning }
+        annotations:
+          summary: "OTLP events were dropped on {{ $labels.instance }}. Check the local collector and its load."
+      - alert: FranzferTopologyTruncated
+        expr: franzfer_subscriptions_omitted > 0
+        labels: { severity: warning }
+        annotations:
+          summary: "The list of expected subscribers for {{ $labels.instance }} is limited to 128 entries."

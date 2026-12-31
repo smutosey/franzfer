@@ -1,0 +1,13 @@
+test_archive_must_exist_and_match (test_snapshot.Recovery.test_archive_must_exist_and_match) ... ok
+test_busy_agent (test_snapshot.Recovery.test_busy_agent) ... ok
+test_no_overwrite (test_snapshot.Recovery.test_no_overwrite) ... ok
+test_no_wal_side_files (test_snapshot.Recovery.test_no_wal_side_files) ... ok
+test_only_delivered_moves_can_retire_source (test_snapshot.Recovery.test_only_delivered_moves_can_retire_source) ... ok
+test_reject_stale_journal (test_snapshot.Recovery.test_reject_stale_journal) ... ok
+test_reject_wrong_identity_and_corruption (test_snapshot.Recovery.test_reject_wrong_identity_and_corruption) ... ok
+test_roundtrip (test_snapshot.Recovery.test_roundtrip) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 7.244s
+
+OK

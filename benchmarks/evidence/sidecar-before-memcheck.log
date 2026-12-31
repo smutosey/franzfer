@@ -1,0 +1,42 @@
+==1== Memcheck, a memory error detector
+==1== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==1== Using Valgrind-3.19.0 and LibVEX; rerun with -h for copyright info
+==1== Command: /usr/bin/franzfer --config /config.toml init
+==1== 
+==1== 
+==1== HEAP SUMMARY:
+==1==     in use at exit: 25,756 bytes in 78 blocks
+==1==   total heap usage: 104,697 allocs, 104,619 frees, 23,616,807 bytes allocated
+==1== 
+==1== 960 bytes in 5 blocks are indirectly lost in loss record 4 of 7
+==1==    at 0x48417B4: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==1==    by 0x61868C: rd_kafka_q_new0 (in /usr/bin/franzfer)
+==1==    by 0x59CCDA: rd_kafka_new (in /usr/bin/franzfer)
+==1==    by 0x3A25B2: <rdkafka::client::Client<franzfer::kafka::ReaderContext>>::new (in /usr/bin/franzfer)
+==1==    by 0x469581: <franzfer::kafka::Reader>::open (in /usr/bin/franzfer)
+==1==    by 0x3FBDD6: franzfer::storage::init (in /usr/bin/franzfer)
+==1==    by 0x344D8D: franzfer::execute_one::{closure#0} (in /usr/bin/franzfer)
+==1==    by 0x3397BB: <tokio::runtime::park::CachedParkThread>::block_on::<franzfer::main::{closure#0}> (in /usr/bin/franzfer)
+==1==    by 0x46721D: franzfer::main (in /usr/bin/franzfer)
+==1==    by 0x43D1A2: std::sys::backtrace::__rust_begin_short_backtrace::<fn() -> core::result::Result<(), anyhow::Error>, core::result::Result<(), anyhow::Error>> (in /usr/bin/franzfer)
+==1==    by 0x42BF0C: std::rt::lang_start::<core::result::Result<(), anyhow::Error>>::{closure#0} (in /usr/bin/franzfer)
+==1==    by 0xA7B697: std::rt::lang_start_internal (in /usr/bin/franzfer)
+==1== 
+==1== 1,080 (120 direct, 960 indirect) bytes in 5 blocks are definitely lost in loss record 5 of 7
+==1==    at 0x48465EF: calloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==1==    by 0x61AFB8: rd_kafka_queue_new0 (in /usr/bin/franzfer)
+==1==    by 0x3A268E: <rdkafka::client::Client<franzfer::kafka::ReaderContext>>::new (in /usr/bin/franzfer)
+==1==    by 0x469581: <franzfer::kafka::Reader>::open (in /usr/bin/franzfer)
+==1==    by 0x3FBDD6: franzfer::storage::init (in /usr/bin/franzfer)
+==1==    by 0x344D8D: franzfer::execute_one::{closure#0} (in /usr/bin/franzfer)
+==1==    by 0x3397BB: <tokio::runtime::park::CachedParkThread>::block_on::<franzfer::main::{closure#0}> (in /usr/bin/franzfer)
+==1==    by 0x46721D: franzfer::main (in /usr/bin/franzfer)
+==1==    by 0x43D1A2: std::sys::backtrace::__rust_begin_short_backtrace::<fn() -> core::result::Result<(), anyhow::Error>, core::result::Result<(), anyhow::Error>> (in /usr/bin/franzfer)
+==1==    by 0x42BF0C: std::rt::lang_start::<core::result::Result<(), anyhow::Error>>::{closure#0} (in /usr/bin/franzfer)
+==1==    by 0xA7B697: std::rt::lang_start_internal (in /usr/bin/franzfer)
+==1==    by 0x4781F4: main (in /usr/bin/franzfer)
+==1== 
+==1== LEAK SUMMARY:
+==1==    definitely lost: 120 bytes in 5 blocks
+==1==    indirectly lost: 960 bytes in 5 blocks
+==1==      possibly lost: 64 bytes in 1 blocks

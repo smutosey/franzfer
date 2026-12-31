@@ -1,0 +1,111 @@
+{
+  "route": "restart5b0f8829d6a90a28",
+  "transfer": "633232e7c4d948ed9920e9ba3de54fc4",
+  "settings": {
+    "profile": "standard",
+    "journal_backend": "sqlite",
+    "process_durability": false,
+    "kafka_fetch_backoff_ms": 10,
+    "receive_workers": 1,
+    "move_on_delivery": true
+  },
+  "positions": {
+    "initialized": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 0
+    },
+    "after_kill": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 17
+    },
+    "before_lost_request": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 34
+    },
+    "before_restart": {
+      "data": 0,
+      "replay": 0,
+      "low": 0,
+      "high": 34
+    },
+    "after_delivery": {
+      "data": 34,
+      "replay": 0,
+      "low": 0,
+      "high": 34
+    },
+    "after_refetch": {
+      "data": 34,
+      "replay": 0,
+      "low": 0,
+      "high": 34
+    }
+  },
+  "binary_sha256": "d1606bcec8a99f352ad106bffa85d2366f1bcaee08c3488d533f0a88040542a1",
+  "signal": "SIGKILL",
+  "stage": {
+    "size": 524288,
+    "sha256": "c98514052ecdb251ec294da7393912a750c34da76b5347deea42982b2b0fe628"
+  },
+  "before_ready": {
+    "generation": 2,
+    "safe": 0,
+    "ack": 0,
+    "inbox": [],
+    "outbox": []
+  },
+  "lost_request": {
+    "signal": "SIGKILL",
+    "held": true,
+    "journal": {
+      "generation": 3,
+      "safe": 34,
+      "ack": 0,
+      "inbox": [
+        "READY"
+      ],
+      "outbox": [
+        [
+          "READY",
+          0
+        ]
+      ]
+    },
+    "staged": {
+      "size": 1048576,
+      "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+    }
+  },
+  "delivered": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  },
+  "recovered": {
+    "generation": 4,
+    "safe": 34,
+    "ack": 34,
+    "inbox": [
+      "DELIVERED"
+    ],
+    "outbox": [
+      [
+        "READY",
+        1
+      ],
+      [
+        "DELIVERED",
+        1
+      ]
+    ]
+  },
+  "refetched": {
+    "size": 1048576,
+    "sha256": "aa582119d27fd6cf224291048f07dffd7e271249ecf8d427051c92920f9aa7b5"
+  }
+}
