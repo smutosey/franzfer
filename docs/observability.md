@@ -1,7 +1,5 @@
 # Franzfer · route observability
 
-JVM source references use file names and line numbers from the [separate client archive](legacy-analysis.md).
-
 [Code](../crates/franzfer-agent/src/observe/mod.rs) · [Counters and HTTP](../crates/franzfer-agent/src/telemetry.rs) · [OTLP Export](../crates/franzfer-agent/src/observe/export.rs) · [Grafana Panel](../deploy/monitoring/franzfer.json) · [Prometheus Rules](../deploy/monitoring/franzfer.rules.yml)
 
 ## Configuration of one process
@@ -77,20 +75,18 @@ histogram_quantile(0.95,
 
 This is the operation time within the process. For end-to-end time, compare independent measurements from sender and receiver. In [panel](../deploy/monitoring/franzfer.json) there are separate graphs for p50, p95, and p99.
 
-## Metrics and JVM correspondence
+## Route metrics
 
-Source verification for [R6.9](../plan/release.md#r6-9). The table omits prefixes Micrometer JVM (`AppMetricsImpl.kt`) `kafka_client_` and [Prometheus Franzfer](../crates/franzfer-agent/src/telemetry.rs#L102) `franzfer_`. In JVM, common names `coroutines_*` and `files_failed` also have the role prefix `producer_` or `consumer_`. OTLP events and log lines are listed separately.
-
-| JVM metric or JVM log entry | What to check in Franzfer | Coverage and gaps |
-|---|---|---|
-| `build_info`, `producer_info`, `consumer_info` | [`build_info`, `route_info`, `edge_info`, `expected_subscription_info`](../crates/franzfer-agent/src/observe/mod.rs) | Version, role, instance, and relationships are visible. Paths, mask, and schedule in tags are not included. |
-| `producer_files_in_queue`, traversal and readiness of file (`FileSendingServiceImpl.kt#L63`) | [`backlog_files`, `backlog_nonempty_seconds`](../crates/franzfer-agent/src/send.rs), phase `sender_capture` | Only known jobs and non-empty queue time. No age of the oldest file and file-by-file log filtering. |
-| `producer_files_sent`, result of sending and removal (`FileSendingServiceImpl.kt#L173`) | [`published_total`, `published_bytes_total`](../crates/franzfer-agent/src/send.rs), log `published` | Publications, including duplicates. There is no separate event for source cleanup. |
-| Getting a part, writing to tmp and checking the size (`FileReceivingServiceImpl.kt#L43`) | [OTLP](../crates/franzfer-agent/src/observe/mod.rs#L328) `begin`, `first_chunk`, `end`, phases `assembly_write`, `assembly_sync`, `assembly_hash` | For a composite file, only the first part is visible in the trace. There is no per-segment log. |
-| `consumer_files_received`, delivery (`FileReceivingServiceImpl.kt#L127`) and archiving (`FileServiceImpl.kt#L99`) | [`delivered_total`, `delivered_bytes_total`, log events `archive_copy`, `delivered`, `archived`](../crates/franzfer-agent/src/receive.rs#L277) | Copying, delivery and recording the archive are separate events. The receiving application tracks its own processing. |
-| `coroutines_active`, `coroutines_duration`, `coroutines_completed` | [`phase_active`, `phase_duration_seconds`, `phase_calls_total`](../crates/franzfer-agent/src/telemetry.rs#L102) | Operations are measured by phase. One file generates multiple calls, including failed ones. |
-| `coroutines_failed`, `files_failed`, copy error (`FileReceivingServiceImpl.kt#L140`) | [`file_errors_total`, log event `file_failed`](../crates/franzfer-agent/src/observe/files.rs), [`session_errors_total`, `restarts_total`, log events `paused`, `recovered`](../crates/franzfer-agent/src/observe/mod.rs#L380) | Operation errors belong to a transfer. Pauses and retry delays apply to the entire session. |
-| Start of commit (`FileReceivingServiceImpl.kt#L153`) | Phase `kafka_commit`, [logs `coordinator_wait`, `coordinator_wait_ended`](../crates/franzfer-agent/src/kafka/coordinator.rs) | Coordinator expectations are visible. Completion of waiting does not prove success of commit for a specific file. |
+| What to check in Franzfer | Coverage and gaps |
+|---|---|
+| [`build_info`, `route_info`, `edge_info`, `expected_subscription_info`](../crates/franzfer-agent/src/observe/mod.rs) | Version, role, instance, and relationships are visible. Paths, mask, and schedule in tags are not included. |
+| [`backlog_files`, `backlog_nonempty_seconds`](../crates/franzfer-agent/src/send.rs), phase `sender_capture` | Only known jobs and non-empty queue time. No age of the oldest file and file-by-file log filtering. |
+| [`published_total`, `published_bytes_total`](../crates/franzfer-agent/src/send.rs), log `published` | Publications, including duplicates. There is no separate event for source cleanup. |
+| [OTLP](../crates/franzfer-agent/src/observe/mod.rs#L328) `begin`, `first_chunk`, `end`, phases `assembly_write`, `assembly_sync`, `assembly_hash` | For a composite file, only the first part is visible in the trace. There is no per-segment log. |
+| [`delivered_total`, `delivered_bytes_total`, log events `archive_copy`, `delivered`, `archived`](../crates/franzfer-agent/src/receive.rs#L277) | Copying, delivery and recording the archive are separate events. The receiving application tracks its own processing. |
+| [`phase_active`, `phase_duration_seconds`, `phase_calls_total`](../crates/franzfer-agent/src/telemetry.rs#L102) | Operations are measured by phase. One file generates multiple calls, including failed ones. |
+| [`file_errors_total`, log event `file_failed`](../crates/franzfer-agent/src/observe/files.rs), [`session_errors_total`, `restarts_total`, log events `paused`, `recovered`](../crates/franzfer-agent/src/observe/mod.rs#L380) | Operation errors belong to a transfer. Pauses and retry delays apply to the entire session. |
+| Phase `kafka_commit`, [logs `coordinator_wait`, `coordinator_wait_ended`](../crates/franzfer-agent/src/kafka/coordinator.rs) | Coordinator expectations are visible. Completion of waiting does not prove success of commit for a specific file. |
 
 ### How to distinguish a link, download, delivery, and archive
 

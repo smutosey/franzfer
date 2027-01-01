@@ -51,4 +51,4 @@ The [Linux checks](../../tools/check/check.sh) passed formatting, Clippy, depend
 
 **Operational limits.** Back up a stopped SQLite route before upgrading. The schema migrates to version 5. Earlier binaries cannot open the migrated journal. Verified-original binding is limited to Kafka-only SQLite FULL. A route without persistent history cannot use that evidence after losing its journal. The private spool and immutable ready-input contract still apply. The byte quota cannot bound the number of empty files. Monitor free space and file counts. This review preceded the [0.1.0 Windows checks](release-0.1.0.md). Hosted GitHub jobs are tracked separately.
 
-[Matched JVM and Franzfer runs](../../benchmarks/review-many.md) use distinct hashes for the builds before and after this review.
+[Franzfer load tests](../../benchmarks/review-many.md) use distinct hashes for the builds before and after this review.

@@ -17,12 +17,17 @@
 <p align="center">
   <a href="#try-a-route">Quick start</a> ·
   <a href="#how-files-move">How it works</a> ·
-  <a href="#memory-use">Memory</a> ·
+  <a href="#performance">Benchmarks</a> ·
+  <a href="#kubernetes-sidecar">Sidecar</a> ·
   <a href="deploy/README.md">Deploy</a> ·
   <a href="#project-guide">Docs</a>
 </p>
 
-Franzfer connects applications that exchange files through directories. Your application closes a file and renames it into the input directory. Franzfer publishes it to Kafka. Each subscriber verifies the bytes and delivers the file to its own directory. Subscribers can catch up independently while Kafka retains the records.
+Publish a file once. One Franzfer client can archive it while another hands it to a processing application. Each reads at its own pace, using a separate Kafka consumer group. Your application only needs a directory.
+
+**A final filename means the file is complete.** With the standard move profile, Franzfer assembles and verifies the file privately before making its name visible. A directory watcher can open it immediately.
+
+[**1,000 × 1 MiB in 23.19 s**](#performance) · **20.9 MiB** sender peak RSS · **51.4 MiB** receiver peak RSS. One local Kafka run with mutual TLS, SQLite FULL and one receiver.
 
 > [!IMPORTANT]
 > **Franzfer 0.1.0 · Lab evaluation.** Start with Kafka, SQLite FULL and move on delivery. Read the [0.1.0 release notes](CHANGELOG.md) and [local and hosted verification report](docs/validation/release-0.1.0.md). Review [recovery limits](docs/validation/rust-review.md), [security notes](docs/validation/security-review.md) and [site checks](plan/optional-validation.md) before deployment. S3 work is paused.
@@ -31,14 +36,29 @@ Franzfer [connects to Kafka over TLS](crates/franzfer-agent/src/kafka.rs) with a
 
 ## How files move
 
-### Kafka carries the bytes
-
-An archive and a gateway subscribe to the same file stream. The sender publishes the file once, in one record or a sequence of chunks. Each receiver reads from its own Kafka consumer group and checks the file size and SHA-256 digest.
-
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/kafka.svg">
-  <img src="docs/images/kafka.gif" width="100%" alt="A sender splits a file into Kafka records. The archive and gateway read the records independently, verify the file and deliver it to their own folders.">
+  <img src="docs/images/kafka.gif" width="100%" alt="One Franzfer client sends a file through Kafka. Two Franzfer clients verify independent copies for archiving and processing.">
 </picture>
+
+### From a file to Kafka records and back
+
+1. **Capture.** Close the file and rename it into the input directory. The sender moves it into [private storage](crates/franzfer-agent/src/fs.rs#L406-L411) and computes its size and SHA-256.
+2. **Split.** If the encoded file and its metadata fit in `max_record_bytes` (768 KiB by default), the sender writes one `Inline` record. Otherwise it sends `Begin` with the manifest, numbered `Chunk` records in order, then `End` with the count and digest. Each chunk carries up to `chunk_bytes` (512 KiB by default). Only the last can be shorter.
+3. **Reassemble.** Each receiver tracks the parts for that publication in private storage. It checks that every part is present and verifies the total length and SHA-256. An incomplete transfer stays out of the final directory.
+4. **Publish the filename.** On the same filesystem, [Linux renames without replacement and Windows creates a hard link](crates/franzfer-agent/src/fs.rs#L251-L270) to the finished file before removing its private name. An existing destination blocks publication. This handoff applies to one file at a time. It does not confirm that an application processed it.
+
+For example, **1 MiB becomes four records on one partition** with the [standard settings](crates/franzfer-agent/src/settings.rs#L140-L141).
+
+```text
+Begin (size, SHA-256, 2 parts) → Chunk 0 (512 KiB) → Chunk 1 (512 KiB) → End
+```
+
+[Sender](crates/franzfer-agent/src/send.rs) · [Receiver](crates/franzfer-agent/src/assembly.rs) · [Recovery and duplicate handling](docs/recovery.md)
+
+### Kubernetes sidecar
+
+Run Franzfer alongside an application that already watches a folder. The [example Pod](deploy/sidecar/pod.yaml) gives the application access to the exchange directory while the sidecar owns the private state and Kafka credentials. Use one active owner per route and keep state and exchange on the same persistent filesystem. [Sidecar setup and storage checks](deploy/sidecar/README.md)
 
 <details>
 <summary>Optional S3 storage · development paused</summary>
@@ -110,27 +130,22 @@ franzfer --config routes.toml run
 
 [Kafka tuning](docs/kafka-options.md) · [Archiving](docs/archive.md) · [Metrics and traces](docs/observability.md) · [Kubernetes sidecar](deploy/sidecar/README.md)
 
-## Memory use
+## Performance
 
-In [seven local runs of the Q4–Q7 build](benchmarks/q4-q7.md#local-release-comparison), the median sampled peak RSS was **20.6 MiB for the sender** and **36.9 MiB for the receiver**. Each run transferred ten 1 MiB files after warm-up, using SQLite FULL, move on delivery and receipts off. Each client had two CPUs and a 2 GiB limit. These measurements describe a short workload on an earlier build.
+One warmed run per configuration, **1,000 files of 1 MiB**, one sender and one receiver. The pair and observer shared 2 CPUs and 2 GiB. Every final file matched the source. Times include reading and hashing the output.
 
-In the [K51 Kafka test](benchmarks/k51.md#matched-load-check), the sender and receiver transferred **1,000 files of 1 MiB each**. Their median peak process RSS was **22.14 MiB** and **59.30 MiB**, respectively. The receiver’s median cgroup memory peak was **1,083.18 MiB**. Size containers using cgroup measurements. The [measurement code](benchmarks/runner/client_usage.py) reads both values, and the [two runs of build `336d10f8`](benchmarks/evidence/k51-trials.jsonl) supply the medians.
+| Client | Kafka link | Seconds | MiB/s | Pair CPU s | Peak RSS MiB, send / receive | Early reads¹ |
+|---|---|---:|---:|---:|---:|---:|
+| Franzfer 0.1.0 | mTLS | 23.19 | 43.13 | 9.97 | 20.9 / 51.4 | 0 |
+| OpenMSIStream 1.8.8 | mTLS | 72.84 | 13.73 | 18.98 | 82.0 / 73.2 | 959 |
+| OpenMSIStream 1.8.8 | Plaintext | 70.84 | 14.12 | 17.66 | 66.9 / 65.9 | 934 |
+| StreamSend 2025-08-15 | Plaintext | 38.54 | 25.95 | 7.14 | 35.8 / 161.6 | 0 |
 
-<details>
-<summary>Earlier comparison with the Kotlin/JVM client</summary>
+¹ Number of distinct final paths where a read returned an unexpected length or digest before a successful read. Some tools expose work in progress. This measures what a directory watcher could observe. **No files were lost in these runs.**
 
-In a separate [Linux benchmark](benchmarks/native-many.md), one sender and one receiver transferred **1,000 files of 1 MiB each** over Kafka. The table shows the median peak resident memory of each process across three runs, including warm-up.
+Compare rows within the same transport. Franzfer finished the mTLS batch sooner, while OpenMSIStream produced the first verified file sooner (0.21 s vs 1.80 s). StreamSend used the least client CPU in the plaintext pair. Client defaults, publication semantics and packaging differ. A single run cannot establish typical performance or a container memory limit.
 
-| Client | Sender | Receiver |
-|---|---:|---:|
-| Franzfer with SQLite FULL | 24.9 MiB | 58.5 MiB |
-| Original Kotlin/JVM client | 521.3 MiB | 678.6 MiB |
-
-These figures describe this workload. They exclude the broker and are not container memory limits. The JVM client archived files at both ends. Franzfer moved the received files without an extra archive copy. To reproduce the figures, filter the [CSV](benchmarks/evidence/report-facts.csv) to `native-many`, group by client and divide each median peak RSS in KiB by 1,024. See [test conditions](benchmarks/report-facts.md) and [all results](benchmarks/native-many-results.md).
-
-</details>
-
-[Five workloads](benchmarks/runner/README.md) · [JVM comparison](benchmarks/grouped.md) · [Stage timings](benchmarks/stages.md) · [SQLite and Valkey](benchmarks/journal-choice.md) · [Kafka and S3 trials](benchmarks/evidence/series.md) · [JVM integrity findings](benchmarks/integrity.md) · [Performance analysis](benchmarks/performance.md)
+[Method, versions and limitations](benchmarks/clients.md) · [Raw samples](benchmarks/evidence/clients.jsonl) · [Container memory and page cache](benchmarks/k51.md#matched-load-check)
 
 ## Names and compatibility
 
@@ -160,10 +175,5 @@ These figures describe this workload. They exclude the broker and are not contai
 | [Deployment](deploy/README.md) · [Test packages](docs/offline.md) | Windows, Linux and Kubernetes |
 | [Acceptance tests](tests/README.md) | Protocol, integrity and failure recovery |
 | [Benchmarks](benchmarks/README.md) | Transfer times, CPU and memory use |
-| [Original Kafka client](docs/legacy-analysis.md) | Legacy behavior, risks and source references |
 
 [Brand kit and design notes](DESIGN.md)
-
-### Local reference client
-
-The optional [legacy comparison](docs/legacy-analysis.md) requires a separate local copy of the reference client. Check the archive checksum before extracting it into the Git-excluded `kafka-client-master/` directory. Keep the reference client on separate Kafka topics.

@@ -14,5 +14,3 @@ Set this option in a **sender** section. For a single sender use `FRANZFER__SKIP
 ## Verification
 
 Run `python -B benchmarks/runner/replay_control.py --empty` on the configured smokec lab. The [runner](../benchmarks/runner/replay_control.py) first enables the filter, verifies that the source remains and checks SQLite for zero transfers. It restarts with the default policy, using the same journal and input. The [result](../benchmarks/evidence/k51-empty.json) records the empty SHA-256, zero-length spool and archive, one delivery per receiver, one directed replay to archive and no repeat file after either receiver restarts. The temporary placeholder remains untouched. Flat and recursive scans, pending files and environment parsing are covered by [scan tests](../crates/franzfer-agent/src/send/scan_tests.rs) and [settings tests](../crates/franzfer-agent/src/settings/tests.rs).
-
-During migration, review the legacy JVM sender in the original distribution, `FileSendingServiceImpl.kt`, function `checkFileForReadyToSend`. Its readiness check attempts to delete a zero-length file and returns false. Neither Franzfer policy deletes an input solely because it is empty.

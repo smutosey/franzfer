@@ -1,7 +1,5 @@
 # What does the original JVM client do?
 
-JVM source references use file names and line numbers from the [separate client archive](../docs/legacy-analysis.md).
-
 The analysis used a local copy of the original Kotlin sources. Only the diagnostic probe is included here. Parameters are taken from [Lab Run A, lines 78–107](runner/legacy.py#L78) with [one partition and one replica](runner/legacy.py#L35). cron values and timeout set the schedule and wait limit. Based on them, actual delays cannot be computed.
 
 ## Sender A

@@ -1,7 +1,5 @@
 # Kafka and the Franzfer journal confirm delivery.
 
-JVM source references use file names and line numbers from the [separate client archive](../docs/legacy-analysis.md).
-
 **The group offset indicates from where to continue reading the partition.** It does not contain the result of a specific file delivery. If the receiving application takes a file immediately after it appears, an empty directory is compatible with two events: the file has not yet been issued or it has already been taken. Without external confirmation, these events cannot be distinguished by the directory contents.
 
 ## Original JVM client

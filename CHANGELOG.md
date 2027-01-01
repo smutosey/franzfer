@@ -19,4 +19,4 @@ The example sets `receipts = false`. Omitting the setting preserves the compatib
 
 ### Upgrading an evaluation route
 
-Stop all owners and back up the complete instance before opening existing state. Opening a supported older SQLite journal upgrades it to schema 5, even during diagnostics. Follow the [upgrade and rollback procedure](docs/recovery.md#upgrading-an-existing-sqlite-route). A [namespace change](docs/cli.md#kafka-namespace-migration) or [move from the JVM client](docs/migration.md) needs a separate cutover.
+Stop all owners and back up the complete instance before opening existing state. Opening a supported older SQLite journal upgrades it to schema 5, even during diagnostics. Follow the [upgrade and rollback procedure](docs/recovery.md#upgrading-an-existing-sqlite-route). Plan a [separate cutover](docs/migration.md) for a [namespace change](docs/cli.md#kafka-namespace-migration).

@@ -25,5 +25,5 @@ The [current board](plan/board.md) defines the development queue. The [original 
 | [R4 · Kafka](plan/kafka.md#r4-1) | 11 | First end-to-end delivery to two recipients via Kafka with position checks and targeted retry verification |
 | [R5 · S3](plan/s3.md#r5-1) | 8 | Paused. Claim Check, multipart uploads, recovery, automatic transport selection and lifecycle policy |
 | [R6 · Distribution](plan/release.md#r6-1) | 9 | CLI, diagnostics, Windows and Linux services, OCI, Helm, offline bundle, recovery and [route observability](plan/release.md#r6-9) |
-| [R7 · Acceptance](plan/release.md#r7-1) | 5 | Independent observer, failure scenarios, migration rehearsal and comparison of Kotlin/JVM, Rust Kafka and Rust S3 |
-| [R8 · Operation and compatibility with JVM](plan/operations.md) | 12 | Archive, multiple instances, sidecar, telemetry, schedules, long-duration load, Valkey, log comparison and pair readiness after startup |
+| [R7 · Acceptance](plan/release.md#r7-1) | 5 | Independent observer, failure scenarios, migration rehearsal and Kafka and S3 measurements |
+| [R8 · Operation](plan/operations.md) | 12 | Archive, multiple instances, sidecar, telemetry, schedules, long-duration load, Valkey, log comparison and pair readiness after startup |

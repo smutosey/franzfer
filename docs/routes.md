@@ -98,19 +98,3 @@ In PowerShell, for example, use `$env:FRANZFER__INSTANCES__SEND_REPORTS__EXCHANG
 | `scan_interval_ms`, `poll_timeout_ms` | 1–3 600 000 and 1–1 000 ms respectively. Both default to 100 ms |
 | `[consumer]`, `[producer]` | In env, property names are replaced with underscores. The list of allowed parameters and commit, TLS, and receipt verification are described [here](kafka-options.md) |
 | `[store]` | For example, `FRANZFER__STORE__BUCKET`. In `access_env` and `secret_env` the names of individual variables with credentials are specified |
-
-## Switch from JVM
-
-The [legacy client comparison](legacy-analysis.md) covers `ProducerProperty`, `ConsumerProperty` and `ApplicationProperty` in the original JVM distribution.
-
-| JVM | Franzfer |
-|---|---|
-| list-producer, list-consumer | Named instances, separate directories and subscriber groups |
-| pathToDirForMonitoring, pathFromCopyFile | `exchange` corresponding role |
-| pathFromTmpFile | Private build inside `state` |
-| pathTemplateArchiveDirectory | `sender_archive_dir` and `archive_dir` select archive roots. Kafka-only SQLite FULL supports [UTC date directories](archive.md) with `archive_layout = "utc_ymd"`. Arbitrary templates are unsupported |
-| topicName, property | Topics are extracted from `route` via the protocol. librdkafka parameters are set separately. |
-| chunkSize, fileProcessingQueueSize | `chunk_bytes`, `capture_batch_files`, `capture_batch_bytes`, and parallelism limits |
-| timeoutPool, cronStrForListener, cronStrForMonitoring | `poll_timeout_ms`, `scan_interval_ms` and one [daily UTC capture window](scanning.md#daily-capture-window-by-utc) on a Kafka-only sender. Cron schedules are unsupported |
-| regexToFindFilesInDir, viewSubFolders | [Filters and recursion](scanning.md). Check expression compatibility with the Rust regex syntax |
-| overrideFiles | The receiver preserves an existing destination file. Resolve conflicting names before resuming delivery |

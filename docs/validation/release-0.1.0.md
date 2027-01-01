@@ -15,7 +15,7 @@ A clean source export passed the [wire fixture check](../../tests/wire/generate.
 
 ## Installation and delivery
 
-1. **Debian.** Installed the [DEB](../../deploy/linux/build-deb.sh) in a disposable container with networking disabled. Checked the system user, directory permissions, service unit, installed version and example with `check-config` as `franzfer`. The installed executable SHA-256 matches the final build in the [JVM run data](../../benchmarks/evidence/review-many.jsonl).
+1. **Debian.** Installed the [DEB](../../deploy/linux/build-deb.sh) in a disposable container with networking disabled. Checked the system user, directory permissions, service unit, installed version and example with `check-config` as `franzfer`. The installed executable SHA-256 matches the final build in the [Linux run data](../../benchmarks/evidence/review-many.jsonl).
 2. **Windows.** Extracted the ZIP, verified the package manifest and ran the included receiver configuration through `check-config`. All 19 [installer checks](../../deploy/windows/test-offline.ps1) passed in an unelevated PowerShell session with `-WhatIf`, including Unicode paths, DLL validation, ACL planning, invalid journals and overlapping directories. The ZIP requires the x64 Visual C++ runtime (`VCRUNTIME140.dll`).
 3. **Windows to Windows, receipts on.** Ran the [Kafka integration test](../../crates/franzfer-agent/tests/kafka_e2e.rs) separately with a new three-partition route on the local mTLS broker. The release executable matched the ZIP by SHA-256. Two subscribers each received three files. The test inspected Kafka records, verified targeted replay and found no duplicate after restart.
 4. **Debian to Windows, receipts off.** Adapted the bundled [sender](../../deploy/linux/franzfer.toml.example) and [receiver](../../deploy/windows/franzfer.toml.example) to a fresh route with three partitions, local certificates, broker and paths. Ran `init` and `run --once` on each side. The Linux service user sent files of 0, 257 and 1,048,593 bytes. Byte `i` was `i % 256` starting at zero. The extracted Windows receiver delivered all three with matching SHA-256. After pickup and restart the only directory entry was the ownership marker `.franzfer.lock`. The initial check for a completely empty directory flagged this marker. Rechecking for payloads confirmed zero repeated files.
@@ -27,7 +27,7 @@ The packages were refreshed after the local CI runs to include the final Debian 
 - [Windows](../../deploy/windows/README.md) has no verified directory flush barrier for power loss. An installer dry run does not exercise the Service Control Manager. Check runtime DLLs, permissions, service startup and shutdown on the destination system.
 - [Debian](../../deploy/linux/README.md) installation was tested in a disposable Debian 12.15 build container with dependencies already installed. Systemd boot and automatic restarts were outside this test.
 - Offline configuration checks cover syntax and feature availability. They do not authenticate to an external Valkey server or verify broker ACLs. See [separate Valkey results](valkey.md).
-- The [JVM comparison](../../benchmarks/review-many.md) is historical performance evidence for the Linux executable. It does not measure Windows performance.
+
 - Local packages are unsigned. SHA-256 checks detect differences from the supplied manifest. Verify the origin of the manifest separately. Hosted checks are recorded below.
 
 ## GitHub Actions

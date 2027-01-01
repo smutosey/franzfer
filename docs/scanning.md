@@ -62,7 +62,7 @@ The window allows capture on each pass. The exact start time depends on `scan_in
 
 - From `site/day/DOC_20261231_1.enc` the receiver sees only `DOC_20261231_1.enc`. Subdirectories remain with the sender. The mask is applied to the entire filename without path. By default, case sensitivity is enabled.
 - If both filters are specified, a match with one of the suffixes **and** a match with the expression is required. An empty array disables suffix checking. To disable the regular expression, remove the field. An empty expression, syntax error, and exceeding limits result in a load failure.
-- Uses Rust `regex` syntax. For mask porting to JVM, verify compatibility on sample names. For example, `[0-9]+` accepts only ASCII digits. In the [configuration loader](../crates/franzfer-agent/src/config.rs), the template length is limited to 1024 bytes, with `size_limit` and `dfa_size_limit` each set to 1 MiB.
+- Uses Rust `regex` syntax. When porting a mask from another regex engine, verify compatibility on sample names. For example, `[0-9]+` accepts only ASCII digits. In the [configuration loader](../crates/franzfer-agent/src/config.rs), the template length is limited to 1024 bytes, with `size_limit` and `dfa_size_limit` each set to 1 MiB.
 - Names starting with a dot, files ending with `.tmp` and `.part` are skipped. Publish the final file atomically renamed in the same directory. Do not modify it or reuse its name while it is being processed.
 
 ## Conditions for safe traversal

@@ -44,7 +44,7 @@ Use a new directory and specify sizes in bytes. The CLI writes SHA-256 and recip
 
 The retained development lab exposes [Kafbat](http://127.0.0.1:8080/) only on the Docker host. This is a local installation. A fresh lab does not automatically start a UI. See the [verification record](../../docs/validation/local-lab.md).
 
-Open **Franzfer → Topics** and search for `franzfer.v1.data.bench`, or open **JVM → Topics** and search for `legacy.synthetic`. Pick a topic with retained records, open **Messages** and select the earliest offset. Franzfer frames carry binary data. A text viewer can display unreadable bytes. Reading a frame does not reconstruct an entire file.
+Open **Franzfer → Topics** and search for `franzfer.v1.data.bench`. Pick a topic with retained records, open **Messages** and select the earliest offset. Franzfer frames carry binary data. A text viewer can display unreadable bytes. Reading a frame does not reconstruct an entire file.
 
 The UI has no local login. Other processes and users on the host can read test messages. Keep real files and credentials out of this lab. Do not forward the UI port. Both brokers use an isolated mTLS listener on port 9095 inside Docker. The UI credentials under ignored `.local/kafbat` are separate from the broker admin credentials.
 

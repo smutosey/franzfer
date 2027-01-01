@@ -1,7 +1,5 @@
 # Franzfer · R6 and R7. Delivery, operation, and acceptance
 
-JVM source references use file names and line numbers from the [separate client archive](../docs/legacy-analysis.md).
-
 [Plan](../ROADMAP.md) · [Packages](../crates/README.md) · [Supply](../deploy/README.md) · [Architecture](../docs/architecture.md) · [Recovery](../docs/recovery.md) · [KFTP/1](../protocol/README.md)
 
 [Card statuses](board.md). Access to R6 requires complete R4 and R5 targets, D0 results, and a list of verified profiles from [stack audit](../docs/stack.md). R7 accepts a specific R6 build with checksums. Denoting R6 or R7 without a task number means completion of all cards in the stage.
@@ -106,7 +104,7 @@ Depends on R6.4, R6.5, R6.6, R6.7.
 
 Depends on R6.3. Separate task for implementation after performance investigation.
 
-- **Compare with JVM.** Create a correspondence table of old client metrics (`AppMetricsImpl.kt`) and send/receive logs (`core/filehandling/impl`). Preserve the ability to distinguish between multiple producers and consumers. Describe launching multiple routes on a single node, isolating their configurations, states, and failures, and instance identity after restart.
+- Review [metric coverage](../docs/observability.md) for each route.
 - **Build a map.** Export stable instance, route, logical source, producer, topic, group, consumer, and destination attributes from Prometheus. Export connection configuration even with zero traffic. Separate expected and active connections, multiple groups per topic and multiple instances per group. Provide Grafana Node Graph import panel, queries, and sample map. For S3, show link transfer and actual load separately.
 - **Measure each segment.** File and byte counters, errors, duplicates, queue and its age, lag, time of last progress, waiting for coordinator and acknowledgments, disk and journal status. Histograms of capture, synchronization, publication, read, build, SHA, delivery, commit, and receipt latencies. Separate p50/p95/p99 panels, hang alerts, and on-call instructions.
 - **Link traces and logs.** Trace one transfer through Kafka to each subscriber and receipt, including chunk, S3, retry, replay, and refetch. Design context migration from OpenTelemetry, event sampling, and volume limiting for large files. Enable transition from Grafana to trace and associated logs. Output modes — readable text for operator and structured JSON. For errors, specify role, stage, secure identifier, cause, affected delivery, next attempt, and operator action. Show incident start and end, suppress duplicate messages. Provide examples of normal transfer, coordinator failure, and recovery.
@@ -145,8 +143,8 @@ Depends on R7.1.
 
 Depends on R7.2.
 
-- **Input.** R7.2, [original kafka-client](../docs/legacy-analysis.md), verified JAR or reproducible build from a synchronized archive. **Files.** `tests/migration/`, `docs/migration.md`. Do not modify the original copy.
-- **Operation.** Record ZIP and JAR hashes, JDK version, and anonymized settings. Prepare new topics and groups `franzfer.v1.*`. Compare independent copies of the same set across different input and output directories. On the application blueprint, stop inflow, terminate the old queue, verify issued files against the registry, and mark the ownership change boundary. Start Franzfer only after disabling the old scanner. On rollback, stop Franzfer and re-present to the old system only those proven non-issued originals. Isolate contentious cases. Do not transfer offsets between different protocols.
+- **Input.** R7.2 and the [cutover checklist](../docs/migration.md).
+- **Operation.** Record artifact hashes, runtime versions, and anonymized settings. Prepare new topics and groups `franzfer.v1.*`. Compare independent copies of the same set across different input and output directories. On the application blueprint, stop inflow, terminate the old queue, verify issued files against the registry, and mark the ownership change boundary. Start Franzfer only after disabling the old scanner. On rollback, stop Franzfer and re-present to the old system only those proven non-issued originals. Isolate contentious cases. Do not transfer offsets between different protocols.
 - **Verification.** `python3 tests/migration/rehearse.py --profile .local/legacy.toml --cases shadow,cutover,rollback,uncertain`. Each file has exactly one responsible route and a confirmed outcome either explicitly recorded or explicitly registered uncertainty. No scanner deletes another's input.
 - **Deliverables.** Passport A, route mapping table, switching boundary, rollback procedure, and distribution verification. Mark A and migration as blocked without verified JAR. Proceed only with independent series B/C.
 
@@ -157,7 +155,7 @@ Depends on R7.2.
 Depends on R7.1, R7.2. For A additionally R7.3.
 
 - **Inputs.** R7.1–R7.2, plus the R7.3 environment record for A. **Files.** `benchmarks/runner/`, `benchmarks/profiles/` and local `benchmarks/results/`.
-- **Work.** Implement [methodology](../benchmarks/README.md) without adding a generator to production dependencies. A — unchanged Kotlin/JVM, B and C — the same binary with S3, forcibly set to `kafka_only` and `s3_only`. Conduct a pilot, warm-up, series with order permutations by seed, separate standard and emergency runs. Track cost by role, including S3 and brokers. Measure all variants at a single external point. Do not compare Franzfer receipts with internal A counters.
+- **Work.** Implement [methodology](../benchmarks/README.md) without adding a generator to production dependencies. B and C — the same binary with S3, forcibly set to `kafka_only` and `s3_only`. Conduct a pilot, warm-up, series with order permutations by seed, separate standard and emergency runs. Track cost by role, including S3 and brokers. Measure all variants at a single external point.
 - **Verification.** `python3 benchmarks/runner/run.py --profile .local/bench.toml --variants A,B,C --phase pilot`, then with `--phase main` and `--phase failures`. Explicitly omit A by passing `--variants B,C`. Perform at least five independent repetitions of the main series at the point, verify binary consistency between B/C, ensure no directory, topic, or prefix overlap, account for timeouts and duplicates.
 - **Deliverables.** Local primary events and metrics by run_id, test environment profile, coverage matrix, and exception reasons. Do not publish internal addresses, secrets, or file contents.
 

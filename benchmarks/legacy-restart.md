@@ -1,7 +1,5 @@
 # What restores the original JVM client
 
-JVM source references use file names and line numbers from the [separate client archive](../docs/legacy-analysis.md).
-
 [Scenario](runner/legacy_restart.py) · [Results and checksums](evidence/legacy-restart.json) · [Reading on delivery](evidence/scaling-visibility.jsonl)
 
 **Conclusion.** Reassembly works if all previously confirmed parts are indeed written to the surviving temporary file. The original receiver may fix the Kafka offset even in case of failure to write to tmp. During subsequent tail writing, the length is insufficient for fullness verification.

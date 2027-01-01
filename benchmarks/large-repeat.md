@@ -1,7 +1,5 @@
 # Kafka · three files of 1 GiB each after compression VHDX
 
-JVM source references use file names and line numbers from the [separate client archive](../docs/legacy-analysis.md).
-
 [File measurements, resources, and stages](large-repeat-results.md) · [JSONL Summary](evidence/large-repeat.jsonl) · [Events, manifests, and traces](evidence/large-repeat) · [Recomputation](runner/large_report.py)
 
 **Best time in this series with SQLite FULL with move on delivery and Fetch 4160 KiB.** Three files passed verification in 58.798 s, or 52.25 MiB/s. In the first JVM run, the same hashes matched in 156.781 s. The ratio 156.781 / 58.798 ≈ 2.67. In the second JVM run, only two hashes matched by the end of observation. Speed comparison refers to the first JVM run. Both JVM runs failed strict output verification.

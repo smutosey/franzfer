@@ -1,7 +1,5 @@
 # Integrity check of the original kafka-client
 
-JVM source references use file names and line numbers from the [separate client archive](../docs/legacy-analysis.md).
-
 The study is limited to synthetic traffic from a single test environment. It does not confirm the presence of incidents in previously operational systems. Disk file measurements were taken; there is no evidence of business operation execution.
 
 ## 1000 files of 1 MiB

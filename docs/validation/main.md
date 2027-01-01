@@ -38,7 +38,7 @@ Static assignment remains the primary option. [Managed assignment](../kafka-opti
 | OCI, K49 | [Image](../../benchmarks/evidence/k49-oci.json), [layers](../../benchmarks/evidence/k49-layers.json), [sidecar](../../benchmarks/evidence/k49-side.json) | df98764b. Includes restart and conflict exercises. 51 publications, 77 deliveries, 26 verified sender archives, zero repeat deliveries after restart. |
 | Observability | [Collector](../../benchmarks/evidence/k48-side.json), [Prometheus and Grafana](../../benchmarks/evidence/k48-monitoring.json), [memory](memory.md) | Grafana checks use a snapshot of five sources. 16 panel queries were executed, panel 2 has zero rows, 7 rules passed tests. Graph dynamics upon owner change are not yet accepted |
 | Services and backup | [systemd](tasks/R6.4.md), [Windows](tasks/R6.5.md), [Helm](tasks/R6.7.md), [backups](../../benchmarks/evidence/k48-release.log) | Without Windows SCM registration, system DEB installation, Kubernetes with CSI, and recovery in the second VM |
-| Comparison and migration | [Previous JVM and Rust measurements](../../benchmarks/native-many.md), [startup check](../../benchmarks/startup.md), [independent observer](../../benchmarks/evidence/k48-acceptance.log), [replication](tasks/R7.3.md) | The [live lab rollback](../../benchmarks/evidence/k60-migration.json) used a simulated recipient application. JVM and Franzfer protocols and guarantees differ. There are no results of real switching and control series in the target network |
+| Cutover | [Observer](../../benchmarks/evidence/k48-acceptance.log) and [rollback](tasks/R7.3.md) | The recipient application was simulated. Validate ownership and rollback on the target network. |
 
 ## Actions in case of failure
 

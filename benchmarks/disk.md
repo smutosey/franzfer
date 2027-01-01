@@ -1,7 +1,5 @@
 # Kafka, disk synchronization and large transfers
 
-JVM source references use file names and line numbers from the [separate client archive](../docs/legacy-analysis.md).
-
 [Time and resources](disk-results.md) · [Initial measurements](evidence/disk.jsonl) · [Linux check protocols](evidence/disk-checks.json) · [Coordinator failure](coordinator.md)
 
 ## How to choose
