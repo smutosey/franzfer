@@ -1,8 +1,10 @@
-# Franzfer File Transfer Protocol · KFTP/1
+# Kafka File Transfer Protocol · KFTP/1
 
 [Franzfer](../README.md) · [Architecture](../docs/architecture.md) · [Recovery](../docs/recovery.md) · [Testing](../tests/README.md)
 
-**Specification version 1.0 for test environment.** Franzfer uses a unified format for file transmission via Kafka, publication of S3 object version links, and return of receipts. The old JSON client operates in separate topics.
+**Kafka File Transfer Protocol (KFTP)** is an application protocol defined by the Franzfer project. Franzfer is its reference implementation. Apache Kafka transports the records. KFTP defines their keys, Protobuf values, ordering and verification rules.
+
+**KFTP/1** denotes major version 1. This specification describes version 1.0 for evaluation. It covers file bytes, optional delivery receipts and references to versioned S3 objects. The [0.1.0 packages](../CHANGELOG.md) ship with S3 disabled.
 
 [Protobuf schema](kftp/v1/kftp.proto) · [Rust codec](../crates/franzfer-wire/src/lib.rs) · [Test corpus and independent verification](../tests/wire/README.md)
 

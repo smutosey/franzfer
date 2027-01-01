@@ -8,7 +8,7 @@
 <p align="center">
   <a href="docs/validation/main.md"><img src="docs/images/build.svg" alt="Test build"></a>
   <a href="Cargo.toml"><img src="docs/images/rust.svg" alt="Rust 2024 edition"></a>
-  <a href="protocol/README.md"><img src="docs/images/protocol.svg" alt="KFTP/1 wire protocol"></a>
+  <a href="protocol/README.md"><img src="docs/images/protocol.svg" alt="Kafka File Transfer Protocol (KFTP/1)"></a>
   <a href="docs/state-backends.md"><img src="docs/images/journal.svg" alt="SQLite FULL journal"></a>
   <a href="docs/validation/build.md"><img src="docs/images/platforms.svg" alt="Tested on Linux and Windows"></a>
 </p>
@@ -42,6 +42,8 @@ Franzfer [connects to Kafka over TLS](crates/franzfer-agent/src/kafka.rs) with a
 </picture>
 
 ### From a file to Kafka records and back
+
+Franzfer implements the [Kafka File Transfer Protocol (KFTP)](protocol/README.md). Version 1 (KFTP/1) defines how the sender encodes a file as Kafka records and how each receiver reconstructs and verifies it.
 
 1. **Capture.** Close the file and rename it into the input directory. The sender moves it into [private storage](crates/franzfer-agent/src/fs.rs#L406-L411) and computes its size and SHA-256.
 2. **Split.** If the encoded file and its metadata fit in `max_record_bytes` (768 KiB by default), the sender writes one `Inline` record. Otherwise it sends `Begin` with the manifest, numbered `Chunk` records in order, then `End` with the count and digest. Each chunk carries up to `chunk_bytes` (512 KiB by default). Only the last can be shorter.
@@ -155,7 +157,7 @@ Compare rows within the same transport. Franzfer finished the mTLS batch sooner,
 | CLI | `franzfer`, `franzfer.exe` |
 | Configuration | `franzfer.toml` |
 | Rust crates | `franzfer-core`, `franzfer-wire`, `franzfer-state`, `franzfer-agent` |
-| Protocol | [KFTP/1](protocol/README.md), Protobuf `kftp.v1` |
+| Protocol | [Kafka File Transfer Protocol (KFTP/1)](protocol/README.md), Protobuf `kftp.v1` |
 | Kafka topics and consumer groups | `franzfer.v1.*` |
 | Prometheus metrics | `franzfer_*` |
 | Windows service and systemd unit | `Franzfer`, `franzfer.service` |

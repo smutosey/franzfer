@@ -2,7 +2,7 @@
 
 [Overview](../README.md) · [KFTP/1 Protocol](../protocol/README.md) · [Recovery](recovery.md) · [Modules](../crates/README.md)
 
-Franzfer delivers files between directories. Each route uses Kafka to carry either file bytes or a reference to a specific S3 object version. Both paths use [KFTP/1](../protocol/README.md) and the Kafka namespace `franzfer.v1.*`.
+Franzfer delivers files between directories. Each route uses Kafka to carry either file bytes or a reference to a specific S3 object version. Both paths use version 1 of the [Kafka File Transfer Protocol (KFTP/1)](../protocol/README.md) and the Kafka namespace `franzfer.v1.*`.
 
 ## Scope and responsibilities
 
